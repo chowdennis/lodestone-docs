@@ -73,6 +73,8 @@ To add Value or Effort context to the outermost ring of the sunburst:
 3. Use **Size By** to resize Feature segments by Value/Impact or Effort.
 4. Toggle **Color By Context** to color Feature segments by Value/Impact or Effort, using a customizable scale.
 
+<video src="https://docs-media.lodestone.pm/roadmaps/roadmaps-10-v1.mp4" poster="https://docs-media.lodestone.pm/roadmaps/roadmaps-10-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Size by Context is changed from Default to Value / Impact and the feature segments resize; then Color by Context is switched on and set to Effort, and the outer ring changes colour."></video>
+
 You can activate both at the same time — for example, sizing by Value and coloring by Effort — to show leverage (large, green = high value, low effort) at a glance.
 
 > **Note:** Contextual sizing and coloring only affect the outermost ring. Parent and grandparent color families remain intact.
@@ -100,6 +102,8 @@ Archiving removes the Roadmap from your active list but preserves it for referen
 
 Roadmaps can be exported in four formats:
 
+<img src="https://docs-media.lodestone.pm/roadmaps/roadmaps-12-v1.png" alt="The roadmap's Export menu open, listing PPT, Google Slides, Markdown (.md), Slide, PNG and Export as HTML." width="580" height="420">
+
 ### PNG — single view
 A static image of the full sunburst. Useful for dropping into emails, documents, or slides you're assembling manually.
 
@@ -108,6 +112,8 @@ A single PowerPoint slide containing the sunburst. Useful when you want to inclu
 
 ### PPT — full presentation
 A complete PowerPoint deck that walks through the entire plan. Lodestone generates a slide for every item at every level of the hierarchy, deconstructing the sunburst step by step. Opportunity Canvases for Features in the Roadmap are collected automatically and appended as an appendix.
+
+<video src="https://docs-media.lodestone.pm/roadmaps/roadmaps-13-v1.mp4" poster="https://docs-media.lodestone.pm/roadmaps/roadmaps-13-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Slides from an exported full presentation: the sunburst builds up ring by ring, then the deck steps into the Field Capture goal, its Receipts theme and the Receipt OCR auto-fill feature."></video>
 
 ### Markdown (.md)
 A text-based export of the full Roadmap hierarchy, formatted as a Markdown document. Useful for pasting into Notion, Confluence, GitHub, or any other tool that accepts Markdown. The export reflects the current hierarchy exactly as structured in Lodestone.
@@ -130,6 +136,8 @@ When exporting as a full PPT presentation, you can optionally enable AI-generate
   - External
 
 To enable these, select the relevant options in the export settings before generating the PPT. All AI-generated content is clearly marked and fully editable in PowerPoint after export.
+
+<img src="https://docs-media.lodestone.pm/roadmaps/roadmaps-16-v1.png" alt="The Export Presentation Settings dialog, with an Audience menu, Text Descriptions and Speaker Notes ticked, Dark Slides unticked, and Cancel and Export buttons." width="540" height="360">
 
 ---
 

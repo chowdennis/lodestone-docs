@@ -22,6 +22,8 @@ The sunburst is Lodestone's signature visualization. It's best understood as a t
 - Each **outward ring** represents a deeper level of detail
 - **Segments nest within their parent segments**, so the visual hierarchy mirrors your planning hierarchy
 
+![The Fernhill Product Roadmap: the outline of items on the left and the sunburst chart on the right, with the roadmap's name at the centre and its goals, themes and features in rings around it.](https://docs-media.lodestone.pm/roadmaps/roadmaps-01-v1.png)
+
 The result is a single image that makes it immediately clear how tactical work connects to strategic intent — something a swim lane or spreadsheet can't do at a glance.
 
 The sunburst updates in real time as you add or rearrange items, so you always see your plan taking shape as you build it.
@@ -45,6 +47,8 @@ When you export a Roadmap as a full PowerPoint presentation, Lodestone generates
 ### Hierarchy
 Roadmap items are organized in a parent-child structure. A parent item groups its children; children inherit their parent's context. There is no limit to how many levels deep you can nest — the sunburst adds rings as you go.
 
+<video src="https://docs-media.lodestone.pm/roadmaps/roadmaps-02-v1.mp4" poster="https://docs-media.lodestone.pm/roadmaps/roadmaps-02-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="The cursor moves outward through the sunburst rings, from the Field Capture goal to its Receipts theme to the Receipt OCR auto-fill feature, showing each item's name."></video>
+
 ### Items and Features
 Every item you add to a Roadmap starts life as a Feature. When an item becomes a parent (i.e. something is nested beneath it), it transforms into a grouping label — it disappears from the Feature backlog and becomes a tag applied to its children. Child Features inherit their parent and grandparent items as tags, preserving hierarchy context across the platform.
 
@@ -54,8 +58,12 @@ Each Roadmap item has a color, which you set. Colors propagate from parent to ch
 ### Contextual Sizing and Coloring
 Beyond the structural hierarchy and color families, you can layer additional meaning onto the outermost ring (where Features sit) by sizing and coloring segments based on their Value or Effort scores. This makes tradeoffs visible without changing the underlying structure.
 
+![The sunburst sized by Value / Impact and coloured by Effort, with the Size by Context and Color by Context controls and the Effort colour legend above it.](https://docs-media.lodestone.pm/roadmaps/roadmaps-03-v1.webp)
+
 ### Deprioritized Items
 Roadmaps are expected to evolve. Rather than deleting items that don't make the cut, Lodestone encourages keeping deprioritized items visible in a separate section. This tells a richer story — not just what you're building, but what you've consciously decided not to build right now.
+
+<img src="https://docs-media.lodestone.pm/roadmaps/roadmaps-04-v1.png" alt="The grey Not Now section of the sunburst, holding three deprioritized features: Slack approval notifications, QuickBooks Online export, and Spend dashboard by department." width="495" height="335">
 
 ---
 
@@ -73,6 +81,8 @@ Roadmaps are expected to evolve. Rather than deleting items that don't make the 
 ## Who Can Create Roadmaps
 
 Any workspace member can create a Roadmap — it is not restricted to admins. A workspace can have multiple Roadmaps, and there is no limit on how many you create.
+
+![The Roadmaps list showing two roadmaps, Fernhill Next-Phase Roadmap and Fernhill Product Roadmap, each with a View project button, and the New Roadmap button at the top right.](https://docs-media.lodestone.pm/roadmaps/roadmaps-05-v1.png)
 
 ---
 
