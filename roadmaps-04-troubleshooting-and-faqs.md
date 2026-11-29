@@ -53,6 +53,8 @@ Yes. When exporting as a full PPT presentation, you can optionally enable AI-gen
 
 These controls only activate when Features in the Roadmap have Value and Effort scores entered in the Feature backlog. If the controls are greyed out, check that your Features have evaluation scores populated.
 
+<img src="https://docs-media.lodestone.pm/roadmaps/roadmaps-22-v1.png" alt="The Size by Context dropdown, set to Default, and the Color by Context switch, as they appear above the sunburst." width="422" height="50">
+
 ---
 
 ## Common Issues

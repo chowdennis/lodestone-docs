@@ -32,6 +32,8 @@ Common patterns:
 - **By audience** — one roadmap structured for executive alignment (Goals → Features), another for engineering (Themes → Epics → Features)
 - **By product area** — separate roadmaps for different product lines or teams
 
+![The Fernhill Next-Phase Roadmap sunburst, a second roadmap with goals in the centre ring and the features that serve them in the outer rings.](https://docs-media.lodestone.pm/roadmaps/roadmaps-17-v1.png)
+
 Because Features are shared objects, updates to a Feature (name, status, description) are reflected in every Roadmap it appears in — there's no duplication to maintain.
 
 ---
@@ -43,6 +45,8 @@ Contextual sizing and coloring add an analytical layer on top of the structural 
 ### Sizing by Value vs Effort
 - **Size by Value** — larger segments represent higher-value Features. This draws the eye to your most impactful work and makes it visually obvious where the biggest bets are.
 - **Size by Effort** — larger segments represent higher-effort Features. This is useful for surfacing where resources are concentrated and whether the effort allocation matches the value.
+
+![The same roadmap shown twice, side by side: sized by Value / Impact on the left and by Effort on the right, so different features take up the most space.](https://docs-media.lodestone.pm/roadmaps/roadmaps-18-v1.png)
 
 ### Coloring by Value vs Effort
 The default color scale runs green (Extra Small) → red (Extra Large), but every level is customizable. Consider:
@@ -68,6 +72,8 @@ This does several things:
 - Makes the tradeoff explicit — here's what we chose, and here's what we didn't
 - Gives you a ready-made list to revisit in the next planning cycle
 
+![An exported presentation slide for the Not Now section, showing its grey segment beside the roadmap centre, with a description naming the three deferred features.](https://docs-media.lodestone.pm/roadmaps/roadmaps-19-v1.png)
+
 A roadmap that only shows what you're building is half a story. A roadmap that also shows what you're not building — and implicitly why — is a full one.
 
 ---
@@ -84,6 +90,8 @@ Opportunity Canvases for Features in the Roadmap are automatically appended as a
 
 ### Use AI speaker notes as a starting point
 The AI-generated speaker notes give you a draft narrative for each slide, tuned to your chosen audience. They're designed as inspiration, not a script — edit them to reflect your specific context, priorities, and communication style.
+
+![An exported slide for the Field Capture goal open in PowerPoint, with AI-generated speaker notes in the notes pane below the slide.](https://docs-media.lodestone.pm/roadmaps/roadmaps-21-v1.png)
 
 ### Tune audience settings to the room
 The three audience options (Internal general, Internal executive, External) meaningfully change the tone and framing of the AI-generated content. Choosing the right one saves editing time.
