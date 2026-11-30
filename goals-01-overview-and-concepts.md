@@ -11,6 +11,8 @@ Goals are deliberately lightweight. Each Goal has a name and an optional descrip
 
 > **Key idea:** Goals are not tasks. They don't move through a workflow. They serve as anchor points — a way to see, at a glance, which roadmaps, releases, strategies, and backlog objects are contributing to each of your most important objectives.
 
+![The Goals & Objectives list with Fernhill's four goals, GOAL-003 to GOAL-006, each with its description.](https://docs-media.lodestone.pm/goals/goals-01-v1.png)
+
 ---
 
 ## Goals and the Object Hierarchy
@@ -35,6 +37,8 @@ The most useful thing Goals do is aggregate connected work. When a Goal has obje
 | Roadmaps | Roadmaps that include an object with this Goal as a parent |
 | Releases | Releases that include an object with this Goal as a parent |
 | Strategies | Strategies that reference this Goal's objects (in bottom-up Strategy mode) |
+
+![The goal Cut month-end close time in half expanded, listing its two roadmaps and twelve connected objects: two themes and ten features.](https://docs-media.lodestone.pm/goals/goals-02-v1.png)
 
 The downstream view is read-only and refreshes each time you expand it. Each entry is a clickable link — selecting one navigates directly to that roadmap, release, strategy, or backlog item.
 

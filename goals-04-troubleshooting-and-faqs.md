@@ -6,6 +6,8 @@
 
 The chevron only appears when a Goal has at least one downstream connection — an object with this Goal as a parent, or a roadmap, release, or strategy that contains such an object.
 
+<img src="https://docs-media.lodestone.pm/goals/goals-09-v1.png" alt="The expand chevron at the left of a goal row, before the ID GOAL-004 and the goal's name." width="420" height="34">
+
 If a Goal is new and has no linked objects yet, the chevron will not appear. Once you link an object to the Goal from that object's detail page (via the Parents field), the chevron will appear the next time the Goals list loads.
 
 ---

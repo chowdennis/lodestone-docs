@@ -73,6 +73,8 @@ Outside those contexts, scores are visible in the Backlog for sorting and compar
 
 Every item in the Backlog has an object type. The default type is **Feature**. If your team has defined additional types (Epics, Bugs, Tasks, etc.) in Settings > Taxonomy, items can be assigned those types. The Type column in the Backlog table shows each item's current type. Clicking the type name opens a dialog to reassign it.
 
+<img src="https://docs-media.lodestone.pm/backlog/backlog-16-v1.png" alt="The Backlog's ID and Type columns: FEAT-038 and FEAT-037 are Features, THEM-004 to THEM-001 are Themes." width="393" height="399">
+
 ### What does "Untyped" mean next to an item?
 
 "Untyped" appears when an item does not yet have an object type assigned. This happens for items created before your organization configured custom types in Settings > Taxonomy. You can assign a type to any Untyped item by clicking the type badge in the item detail header or the type cell in the Backlog table.
@@ -96,6 +98,8 @@ A few things to check:
 - Make sure you're in the Backlog (not a specific Roadmap or Release view).
 - Check if a filter is active — an active status, tag, or type filter might be hiding the Feature.
 - If you created the Feature from a Roadmap and it's already been made a parent item, it won't appear in the Backlog. Check the Roadmap to find it.
+
+<video src="https://docs-media.lodestone.pm/backlog/backlog-23-v1.mp4" poster="https://docs-media.lodestone.pm/backlog/backlog-23-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="&quot;receipt&quot; is typed into the Backlog's search box and the list narrows to the ten features that match."></video>
 
 ### A Feature's status isn't updating when I change it in a Release
 

@@ -19,6 +19,8 @@ Goals are created in a flat list — there is no nesting or hierarchy within the
 
 Goals can be edited inline, directly from the list.
 
+![A goal row: GOAL-004 Make mobile capture work anywhere, with its description underneath.](https://docs-media.lodestone.pm/goals/goals-03-v1.png)
+
 **To edit the name:**
 1. Click the Goal's name in the list. It becomes an editable text field.
 2. Type your changes.
@@ -41,6 +43,8 @@ When a Goal has at least one object, roadmap, release, or strategy connected to 
 2. The downstream view opens below the Goal, showing connected work grouped by type: Objects, Roadmaps, Releases, and Strategies.
 3. Click any entry to navigate directly to that item.
 4. Click the chevron again to collapse.
+
+<video src="https://docs-media.lodestone.pm/goals/goals-05-v1.mp4" poster="https://docs-media.lodestone.pm/goals/goals-05-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="The chevron beside Make mobile capture work anywhere is clicked and the goal expands to list its two roadmaps, its release and its connected features and themes."></video>
 
 If no chevron appears, the Goal has no connected work yet. Once you link objects to the Goal (from the Backlog object detail page) or include those objects in a roadmap or release, the chevron will appear.
 

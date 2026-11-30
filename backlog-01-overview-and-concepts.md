@@ -41,6 +41,8 @@ The Backlog is your central list of all Features (and any other object types you
 
 From the Backlog you can create, search, filter, and open any item to see its full details and associated documents.
 
+![The Backlog table listing Fernhill features with their ID, type, name, tags, value, effort and status.](https://docs-media.lodestone.pm/backlog/backlog-01-v1.png)
+
 ### Feature Fields
 
 Features have a small set of fields, intentionally kept simple:
@@ -52,9 +54,13 @@ Features have a small set of fields, intentionally kept simple:
 | Status | Where the Feature is in its lifecycle (e.g. Not Started, In Progress, Completed). Fully customizable. |
 | Evaluation criteria | Scoring inputs like Value, Effort, RICE, ICE, and more. Used to inform prioritization discussions. |
 
+![The top of the Corporate card transaction matching feature: its name, the badges FEAT-008, Feature and Not Started, its description, and its two tags.](https://docs-media.lodestone.pm/backlog/backlog-02-v1.png)
+
 ### Feature Status
 
 Every Feature has a status that reflects where it sits in your team's workflow. The default stages are Not Started, In Progress, and Completed — but you can rename these and add new ones in Settings to match how your team actually works.
+
+<img src="https://docs-media.lodestone.pm/backlog/backlog-03-v1.png" alt="A feature's Status dropdown open in the Backlog, listing Archived, Not Started, In Progress and Completed." width="540" height="205">
 
 Status is important because it propagates automatically. When you update a Feature's status, that change is reflected everywhere the Feature appears — in Releases, the Backlog, and any other view.
 
