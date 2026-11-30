@@ -8,7 +8,7 @@ The chevron only appears when a Goal has at least one downstream connection — 
 
 <img src="https://docs-media.lodestone.pm/goals/goals-09-v1.png" alt="The expand chevron at the left of a goal row, before the ID GOAL-004 and the goal's name." width="420" height="34">
 
-If a Goal is new and has no linked objects yet, the chevron will not appear. Once you link an object to the Goal from that object's detail page (via the Parents field), the chevron will appear the next time the Goals list loads.
+If a Goal is new and has no linked objects yet, the chevron will not appear. Once you link an object to the Goal from that object's detail page (with **+ Add parent** in its **Hierarchy** card), the chevron will appear the next time the Goals list loads.
 
 ---
 
@@ -36,7 +36,7 @@ Goals & Objectives is available to all workspace members. If it doesn't appear i
 
 ## Can I have an object linked to more than one Goal?
 
-Yes. An object can have multiple parents, including multiple Goals. This is useful for cross-cutting work that contributes to more than one objective. Link additional Goals from the Parents field on the object detail page.
+Yes. An object can have multiple parents, including multiple Goals. This is useful for cross-cutting work that contributes to more than one objective. Link additional Goals with **+ Add parent** in the **Hierarchy** card on the object's detail page.
 
 ---
 
@@ -44,7 +44,7 @@ Yes. An object can have multiple parents, including multiple Goals. This is usef
 
 The downstream view includes any Roadmap that contains an object linked to this Goal — even if the connection was made indirectly. If an object was recently linked to this Goal and it's already on a Roadmap, the Roadmap will appear in the downstream view.
 
-If you see a connection you don't expect, check the Parents field on the relevant object in the Backlog to see how it got linked.
+If you see a connection you don't expect, check the **Hierarchy** card on the relevant object in the Backlog to see how it got linked.
 
 ---
 

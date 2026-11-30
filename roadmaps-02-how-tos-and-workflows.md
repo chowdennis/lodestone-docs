@@ -100,34 +100,37 @@ Archiving removes the Roadmap from your active list but preserves it for referen
 
 ## Exporting a Roadmap
 
-Roadmaps can be exported in four formats:
+Roadmaps can be exported six ways from the **Export** menu:
 
 <img src="https://docs-media.lodestone.pm/roadmaps/roadmaps-12-v1.png" alt="The roadmap's Export menu open, listing PPT, Google Slides, Markdown (.md), Slide, PNG and Export as HTML." width="580" height="420">
 
-### PNG — single view
+### PNG
 A static image of the full sunburst. Useful for dropping into emails, documents, or slides you're assembling manually.
 
-### PPT — single view
-A single PowerPoint slide containing the sunburst. Useful when you want to include the roadmap visualization in an existing presentation.
+### Slide
+A single PowerPoint slide with the sunburst on the right, empty Title and Description boxes on the left for you to fill in, and your organization's logo if you've added one. Useful when you want to include the roadmap visualization in an existing presentation.
 
-### PPT — full presentation
+### PPT
 A complete PowerPoint deck that walks through the entire plan. Lodestone generates a slide for every item at every level of the hierarchy, deconstructing the sunburst step by step. Opportunity Canvases for Features in the Roadmap are collected automatically and appended as an appendix.
 
 <video src="https://docs-media.lodestone.pm/roadmaps/roadmaps-13-v1.mp4" poster="https://docs-media.lodestone.pm/roadmaps/roadmaps-13-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Slides from an exported full presentation: the sunburst builds up ring by ring, then the deck steps into the Field Capture goal, its Receipts theme and the Receipt OCR auto-fill feature."></video>
 
-### Markdown (.md)
-A text-based export of the full Roadmap hierarchy, formatted as a Markdown document. Useful for pasting into Notion, Confluence, GitHub, or any other tool that accepts Markdown. The export reflects the current hierarchy exactly as structured in Lodestone.
+### Google Slides
+The same full presentation as **PPT**, opened in Google Slides instead of downloaded. Lodestone asks you to sign in to Google, saves the presentation to your Google Drive, and opens it in a new tab.
 
-### HTML (shareable link)
+### Markdown (.md)
+A text file of the full Roadmap hierarchy, with each level as a heading and each item's description beneath it. Useful for pasting into Notion, Confluence, GitHub, or any other tool that accepts Markdown. The export reflects the current hierarchy exactly as structured in Lodestone.
+
+### Export as HTML (shareable link)
 Generates a responsive, server-rendered HTML snapshot of your Roadmap and returns a shareable link. Unlike the other export formats, this does not download a file — it produces a `/share/...` URL you can copy and send to anyone. The recipient can view the Roadmap in a browser without logging in to Lodestone.
 
-To generate an HTML export, click the **Export as HTML** button in the Roadmap toolbar. Once the link is ready, click **Copy last link** to copy it. **Export as HTML** stays available, so you can generate a new snapshot at any time — each generation produces a new URL, and **Copy last link** always copies the most recent one for this Roadmap. Previous links remain valid.
+To generate an HTML export, open the **Export** menu and click **Export as HTML**. Once the link is ready, click **Copy last link** to copy it. **Export as HTML** stays available, so you can generate a new snapshot at any time — each generation produces a new URL, and **Copy last link** always copies the most recent one for this Roadmap. Previous links remain valid.
 
 ---
 
 ## Adding AI-Generated Content to Exports
 
-When exporting as a full PPT presentation, you can optionally enable AI-generated content:
+When you export as **PPT** or **Google Slides**, you can optionally enable AI-generated content:
 
 - **Text box descriptions** — a short description generated per slide, explaining what is shown
 - **Speaker notes** — optional notes tuned for your chosen audience:
@@ -135,7 +138,7 @@ When exporting as a full PPT presentation, you can optionally enable AI-generate
   - Internal executive
   - External
 
-To enable these, select the relevant options in the export settings before generating the PPT. All AI-generated content is clearly marked and fully editable in PowerPoint after export.
+To enable these, select the relevant options in the **Export Presentation Settings** dialog before exporting. All AI-generated content is clearly marked and fully editable in PowerPoint or Google Slides after export.
 
 <img src="https://docs-media.lodestone.pm/roadmaps/roadmaps-16-v1.png" alt="The Export Presentation Settings dialog, with an Audience menu, Text Descriptions and Speaker Notes ticked, Dark Slides unticked, and Cancel and Export buttons." width="540" height="360">
 

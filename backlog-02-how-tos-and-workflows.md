@@ -10,10 +10,11 @@
 The most straightforward way to add a Feature is directly from the Backlog.
 
 1. Navigate to the Backlog from the left-hand navigation.
-2. Click the Add Feature button (or equivalent entry point in the backlog).
-3. Enter a Feature Name. This is the only required field — you can save immediately and add more detail later.
-4. Optionally add a Description. The more context you provide, the better any AI-generated documents will be.
-5. Save the Feature. It now appears in your backlog.
+2. At the top of the Backlog, find the entry row: a type picker, a **Name** box, and a **Description** box.
+3. If your organization uses several object types, choose one from the picker. It starts on your organization's default type.
+4. Type a Name. This is the only required field.
+5. Optionally add a Description. The more context you provide, the better any AI-generated documents will be. (Shift+Enter starts a new line.)
+6. Press Enter to create it. It appears in the Backlog right away, and the row clears so you can add the next one.
 
 ### Option B: From a Roadmap
 
@@ -64,7 +65,7 @@ From the Feature Detail page you can:
 - Enter evaluation scores (Value, Effort, or whichever framework your team uses)
 - Generate and manage Documents for this Feature (PRD, Opportunity Canvas, User Stories, and more)
 - Build a **Financial Forecast** for this Feature — modeling expected costs, revenue impact, and ROI
-- Link parent objects (including Goals) using the **Parents** field in the sidebar
+- Link parent objects (including Goals) using the **Hierarchy** card in the right-hand column
 
 The Feature Detail page is organized into tabs. The first tab contains the core Feature information and Documents. The second tab, **Financial Forecast**, is where you create and manage financial models.
 
@@ -74,13 +75,13 @@ There's no required sequence — enrich a Feature however and whenever it makes 
 
 ## Linking a Parent Object
 
-The **Parents** field in the Backlog item detail sidebar lets you connect any item to a parent in the object hierarchy — including a Goal.
+The **Hierarchy** card, in the right-hand column of an item's detail page, lets you connect any item to a parent in the object hierarchy — including a Goal.
 
 **To add a parent:**
 
 1. Open the item detail page by clicking the item's name in the Backlog.
-2. Find the **Parents** field in the sidebar.
-3. Click the search field that appears and type to search for the parent object by name.
+2. Find the **Hierarchy** card in the right-hand column.
+3. Click **+ Add parent**, then type in the search box to find the parent by name or typed ID.
 4. Select the parent from the results. It appears as a chip showing the typed ID and name.
 
 <img src="https://docs-media.lodestone.pm/backlog/backlog-08-v1.png" alt="A feature's Hierarchy card with two parents, FEAT-029 Card reconciliation and GOAL-003 Cut month-end close time in half, and an Add parent button." width="515" height="122">
@@ -91,7 +92,7 @@ You can add multiple parents if the item contributes to more than one Goal or pa
 
 Click the × on any parent chip. The connection is removed immediately.
 
-> **Note:** If your organization has configured parent/child type constraints in Settings > Taxonomy, the search picker filters to only show objects of types that are allowed as parents for this item's type. If you see fewer results than expected, this is why.
+> **Note:** If your organization has configured parent/child type constraints in Settings > Taxonomy, the **Add parent** list only shows objects of types that are allowed as parents for this item's type. If you see fewer results than expected, this is why. If no types are allowed as parents, the card shows *No parent types configured in Taxonomy Settings* instead of **+ Add parent**.
 
 ---
 
@@ -128,6 +129,8 @@ Scores appear in the Backlog, where you can sort and compare Features by their e
 
 You can switch evaluation frameworks at any time in Settings. This changes which fields are displayed — it doesn't delete previously entered scores or alter what the Feature represents.
 
+To get there quickly, click **Evaluation Method** in the Backlog toolbar. It opens the evaluation settings (Settings > Modules > **Features**) directly. Only Admins can change the method.
+
 ![Settings, Modules, Features: the Feature Evaluation Criteria section, with Value / Effort selected and RICE and Custom as the other choices.](https://docs-media.lodestone.pm/backlog/backlog-18-v1.png)
 
 ---
@@ -158,10 +161,11 @@ Like Roadmaps, Features can belong to multiple Releases simultaneously.
 Lodestone can generate a range of written artifacts directly from a Feature. See the Documents module guide for full detail, but the quick workflow is:
 
 1. Open the Feature Detail page.
-2. Scroll to or navigate to the Documents section.
-3. Choose a document type (e.g. PRD, Opportunity Canvas, User Stories).
-4. Click Generate. Lodestone uses the Feature Name, Description, and your Organization Description to produce a first draft.
-5. Review and edit the output — all generated content is fully editable.
+2. Click the tab for the document you want, for example **Product Requirements Document**, **Opportunity Canvas**, or **User Stories**.
+3. Click **Generate Draft**. Lodestone uses the Feature Name, Description, and your Organization Description to produce a first draft.
+4. Review and edit the output — all generated content is fully editable.
+
+To see where things stand, the **General** tab has a **Documents** card listing each document type with its status: **Not Started**, **Done**, or **Synced**. Click a document's name to open its tab.
 
 ![The Receipt OCR auto-fill feature's tabs, from General to Prototype, with the Product Requirements Document tab open in the document editor.](https://docs-media.lodestone.pm/backlog/backlog-12-v1.png)
 

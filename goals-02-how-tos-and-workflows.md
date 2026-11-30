@@ -40,7 +40,7 @@ Press Escape at any point to cancel your changes and revert to the previous valu
 When a Goal has at least one object, roadmap, release, or strategy connected to it, a chevron icon appears at the left edge of its row.
 
 1. Click the chevron to expand the Goal row.
-2. The downstream view opens below the Goal, showing connected work grouped by type: Objects, Roadmaps, Releases, and Strategies.
+2. The downstream view opens below the Goal, listing connected work in sections: Strategies (bottom-up Strategy only), Roadmaps, Releases, and Objects. Sections with nothing in them are hidden.
 3. Click any entry to navigate directly to that item.
 4. Click the chevron again to collapse.
 
@@ -69,11 +69,11 @@ Deleting a Goal requires a deliberate confirmation because it can affect other o
 Goals gain connected work through the Backlog, not the other way around. To link an existing object to a Goal:
 
 1. Open the Backlog and click on the object you want to connect.
-2. In the object detail sidebar, find the **Parents** field.
-3. Use the search picker to find and select the Goal.
+2. In the right-hand column, find the **Hierarchy** card.
+3. Click **+ Add parent**, then search for the Goal and select it.
 4. The Goal now appears as a parent of that object. The downstream view on the Goal will update to reflect the connection.
 
-See the Backlog how-tos guide for more detail on the Parents field.
+See the Backlog how-tos guide for more detail on the Hierarchy card.
 
 ---
 

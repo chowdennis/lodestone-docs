@@ -54,7 +54,7 @@ Archive is reversible: the Feature is hidden from the active Backlog but preserv
 
 ### Can I create a custom evaluation framework?
 
-Yes. Lodestone supports custom evaluation criteria. You can define your own input fields, data types, and calculation formula in Settings > Modules under the **Features** sub-tab. Your custom score then appears in the Backlog alongside or instead of the built-in frameworks.
+Yes. Lodestone supports custom evaluation criteria. You can define your own input fields, data types, and calculation formula in Settings > Modules under the **Features** sub-tab. Your custom score then appears in the Backlog in place of the Value / Effort or RICE fields.
 
 ### Can I change the status stage names?
 
@@ -97,6 +97,7 @@ A few things to check:
 
 - Make sure you're in the Backlog (not a specific Roadmap or Release view).
 - Check if a filter is active — an active status, tag, or type filter might be hiding the Feature.
+- Check whether it's Completed. The Backlog hides Completed and Archived items by default. To see them, click **Filter**, choose **Status**, and pick **Completed** (or **Archived**). While a status filter is on, the Backlog shows only the statuses you've picked, so pick the others too if you want everything. If your team has renamed or added status stages, the hidden one is the last stage in your list.
 - If you created the Feature from a Roadmap and it's already been made a parent item, it won't appear in the Backlog. Check the Roadmap to find it.
 
 <video src="https://docs-media.lodestone.pm/backlog/backlog-23-v1.mp4" poster="https://docs-media.lodestone.pm/backlog/backlog-23-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="&quot;receipt&quot; is typed into the Backlog's search box and the list narrows to the ten features that match."></video>

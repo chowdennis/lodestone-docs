@@ -52,7 +52,7 @@ Features have a small set of fields, intentionally kept simple:
 | Name | The only required field. A short label that identifies the idea. |
 | Description | Context for the Feature. Required for AI document generation — the richer the description, the better the output. |
 | Status | Where the Feature is in its lifecycle (e.g. Not Started, In Progress, Completed). Fully customizable. |
-| Evaluation criteria | Scoring inputs like Value, Effort, RICE, ICE, and more. Used to inform prioritization discussions. |
+| Evaluation criteria | Scoring inputs for your chosen evaluation method: Value / Effort, RICE, or a Custom formula. Used to inform prioritization discussions. |
 
 ![The top of the Corporate card transaction matching feature: its name, the badges FEAT-008, Feature and Not Started, its description, and its two tags.](https://docs-media.lodestone.pm/backlog/backlog-02-v1.png)
 
@@ -66,7 +66,7 @@ Status is important because it propagates automatically. When you update a Featu
 
 ### Feature Evaluation
 
-Lodestone supports a wide range of prioritization frameworks, including Value/Effort, RICE, ICE, WSJF, MoAR, Kano, and more. You can also define your own custom scoring criteria.
+Lodestone offers three evaluation methods: **Value / Effort**, **RICE**, and **Custom**, where you define your own scoring fields and formula.
 
 The intent behind evaluation is deliberate: scores are decision aids, not decision makers. They give you something concrete to discuss with stakeholders and help surface relative priorities — but experienced PMs treat them as directional signals, not absolute rankings.
 
