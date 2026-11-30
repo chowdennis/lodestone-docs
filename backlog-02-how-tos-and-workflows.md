@@ -19,6 +19,8 @@ The most straightforward way to add a Feature is directly from the Backlog.
 
 If you're building out a Roadmap and a new idea comes to mind, you can type it directly into the Roadmap entry field. When you do, Lodestone automatically adds it to the Backlog as well. No extra step required.
 
+<img src="https://docs-media.lodestone.pm/backlog/backlog-05-v1.png" alt="A roadmap's Select feature dropdown open, listing existing backlog features such as FEAT-009 Mileage tracking with GPS and FEAT-014 NetSuite two-way sync." width="515" height="374">
+
 ### Option C: From an Extract
 
 When you accept an Extract — an AI-identified idea surfaced from a meeting transcript — it automatically becomes a Feature. The Feature Name and Description are carried over from the Extract.
@@ -36,6 +38,8 @@ If you have a list of Features in a spreadsheet, you can import them directly in
 3. Choose your .csv or .xlsx file. For an Excel workbook, Lodestone reads the first worksheet.
 4. In the **Map Columns** dialog, choose which column holds the Feature Name and which holds the Description. Each must be a different column. Columns without a header appear as Column A, Column B, and so on.
 5. Confirm the mapping. Lodestone adds the Features to your backlog and shows how many it imported.
+
+<img src="https://docs-media.lodestone.pm/backlog/backlog-07-v1.png" alt="The Backlog's Import/Export menu open, with Import from CSV / Excel and Export to CSV." width="372" height="154">
 
 The first row of the file is treated as the header row. Files can be up to 5 MB, and Lodestone imports up to 2,000 rows from a single file. If your file has more rows, Lodestone warns you and imports only the first 2,000.
 
@@ -79,6 +83,8 @@ The **Parents** field in the Backlog item detail sidebar lets you connect any it
 3. Click the search field that appears and type to search for the parent object by name.
 4. Select the parent from the results. It appears as a chip showing the typed ID and name.
 
+<img src="https://docs-media.lodestone.pm/backlog/backlog-08-v1.png" alt="A feature's Hierarchy card with two parents, FEAT-029 Card reconciliation and GOAL-003 Cut month-end close time in half, and an Add parent button." width="515" height="122">
+
 You can add multiple parents if the item contributes to more than one Goal or parent object.
 
 **To remove a parent:**
@@ -116,9 +122,13 @@ Evaluation fields appear on the Feature Detail page. Which fields are shown depe
 
 Scores appear in the Backlog, where you can sort and compare Features by their evaluation results.
 
+![Value and Effort ratings such as Medium, Large and Extra Small next to Fernhill features and their tags in the Backlog.](https://docs-media.lodestone.pm/backlog/backlog-10a-v1.png)
+
 ### Changing your evaluation framework
 
 You can switch evaluation frameworks at any time in Settings. This changes which fields are displayed — it doesn't delete previously entered scores or alter what the Feature represents.
+
+![Settings, Modules, Features: the Feature Evaluation Criteria section, with Value / Effort selected and RICE and Custom as the other choices.](https://docs-media.lodestone.pm/backlog/backlog-18-v1.png)
 
 ---
 
@@ -152,6 +162,8 @@ Lodestone can generate a range of written artifacts directly from a Feature. See
 3. Choose a document type (e.g. PRD, Opportunity Canvas, User Stories).
 4. Click Generate. Lodestone uses the Feature Name, Description, and your Organization Description to produce a first draft.
 5. Review and edit the output — all generated content is fully editable.
+
+![The Receipt OCR auto-fill feature's tabs, from General to Prototype, with the Product Requirements Document tab open in the document editor.](https://docs-media.lodestone.pm/backlog/backlog-12-v1.png)
 
 > **Tip:** The quality of AI-generated documents is directly tied to the richness of your Feature Description. A one-sentence description produces a thin document. A well-written paragraph produces a much more useful draft.
 

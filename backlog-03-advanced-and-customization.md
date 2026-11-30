@@ -15,9 +15,13 @@ Each type has a short alphabetic prefix of 2–8 characters (e.g. FEAT, EPIC, BU
 
 The Backlog table includes a **Type** column showing the type name for each item. Clicking the type name opens a dialog where you can reassign the item to a different type. The dialog previews the typed ID the item will receive after the change.
 
+<img src="https://docs-media.lodestone.pm/backlog/backlog-16-v1.png" alt="The Backlog's ID and Type columns: FEAT-038 and FEAT-037 are Features, THEM-004 to THEM-001 are Themes." width="393" height="399">
+
 ### Type-aware filtering
 
 The Backlog filter button includes an object type filter. Selecting one or more types limits the list to items of those types — useful when you want to review only Bugs, only Epics, or any specific combination.
+
+<img src="https://docs-media.lodestone.pm/backlog/backlog-17-v1.png" alt="The Backlog's Filter menu open, listing Status, Tag, Roadmap and Type." width="372" height="233">
 
 ### Changing an item's type
 
@@ -52,6 +56,8 @@ Beyond the built-in frameworks (RICE, ICE, WSJF, etc.), Lodestone allows you to 
 5. Define the calculation formula that produces the composite score.
 6. Save. The custom fields and score will now appear in the Backlog and on Feature Detail pages.
 
+![Settings, Modules, Features: the Feature Evaluation Criteria section, with Value / Effort selected and RICE and Custom as the other choices.](https://docs-media.lodestone.pm/backlog/backlog-18-v1.png)
+
 > **Design intent:** Custom evaluation criteria exist because no single framework fits every team. The goal is to give you something concrete and discussable — not to automate prioritization decisions.
 
 ### Switching frameworks
@@ -71,6 +77,8 @@ The default status stages (Not Started, In Progress, Completed) are a starting p
 1. Go to Settings > Modules, then select the **Features** sub-tab.
 2. Rename existing stages or add new ones (e.g. "In Discovery", "In Review", "Blocked", "Shipped").
 3. Save. Changes apply immediately across the entire platform.
+
+![Settings, Modules, Features: the Statuses section with three status stages, Not Started, In Progress and Completed.](https://docs-media.lodestone.pm/backlog/backlog-19-v1.png)
 
 Status stages are global — they apply to all Features across all Roadmaps and Releases. There is currently no per-roadmap or per-release stage configuration.
 
@@ -107,6 +115,8 @@ When you configure a bottom-up Strategy, each strategic axis is mapped to a set 
 
 Tags in Lodestone are free-text — you type them directly on a Feature, with no predefined list to choose from. There is no controlled vocabulary or tag management screen. Tags are also generated automatically when Roadmap parent items are created: when a Feature becomes a parent in a Roadmap hierarchy, its name becomes a tag applied to all its child Features.
 
+<img src="https://docs-media.lodestone.pm/backlog/backlog-20-v1.png" alt="Backlog features carrying tags from their roadmap parents, such as Card reconciliation, Finance Automation, Controls and Enterprise Readiness." width="571" height="372">
+
 Because tags are free-form, consistent naming across your team matters. A Feature tagged "enterprise" and one tagged "Enterprise" are treated as different tags, so agreeing on conventions upfront will lead to cleaner bottom-up Strategy aggregation.
 
 ---
@@ -122,6 +132,8 @@ When you add items to a Roadmap, all new items start life as Features. But when 
 - It disappears from the Backlog
 - It becomes a tag applied to all its child Features
 - Child Features inherit their parent and grandparent items as tags
+
+<img src="https://docs-media.lodestone.pm/backlog/backlog-21-v1.png" alt="A roadmap outline three levels deep: the Field Capture pillar, its Receipts and Travel themes, and their features." width="510" height="500">
 
 This keeps your Backlog focused on actionable Features while preserving the full hierarchy context through tags.
 

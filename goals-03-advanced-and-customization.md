@@ -15,6 +15,8 @@ This design means:
 
 If your organization has not yet designated a top-tier type, Goals will be created without typed IDs. You can configure this at any time in Settings > Taxonomy — existing Goals will receive typed IDs automatically once a top-tier type is set.
 
+![Settings, Taxonomy: the object types table with Goal marked Top tier, and the Top-tier Object Type setting showing Goal (GOAL).](https://docs-media.lodestone.pm/goals/goals-07-v1.png)
+
 > **Note:** The Goals & Objectives module shows only objects of the top-tier type. Other object types (Features, Epics, etc.) do not appear here, even if they have been given the same name as your goal.
 
 ---
