@@ -78,15 +78,15 @@ A roadmap that only shows what you're building is half a story. A roadmap that a
 
 ---
 
-## Getting the Most from the Full PPT Export
+## Getting the Most from the PPT and Google Slides Export
 
-The full PPT presentation export is Lodestone's most powerful communication artifact. A few tips for getting the best output:
+The full presentation export (**PPT** or **Google Slides**) is Lodestone's most powerful communication artifact. A few tips for getting the best output:
 
 ### Build your hierarchy with the export in mind
 Because every item at every level gets its own slide, the names you give to your items become slide titles. Treat them as headlines — specific enough to be meaningful, concise enough to read at a glance.
 
 ### Generate Opportunity Canvases before exporting
-Opportunity Canvases for Features in the Roadmap are automatically appended as an appendix in the PPT export. If you want a richer appendix, generate canvases for your key Features before running the export.
+Opportunity Canvases for Features in the Roadmap are automatically appended as an appendix in the PPT and Google Slides exports. If you want a richer appendix, generate canvases for your key Features before running the export.
 
 ### Use AI speaker notes as a starting point
 The AI-generated speaker notes give you a draft narrative for each slide, tuned to your chosen audience. They're designed as inspiration, not a script — edit them to reflect your specific context, priorities, and communication style.

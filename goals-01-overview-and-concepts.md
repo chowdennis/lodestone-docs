@@ -29,14 +29,14 @@ If your organization hasn't configured a top-tier type yet, Goals will appear wi
 
 ## The Downstream View
 
-The most useful thing Goals do is aggregate connected work. When a Goal has objects, roadmaps, releases, or strategies linked to it, an expand chevron appears on its row. Clicking the chevron opens the **downstream view**, which shows:
+The most useful thing Goals do is aggregate connected work. When a Goal has objects, roadmaps, releases, or strategies linked to it, an expand chevron appears on its row. Clicking the chevron opens the **downstream view**, which lists connected work in this order. Sections with nothing in them are hidden:
 
 | Section | What it contains |
 |---|---|
-| Objects | Backlog items (Features, Epics, etc.) that have this Goal set as a parent |
+| Strategies | Strategies that reference this Goal's objects (only when your organization uses bottom-up Strategy) |
 | Roadmaps | Roadmaps that include an object with this Goal as a parent |
 | Releases | Releases that include an object with this Goal as a parent |
-| Strategies | Strategies that reference this Goal's objects (in bottom-up Strategy mode) |
+| Objects | Backlog items (Features, Epics, etc.) that have this Goal set as a parent |
 
 ![The goal Cut month-end close time in half expanded, listing its two roadmaps and twelve connected objects: two themes and ten features.](https://docs-media.lodestone.pm/goals/goals-02-v1.png)
 

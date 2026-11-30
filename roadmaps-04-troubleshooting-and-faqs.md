@@ -33,21 +33,22 @@ Nothing — Features are unaffected by archiving. They remain in your Feature ba
 
 Yes. Roadmap names can be edited at any time.
 
-### What's the difference between the five export formats?
+### What's the difference between the export options?
 
-- **PNG single view** — a static image of the sunburst, for embedding in emails or documents
-- **PPT single view** — a single PowerPoint slide with the sunburst, for adding to an existing deck
-- **PPT full presentation** — a complete deck with a slide for every item at every level, plus an Opportunity Canvas appendix
+- **PNG** — a static image of the sunburst, for embedding in emails or documents
+- **Slide** — a single PowerPoint slide with the sunburst and empty Title and Description boxes, for adding to an existing deck
+- **PPT** — a complete deck with a slide for every item at every level, plus an Opportunity Canvas appendix
+- **Google Slides** — the same deck as **PPT**, saved to your Google Drive and opened in Google Slides
 - **Markdown (.md)** — a text export of the full hierarchy, for pasting into Notion, Confluence, GitHub, or any Markdown-friendly tool
-- **HTML (shareable link)** — a server-rendered, responsive snapshot published to a `/share/...` URL; no login required to view
+- **Export as HTML (shareable link)** — a server-rendered, responsive snapshot published to a `/share/...` URL; no login required to view
 
-### Does the full PPT export include every level of the hierarchy?
+### Does the PPT or Google Slides export include every level of the hierarchy?
 
 Yes. Every item at every level gets its own slide. The presentation walks through the sunburst step by step, deconstructing the plan from the center outward.
 
 ### Can I add AI-generated content to my export?
 
-Yes. When exporting as a full PPT presentation, you can optionally enable AI-generated text descriptions per slide and AI-generated speaker notes tuned for internal general, internal executive, or external audiences. All generated content is fully editable in PowerPoint after export.
+Yes. When you export as **PPT** or **Google Slides**, you can optionally enable AI-generated text descriptions per slide and AI-generated speaker notes tuned for internal general, internal executive, or external audiences. All generated content is fully editable in PowerPoint or Google Slides after export.
 
 ### Why aren't the contextual sizing and coloring controls active?
 

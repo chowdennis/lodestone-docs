@@ -68,12 +68,12 @@ More stages means more manual status updates. A stage is only useful if someone 
 
 ## Building a Custom Evaluation Framework
 
-The built-in frameworks (RICE, ICE, WSJF, etc.) cover most prioritization needs, but custom frameworks let you define scoring criteria that reflect your specific business context.
+The built-in methods (Value / Effort and RICE) cover most prioritization needs, but custom frameworks let you define scoring criteria that reflect your specific business context.
 
 ### When to use a custom framework
 - Your team uses internal terminology that doesn't map to standard frameworks
 - You need to score against factors specific to your market (e.g. regulatory compliance, partner dependency)
-- You want a simpler scoring model than RICE or WSJF
+- You want a simpler scoring model than RICE
 
 ### Design tips
 - **Keep inputs to 3–5 fields** — more inputs don't produce better prioritization; they produce more noise

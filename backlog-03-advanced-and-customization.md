@@ -37,7 +37,7 @@ When creating or editing a type in Settings > Taxonomy, Admins can specify which
 
 ### Linking parents directly from the item detail page
 
-Every Backlog item has a **Parents** field in its detail sidebar. You can add or remove parent objects directly from this field without going through the Roadmap module. The search picker respects your configured type constraints — if constraints are set, only objects of allowed parent types appear in the results.
+Every Backlog item has a **Hierarchy** card in the right-hand column of its detail page. Use **+ Add parent** to add parents, or × to remove them, without going through the Roadmap module. The **Add parent** list respects your configured type constraints — if constraints are set, only objects of allowed parent types appear in the results.
 
 An item can have multiple parents. This is useful when the same object contributes to more than one Goal or initiative. Removing a parent connection from the detail page immediately breaks that hierarchical relationship and updates the downstream view in Goals & Objectives accordingly.
 
@@ -45,14 +45,14 @@ An item can have multiple parents. This is useful when the same object contribut
 
 ## Custom Evaluation Criteria
 
-Beyond the built-in frameworks (RICE, ICE, WSJF, etc.), Lodestone allows you to define your own scoring model from scratch. This is useful when your team has a unique set of factors that don't map cleanly to a standard framework.
+Beyond the built-in methods (Value / Effort and RICE), Lodestone allows you to define your own scoring model from scratch. This is useful when your team has a unique set of factors that don't map cleanly to a standard framework.
 
 ### Creating a custom framework
 
 1. Go to Settings > Modules, then select the **Features** sub-tab.
-2. Choose the option to create a custom framework.
+2. Select **Custom**.
 3. Define the individual input fields (e.g. "Strategic Alignment", "Customer Impact", "Tech Risk").
-4. Set the data type for each field (numeric, scale, boolean, etc.).
+4. Set the data type for each field: number, percent, or range.
 5. Define the calculation formula that produces the composite score.
 6. Save. The custom fields and score will now appear in the Backlog and on Feature Detail pages.
 

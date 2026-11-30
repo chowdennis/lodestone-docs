@@ -74,7 +74,7 @@ Roadmaps are expected to evolve. Rather than deleting items that don't make the 
 | Features | Features are the building blocks of every Roadmap. The same Feature can appear in multiple Roadmaps simultaneously. |
 | Releases | Roadmaps answer WHAT and WHY. Releases answer WHEN. A common pattern is to define intent in a Roadmap and track execution in a Release. |
 | Strategy | Roadmaps represent near-to-medium term plans. Strategy covers longer-horizon investment decisions and tradeoffs. |
-| Documents | Opportunity Canvases for Features in a Roadmap are automatically collected and appended to the full PPT export. |
+| Documents | Opportunity Canvases for Features in a Roadmap are automatically collected and appended to the PPT and Google Slides exports. |
 
 ---
 

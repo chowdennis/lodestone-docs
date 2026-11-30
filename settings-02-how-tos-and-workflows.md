@@ -102,7 +102,7 @@ Status stage changes apply immediately across the entire platform — the backlo
 ## Configuring Feature Evaluation Criteria
 
 1. Go to Settings > Modules, then select the **Features** sub-tab.
-2. Select a built-in framework (Value/Effort, RICE, ICE, WSJF, etc.), or choose to create a custom framework.
+2. Select **Value / Effort** or **RICE**, or select **Custom** to build your own.
 3. If creating a custom framework:
    - Define each input field and its data type
    - Define the calculation formula
