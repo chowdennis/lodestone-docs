@@ -27,6 +27,8 @@ If you prefer to write from scratch rather than generate with AI, you can do tha
 4. Choose the option to write manually (rather than generate).
 5. Write directly into the document editor.
 
+![An empty User Stories document with the formatting toolbar and the placeholder "User Stories for this feature".](https://docs-media.lodestone.pm/documents/documents-05-v1.png)
+
 Manual and AI-generated documents are identical once created — both are fully editable going forward.
 
 ---
@@ -77,6 +79,8 @@ If the rewrite fails, Lodestone shows "Could not regenerate the selected text. P
 ## Exporting a Document
 
 Each Document has an **Export** button with three format options: PDF, Markdown, and HTML. Use whichever format fits your destination.
+
+<img src="https://docs-media.lodestone.pm/documents/documents-07-v1.png" alt="A document's Export menu open, listing PDF, Markdown and Export as HTML." width="204" height="144">
 
 ### PDF
 

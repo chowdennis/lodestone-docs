@@ -9,6 +9,8 @@ Home (also called the Dashboard) is the first thing you see when you log into Lo
 
 It is called the **Command Deck**: a five-column view of the full product lifecycle, from raw ideas to shipped releases. Each column represents a distinct phase of the PM's job, and every recent object in your workspace lands in one of those columns.
 
+![The Command Deck's five columns, Collecting Data, Processing Data, Making Plans, Aligning Plans and Executing Plans, each with its most recent Fernhill item.](https://docs-media.lodestone.pm/dashboard/dashboard-01-v1.png)
+
 ---
 
 ## The Five Columns
@@ -34,6 +36,8 @@ Each item in the Dashboard shows:
 - **Detail line** — a brief description (source, count, status, or metadata depending on type)
 - **Type badge** — a color-coded label showing what kind of object it is (ROADMAP, PRD, FEATURE, RELEASE BOARD, etc.)
 - **Time since update** — how long ago the item was last changed ("5m ago", "2h ago", "yesterday")
+
+<img src="https://docs-media.lodestone.pm/dashboard/dashboard-02-v1.png" alt="A Command Deck item: NetSuite two-way sync, Status: In Progress, the key FEAT-014, a FEATURE badge and the date Nov 21." width="325" height="105">
 
 For items in the **Aligning Plans** column, additional context appears:
 - The export format used (PNG, PPT, MD, etc.)

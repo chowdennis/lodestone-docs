@@ -5,6 +5,8 @@
 
 ## What Each Column Contains
 
+![The Collecting Data column with three extracted features and the Processing Data column with the Receipt OCR auto-fill PRD, PRD-001.](https://docs-media.lodestone.pm/dashboard/dashboard-08-v1.png)
+
 ### Collecting Data
 Shows the 8 most recently created Extracts and the 4 most recently updated Competitive Intelligence reports. This column fills when:
 - Transcripts are imported (manually or via Fireflies, Gong, or another integration) and features are extracted
