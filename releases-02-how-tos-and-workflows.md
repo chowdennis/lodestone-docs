@@ -51,6 +51,8 @@ Forecast mode lets you project anticipated progress without changing real status
 2. Move Feature cards to the columns representing their anticipated status.
 3. Export the forecast view as a PNG or PPT to share with stakeholders.
 
+<video src="https://docs-media.lodestone.pm/releases/releases-08-v1.mp4" poster="https://docs-media.lodestone.pm/releases/releases-08-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="The board is switched from Actual to Forecast, each card in the Completed column is tagged Forecast, and it is switched back to Actual with nothing changed."></video>
+
 Forecast changes are saved separately from actual status and persist until you manually clear them. Toggling back to Actual shows the real state — your forecast positions are preserved for when you return to Forecast mode.
 
 > **Use case:** Before a stakeholder check-in, switch to Forecast, move Features to reflect what you expect to be completed by the meeting date, and export that view to share as a "projected status" snapshot.
@@ -88,6 +90,8 @@ Generate internal notes first, export or copy them, then generate again with the
 ## Exporting a Release
 
 Releases can be exported in three formats:
+
+<img src="https://docs-media.lodestone.pm/releases/releases-11-v1.png" alt="The release board's Export menu open, listing PNG, PPT, Google Slides, Markdown and Export as HTML." width="212" height="217">
 
 ### PNG
 A static image of the Kanban board in its current state. Useful for quick sharing in emails, Slack, or documents.

@@ -32,6 +32,8 @@ Roadmaps define intent. Releases track execution against that intent over time.
 ### The Kanban Board
 A Release is displayed as a Kanban board with columns representing status stages. Features appear as cards and move between columns as their status changes. The same status stages used across the platform (configured in Settings) apply here — Not Started, In Progress, Completed by default.
 
+![The Fernhill 5.2 release board with Not Started, In Progress and Completed columns; Receipt OCR auto-fill, Multi-level approval chains and Project and client cost allocation are all in Completed.](https://docs-media.lodestone.pm/releases/releases-01-v1.png)
+
 ### Status as a Single Source of Truth
 Moving a Feature card in a Release updates that Feature's status everywhere — the backlog, other Releases, and any other view. There is no separate Release-specific status. This means your Release board always reflects reality, and a status update in JIRA (via the integration) flows through to your Release automatically.
 
@@ -43,8 +45,12 @@ Every Release has two modes:
 
 Forecast mode lets you communicate expected timelines and upcoming milestones without altering real data. Forecast changes are saved separately and persist until manually cleared — toggling back to Actual shows the real state, but your forecast positions are preserved for next time.
 
+<img src="https://docs-media.lodestone.pm/releases/releases-02-v1.png" alt="The release board's switch between Actual and Forecast, set to Actual." width="186" height="44">
+
 ### Release Notes
 Each Release includes a built-in Release Notes generator. Select the Features you want to include, choose an audience (internal or external), and Lodestone generates a tailored set of notes. Release Notes can be exported as a PDF or copied directly for use elsewhere. A single Release can produce multiple sets of notes — for example, one internal and one external — though regenerating overwrites the previous version.
+
+![An AI-written release note for an External audience, with highlights such as pre-filling expense details from a receipt photo, and the Generate Draft, Copy and Create Bento Grid buttons below it.](https://docs-media.lodestone.pm/releases/releases-03-v1.png)
 
 ---
 
@@ -63,6 +69,8 @@ Each Release includes a built-in Release Notes generator. Select the Features yo
 ## Who Can Create Releases
 
 Any workspace member can create a Release — it is not restricted to admins. A workspace can have multiple Releases running simultaneously, with no limit.
+
+![The Release Boards list with the New Release button and the Fernhill 5.2 release.](https://docs-media.lodestone.pm/releases/releases-04-v1.png)
 
 ---
 

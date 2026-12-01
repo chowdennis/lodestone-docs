@@ -83,6 +83,8 @@ That's a sentence that an executive can react to, question, or affirm — which 
 
 The growth cube is designed to be presented, not just viewed. A few tips for live presentations:
 
+![The row Y2 Q2 highlighted above the growth cube partway through, showing the running totals up to that quarter.](https://docs-media.lodestone.pm/strategy/strategy-11-v1.png)
+
 - **Step through manually** rather than auto-playing — it lets you narrate each interval before advancing
 - **Pause at inflection points** — intervals where the allocation shifts significantly are the most interesting moments to discuss
 - **Use the before/after contrast** — showing where you start and where you end tells the strategic arc more powerfully than any individual frame

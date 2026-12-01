@@ -29,6 +29,8 @@ Yes. Release names can be edited at any time.
 
 No. Forecast mode is completely separate from actual status. Moving a Feature card in Forecast mode does not update the Feature's real status anywhere. Forecast positions are saved separately and persist until manually cleared.
 
+<img src="https://docs-media.lodestone.pm/releases/releases-02-v1.png" alt="The release board's switch between Actual and Forecast, set to Actual." width="186" height="44">
+
 ### Are Forecast changes saved when I toggle back to Actual?
 
 Yes. Forecast positions are saved separately and persist between sessions. When you toggle back to Forecast, your last forecast positions are restored — you don't need to rebuild them each time.
