@@ -13,6 +13,8 @@ The simplest way to get a transcript into Lodestone is to upload it directly.
 4. Upload your transcript file.
 5. Submit. Lodestone's AI will analyze the transcript and generate Extracts.
 
+![The Upload Transcript(s) box: drag and drop files here, or click to browse. Supported formats: .txt, .json, .pdf, .csv, .docx.](https://docs-media.lodestone.pm/extracts/extracts-15-v1.png)
+
 A processing indicator is shown while analysis is in progress. Processing time varies depending on the length of the transcript. There is no notification when Extracts are ready — you'll need to return to the Extracts module and check manually.
 
 > **Tip:** For long transcripts, upload and come back a few minutes later rather than waiting on the page.
@@ -57,6 +59,8 @@ The Extracts room has three tabs:
 
 A summary bar above the tabs shows your total Extracts, how many arrived this week, the number of trends, how many goals are linked to trends (when your organization has goals), and a breakdown by source.
 
+![The top of the Extracts room: the Trends, Search and All Extracts tabs, and a summary bar showing 3 extracts, 0 trends, 0 goals linked and Manual 3.](https://docs-media.lodestone.pm/extracts/extracts-05-v1.png)
+
 ---
 
 ## Filtering and Searching Extracts
@@ -76,6 +80,8 @@ Search matches Feature names, descriptions, quote text, and speaker names as you
 
 - On the **Search** tab, type into **Search feature names, descriptions, and quotes…** to search all your Extracts. Each result shows its source badge and an **Add to Backlog** action.
 - On the **All Extracts** tab, the **Search extracted features…** bar narrows the list in place, so you can act on a smaller batch without scrolling.
+
+<video src="https://docs-media.lodestone.pm/extracts/extracts-06-v1.mp4" poster="https://docs-media.lodestone.pm/extracts/extracts-06-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Typing receipt into the Search tab narrows the results to two extracts, each with its quotes, source badges, and Add to Backlog and Delete buttons."></video>
 
 ---
 
@@ -158,6 +164,8 @@ Sometimes a quote surfaced in an Extract belongs to a Feature that already exist
 4. Confirm. The quote is attached to the selected Feature's quote library.
 
 This is useful when a customer conversation reinforces evidence for something already on your roadmap rather than surfacing a net new idea.
+
+![A purple banner in All Extracts: 1 extracted feature matches existing backlog features, with a Review & Merge into Backlog button.](https://docs-media.lodestone.pm/extracts/extracts-10-v1.png)
 
 ---
 

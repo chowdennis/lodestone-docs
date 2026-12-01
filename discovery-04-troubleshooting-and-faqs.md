@@ -10,6 +10,8 @@ locked tab to see "Connect and verify PostHog in Settings → Integrations." An
 Admin can connect PostHog from Settings → Integrations. After that, open the
 tab and select **Import funnels** to begin.
 
+<img src="https://docs-media.lodestone.pm/discovery/discovery-09-v1.png" alt="Hovering over the locked Usage Analytics tab shows: Connect and verify PostHog in Settings → Integrations." width="565" height="100">
+
 ## Why Is a Drop-off Missing from the Review Queue?
 
 Check that:
@@ -37,6 +39,8 @@ Synthesis brings together data from the other Discovery rooms — Extracts,
 Competitive Intel, and Usage Analytics. If it's locked, give it more to work
 with: add Extracts, run a Competitive Intel report, or connect PostHog. The
 Synthesis page shows which rooms are ready.
+
+![The Synthesis room with nothing to synthesize yet, and links to add an extract, run a Competitive Intel report, or connect a product analytics tool.](https://docs-media.lodestone.pm/discovery/discovery-11-v1.png)
 
 ## Does Regenerating Synthesis Delete Earlier Results?
 
