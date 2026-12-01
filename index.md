@@ -12,9 +12,6 @@ hero:
     - theme: brand
       text: Introduction
       link: /00-introduction-to-lodestone
-    - theme: alt
-      text: Backlog →
-      link: /backlog-01-overview-and-concepts
 
 # The front page groups the module cards under the five key jobs. This list is the
 # one place they live: a new module needs an entry here, under its job (or Other).
