@@ -29,13 +29,13 @@ Click through to the source artifact, make sure the latest changes are in order,
 
 Items are highlighted as new if they were created or updated after the last time you visited the Dashboard. The system records your last visit timestamp when you load the page — anything newer than that gets the cyan highlight.
 
-If you've just logged in for the first time today, everything updated since your last session counts as new.
+Everything since you last opened Home counts as new, so opening it again resets the highlights. Extracts and Documents count only when they're created. On your very first visit, items from the last 24 hours count as new.
 
 ---
 
 ## Can I configure what appears in each column?
 
-The columns and what they contain are fixed. You can reorder the columns by dragging, but you cannot add, remove, or filter the objects within each column. For custom views of your objects, use the individual modules (Backlog, Roadmaps, etc.) where filtering and sorting are available.
+The columns and what they contain are fixed. You can reorder the columns by dragging (until you reload the page), but you cannot add, remove, or filter the objects within each column. For custom views of your objects, use the individual modules (Backlog, Roadmaps, etc.) where filtering and sorting are available.
 
 ---
 
@@ -47,6 +47,6 @@ The Dashboard always shows data for your currently active organization. If you b
 
 ## Why do I see fewer than the expected number of items in a column?
 
-Each column has a maximum number of items it shows (varies by column, typically 6–10). If fewer items appear, it means fewer than that number of objects exist or have been recently updated. There is no way to increase the limit — navigate to the module for a full list.
+Each column shows a limited number of the most recent items (for example, Processing Data shows the 20 most recently updated Documents). Older items are still in their modules. If fewer items appear, fewer objects exist or have been updated recently. There is no way to increase the limit.
 
 ---

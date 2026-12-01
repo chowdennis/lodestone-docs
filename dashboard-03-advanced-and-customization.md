@@ -23,18 +23,18 @@ Items in this column also show a document violation flag if the feature's docume
 Shows up to 6 recently updated Roadmaps, 6 Strategies, and 6 Feature Auctions. This column reflects active planning activity. A roadmap that hasn't been touched recently drops out of the dashboard view; one that's actively being edited or restructured stays visible.
 
 ### Aligning Plans
-Shows the 10 most recent export and sharing events — every time a Roadmap, Strategy, Competitive Intelligence report, or Financial Forecast was exported or shared. This is the column that tracks what has left Lodestone and gone to stakeholders.
+Shows up to 10 recent exports, of Roadmaps, Strategies, Releases, Competitive Intelligence reports and Financial Forecasts, followed by up to 6 recent ARC runs. HTML share links and Document exports aren't listed. This is the column that tracks what has left Lodestone and gone to stakeholders.
 
 Each row shows:
 - What was exported (Roadmap, Strategy, etc.)
-- The format it was exported as (PNG, PPT, MD)
+- The format it was exported as (for example PPTX)
 - Who it was shared with, if applicable
-- A "Newer version available" warning if the source has been updated since the export
+- A "Newer version available" warning if the source has been updated since the export (Roadmaps, Strategies and Competitive Intelligence reports only)
 
 Use this column to maintain the discipline of always sharing current artifacts. If something here shows a warning, your stakeholders may be looking at old information.
 
 ### Executing Plans
-Shows active features (those in "In Progress" or "Completed" status, up to 10), up to 5 active releases, 4 recently updated Release Notes, and 6 recently updated Bento Grids. This is the execution pulse of your workspace — what's actively in flight and what has recently shipped.
+Shows active features (those in "In Progress" or "Completed" status, up to 10), up to 5 recently updated releases (archived ones can appear too), 4 recently updated Release Notes, and 6 recently updated Bento Grids. This is the execution pulse of your workspace — what's actively in flight and what has recently shipped.
 
 ---
 
