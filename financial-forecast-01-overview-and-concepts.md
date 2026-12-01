@@ -57,7 +57,7 @@ Lodestone calculates the following metrics from the model's assumptions:
 Metrics are recalculated automatically whenever assumptions are added or changed.
 
 ### Discount Rate
-The discount rate is used to calculate NPV. It represents the minimum acceptable return on investment (or cost of capital). The default rate is 12%. It can be set per-model or configured as an org-wide default in Financial Forecast settings.
+The discount rate is used to calculate NPV. It represents the minimum acceptable return on investment (or cost of capital). The default rate is 12%. It can be set per-model or configured as an org-wide default in Settings > Modules > Financial Forecast.
 
 ---
 
@@ -93,7 +93,7 @@ Models can be exported as an **Excel (.xlsx) file**, which includes the full ass
 |---|---|
 | Features | Each model belongs to one Feature. The Feature's name, description, and quotes are all accessible within the forecast context. |
 | Extracts / Quotes | Customer quotes linked to a Feature can be attached to individual assumptions as evidence. |
-| Settings | Org-level defaults for discount rate, labor rate, fiscal year start, and launch date are configured in Financial Forecast settings. |
+| Settings | Org-level defaults for discount rate, labor rate, fiscal year start, and launch date are set in Settings > Modules > Financial Forecast. |
 
 ---
 

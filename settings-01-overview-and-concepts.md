@@ -11,9 +11,9 @@ Every change made in Settings applies globally across the workspace — there ar
 
 ---
 
-## The Four Settings Sections
+## The Settings Sections
 
-Settings is organized into four sections:
+Settings is organized into these tabs:
 
 | Section | What it controls |
 |---|---|
@@ -22,6 +22,7 @@ Settings is organized into four sections:
 | Taxonomy | Custom object type definitions, prefixes, top-tier type, and parent/child type constraints |
 | Modules | Strategy defaults, evaluation frameworks, feature status stages, and financial forecast defaults — organized into sub-tabs (Strategy, Features, Financial Forecast) |
 | Integrations | Connections to Fireflies, Gong, Fathom, Granola, tl;dv, Zendesk, Freshdesk, Salesforce, JIRA, Asana, Amplitude, PostHog, and the Lodestone API & MCP |
+| Clone settings | Copying chosen settings from this workspace into another workspace where you're an Admin |
 
 <img src="https://docs-media.lodestone.pm/settings/settings-01-v1.png" alt="Settings tabs Organization, Team, Taxonomy, Modules, Integrations and Clone settings, with Organization open and the Organization Name Fernhill." width="570" height="144">
 
@@ -29,7 +30,7 @@ Settings is organized into four sections:
 
 ## Roles and Permissions
 
-Lodestone has two roles: **Admin** and **Builder**. Admins can do everything in the platform. Builders have access to all planning modules but have specific restrictions in Settings:
+Lodestone has two roles: **Admin** and **Builder**. Admins can do everything in the platform. Builders have access to all planning modules but can only view Settings:
 
 | Action | Admin | Builder |
 |---|---|---|
@@ -37,12 +38,12 @@ Lodestone has two roles: **Admin** and **Builder**. Admins can do everything in 
 | Assign or change member roles | ✓ | ✗ |
 | Connect, configure, or disconnect integrations | ✓ | ✗ |
 | Create, rename, or delete object types (Taxonomy) | ✓ | ✗ |
-| Configure status stages, evaluation criteria, strategy defaults | ✓ | ✓ |
+| Configure status stages, evaluation criteria, strategy defaults | ✓ | ✗ |
 | Assign types to Backlog items | ✓ | ✓ |
 | View connected integrations and their status | ✓ | ✓ |
-| Invite and remove team members | ✓ | ✓ |
+| Invite and remove team members | ✓ | ✗ |
 
-There must always be at least one Admin in a workspace — the last Admin cannot be removed or demoted.
+Keep at least one Admin in every workspace. Lodestone doesn't stop the last Admin from being removed or demoted, and without an Admin nobody can change roles or Settings.
 
 In Settings, Builder restrictions are visually enforced: unavailable fields and sections appear greyed out and non-interactive, with an Admin-required notice displayed. The Features sub-tab under Settings > Modules is hidden entirely for Builders.
 

@@ -8,8 +8,8 @@
 *Admin only.*
 
 1. Go to Settings > Organization.
-2. Update the **Organization Name**, **Description**, or **Logo** as needed.
-3. Save changes.
+2. Edit the **Organization Name** or **Organization Description**, then click **Update**.
+3. To change the logo, click it and choose a JPEG or PNG file. The new logo is saved as soon as it uploads.
 
 ### Writing a strong Organization Description
 The Organization Description is used as context for all AI-generated Documents across the platform. The more specific and accurate it is, the more relevant the AI output will be.
@@ -55,14 +55,15 @@ The organization reappears in every member's organization list, and Lodestone op
 
 ## Inviting Team Members
 
-*Any member can invite; role assignment requires Admin.*
+*Admin only.*
 
 1. Go to Settings > Team.
-2. Enter the new member's email address.
-3. Assign their role — **Admin** or **Builder**.
-4. Send the invitation.
+2. Click **Add member**.
+3. Enter the new member's email address.
+4. Choose their role: **Admin** or **Builder**.
+5. Click **Send Invitation**.
 
-The invited member receives an email with a link to join the workspace. Once they accept, they have immediate access based on their assigned role.
+Lodestone emails them. Someone who already has a Lodestone account is added straight away; anyone else gets an invitation link and has access once they accept.
 
 ---
 
@@ -72,17 +73,20 @@ The invited member receives an email with a link to join the workspace. Once the
 
 1. Go to Settings > Team.
 2. Find the member whose role you want to change.
-3. Update their role to Admin or Builder.
+3. Click **Edit** next to them.
+4. Under **Change Role**, choose Admin or Builder and click **Save Role**.
 
-Role changes take effect immediately. Note that there must always be at least one Admin — you cannot demote the last Admin in a workspace.
+Role changes take effect immediately. Make sure the workspace keeps at least one Admin: Lodestone doesn't stop you from demoting the last one.
 
 ---
 
 ## Removing a Team Member
 
+*Admin only.*
+
 1. Go to Settings > Team.
-2. Find the member you want to remove.
-3. Select Remove.
+2. Click **Edit** next to the member.
+3. Under **Remove from Organization**, click **Remove Member**. There's no confirmation step.
 
 Removed members immediately lose access to the workspace. Their previously created content (Features, Documents, Roadmaps, etc.) remains in the workspace.
 
@@ -91,11 +95,11 @@ Removed members immediately lose access to the workspace. Their previously creat
 ## Configuring Feature Status Stages
 
 1. Go to Settings > Modules, then select the **Features** sub-tab.
-2. To **rename** a stage, click its name and edit it directly.
-3. To **add** a new stage, use the Add Stage option and enter a name.
-4. To **delete** a stage, select the delete option next to it.
+2. To **rename** a stage, type the new name in its box under **Statuses**. It saves when you click away or press Enter.
+3. To **add** a stage, click **+** next to the number of status stages, then rename the new stage.
+4. To **remove** a stage, click **−**. Lodestone removes the stage just before the last one and asks where its Features should go: choose a stage and click **Confirm**.
 
-> **Important:** Deleting a stage moves all Features currently in that stage to the default stage. Review which Features are in the stage before deleting to avoid unexpected status changes.
+> **Important:** Removing a stage moves all Features in it to the stage you choose. Review which Features are in the stage before you remove it to avoid unexpected status changes.
 
 Status stage changes apply immediately across the entire platform — the backlog, all Releases, and every view where Feature status appears.
 
@@ -106,15 +110,30 @@ Status stage changes apply immediately across the entire platform — the backlo
 ## Configuring Feature Evaluation Criteria
 
 1. Go to Settings > Modules, then select the **Features** sub-tab.
-2. Select **Value / Effort** or **RICE**, or select **Custom** to build your own.
-3. If creating a custom framework:
+2. Under **Feature Evaluation Criteria**, select **Value / Effort**, **RICE** or **Custom**. Your choice saves straight away.
+3. For **Custom**, click **Configure** (or **Edit Configuration**), then:
    - Define each input field and its data type
    - Define the calculation formula
-4. Save. The new framework's fields appear in the Feature backlog and on Feature Detail pages.
+4. Click **Save Configuration**. The new framework's fields appear in the Feature backlog and on Feature Detail pages.
 
 Only one evaluation framework is active at a time. Previously entered scores for an inactive framework are preserved and reappear if you switch back.
 
 ![Settings, Modules, Features: the Feature Evaluation Criteria section, with Value / Effort selected and RICE and Custom as the other choices.](https://docs-media.lodestone.pm/backlog/backlog-18-v1.png)
+
+---
+
+## Setting Up Process Rules
+
+*Admin only.*
+
+Process rules flag Features that are missing documents your team expects. For example: when a Feature's RICE Score is 50 or more, it needs a PRD.
+
+1. Go to Settings > Modules, then select the **Features** sub-tab.
+2. Under **Process Rules**, click **+ Add Rule**.
+3. Choose a score under **When**, a comparison under **Is** and a **Value**, then tick the **Required document types**.
+4. Click **Create Rule**.
+
+On every Feature that meets a rule, each required document that isn't finished is marked on the Feature's Documents card as required by a process rule. Rules are advisory: they never block work. To remove a rule, click **Delete** next to it.
 
 ---
 
@@ -127,7 +146,7 @@ Only one evaluation framework is active at a time. Previously entered scores for
 
 Every new Strategy uses this setting, and it can't be chosen per Strategy. Changing it later doesn't change existing Strategies.
 
-<img src="https://docs-media.lodestone.pm/settings/settings-07-v1.png" alt="Settings, Modules, Strategy: the Strategy Model setting, "How do you define strategy?", with Top Down selected and Bottom Up as the other choice." width="570" height="220">
+<img src="https://docs-media.lodestone.pm/settings/settings-07-v1.png" alt="Settings, Modules, Strategy: the Strategy Model setting, 'How do you define strategy?', with Top Down selected and Bottom Up as the other choice." width="570" height="220">
 
 ---
 
@@ -142,28 +161,34 @@ The Taxonomy tab lets you define the object types available in your workspace �
 ### Creating a new object type
 
 1. Go to Settings > Taxonomy.
-2. Click **Add Type**.
-3. Enter a **Name** (e.g. "Epic") and a **Prefix** of 2–8 uppercase letters (e.g. "EPIC"). The prefix is used to generate typed IDs like EPIC-001.
+2. Click **New Type**.
+3. Enter a **Name** (e.g. "Epic") and a short **Prefix** of uppercase letters or digits (e.g. "EPIC"). The prefix is used to generate typed IDs like EPIC-001.
 4. Optionally configure **Allowed Parent Types** and **Allowed Child Types** to define valid hierarchy relationships for this type.
-5. Save. The new type is immediately available for assignment in the Backlog.
+5. Click **Create**. The new type is immediately available for assignment in the Backlog.
 
-> **Note:** The prefix cannot be changed after items have been assigned this type, as doing so would invalidate existing typed IDs. Choose prefixes deliberately.
+> **Note:** You can change a prefix later, but it rewrites the typed ID of every item of that type. Choose prefixes deliberately.
 
 ### Renaming an object type
 
-Type names can be updated at any time from Settings > Taxonomy without affecting typed IDs — the prefix and sequential counter remain stable regardless of the display name.
+Type names can be updated at any time from Settings > Taxonomy (click **Edit** next to the type) without affecting typed IDs — the prefix and sequential counter remain stable regardless of the display name.
+
+### Changing a prefix
+
+1. Go to Settings > Taxonomy and click **Edit** next to the type.
+2. Under **Rename Prefix**, enter the new prefix and click **Save and rename IDs**.
+
+Every item of that type gets a new typed ID (for example, EPIC-004 becomes INIT-004). The old IDs keep working, so existing references still find the item.
 
 ### Deleting an object type
 
-Deleting a type requires reassigning all items currently using it. The delete dialog lists the number of items affected and prompts you to choose a replacement type. Items are reassigned before the type is removed.
+To delete a type, click **Delete** next to it. If items use the type, choose where they go under **Reassign to**, then click **Reassign and Delete**. The moved items get new IDs from their new type, and their old IDs keep working. Default types can't be deleted, only renamed.
 
 ### Setting the top-tier type
 
 The top-tier type represents the highest level in your hierarchy. To change it:
 
 1. Go to Settings > Taxonomy.
-2. Use the **Top-Tier Type** selector to choose the type that should sit at the top of your object hierarchy.
-3. Save.
+2. Under **Top-tier Object Type**, choose the type that should sit at the top of your object hierarchy. The change saves straight away.
 
 ---
 
@@ -178,15 +203,28 @@ Currently available: Fireflies, Gong, Fathom, Granola, tl;dv, Zendesk, Freshdesk
 
 ---
 
+## Copying Settings to Another Workspace
+
+You need the Admin role in the workspace you copy into.
+
+1. Go to Settings > Clone settings.
+2. Under **Target workspace**, choose the workspace to copy into.
+3. Under **Tabs to clone**, tick what to copy: Organization (description and logo), Taxonomy, Modules > Strategy, Modules > Features (evaluation method, custom fields and formula, status stages and process rules) and Modules > Financial Forecast.
+4. Check any warnings that appear, then click **Clone settings**.
+
+Team members and integrations are never copied. Where the other workspace already has its own settings, Lodestone keeps them and merges what overlaps. The copy either completes in full or not at all.
+
+---
+
 ## Setting Up Multi-Factor Authentication
 
 Multi-factor authentication (MFA) is a personal account setting — it applies to your individual login, not to the organization. MFA is available to all users regardless of role.
 
-To access MFA settings, navigate to **Account > Multi-Factor Authentication** (this is separate from org-level Settings).
+To open MFA settings, click your name at the bottom of the left-hand navigation, then **Multi-Factor Authentication** (this is separate from org-level Settings).
 
 ### TOTP (Authenticator App)
 
-1. Select **Authenticator App**.
+1. Click **Enable via Authenticator**.
 2. Scan the QR code displayed on screen with your authenticator app (such as Google Authenticator, Authy, or 1Password).
 3. Enter the verification code from your app to confirm setup.
 
@@ -194,11 +232,13 @@ Once set up, you will be prompted to enter a code from your authenticator app on
 
 ### SMS
 
-1. Select **SMS**.
-2. Enter your mobile phone number.
+1. Click **Enable via SMS**.
+2. Enter your mobile phone number, including the country code, and click **Send SMS**.
 3. Enter the verification code sent to your phone to confirm setup.
 
 Once set up, you will receive a text message with a verification code on each login.
+
+If MFA is already on, the same buttons switch you to the other method.
 
 ---
 
@@ -206,20 +246,20 @@ Once set up, you will receive a text message with a verification code on each lo
 
 Passkeys are a personal account setting — they apply to your individual login and are available to all users regardless of role. A passkey lets you sign in using your device's biometric sensor (fingerprint, face), PIN, or a hardware security key — no password required.
 
-To access passkey settings, navigate to **Account > Passkeys** (separate from org-level Settings).
+To open passkey settings, click your name at the bottom of the left-hand navigation, then **Passkeys** (separate from org-level Settings).
 
 ### Registering a passkey
 
 1. Go to **Account > Passkeys**.
 2. Optionally enter a name for the passkey (e.g. "MacBook Touch ID") to identify it later.
-3. Click **Add Passkey**.
+3. Click **Create passkey**.
 4. Follow your device's prompt to complete registration using your fingerprint, face, or PIN.
 
 Once registered, you can sign in to Lodestone using the passkey instead of your password. When you next sign in from the same device, a "Continue with Passkey" button appears on the login page.
 
 ### Setting up a passkey from the login prompt
 
-After signing in, Lodestone may show a one-time prompt to set up a passkey. You can click **Set up passkey** to register immediately, **Maybe later** to be prompted again next time, or **Don't ask again** to permanently dismiss the prompt.
+After signing in, Lodestone may show a one-time prompt to set up a passkey. You can click **Set up passkey** to register immediately, **Maybe later** to be prompted again next time, or **Don't ask again** to stop the prompt in that browser.
 
 ### Removing a passkey
 

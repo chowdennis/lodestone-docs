@@ -94,20 +94,20 @@ Unless someone specifically needs to change org-level settings or connect and co
 Admins can change the Organization Description, reassign roles, and archive the organization. Limit Admin access to people who actively manage the workspace — typically the PM lead, product ops, or whoever owns the Lodestone setup.
 
 ### Always maintain a backup Admin
-Since there must always be at least one Admin, make sure more than one person holds the Admin role. If the sole Admin leaves the company or loses access, you'll want a backup who can manage the workspace.
+Lodestone doesn't stop the last Admin from being removed or demoted, so make sure more than one person holds the Admin role. If the sole Admin leaves the company or loses access, you'll want a backup who can manage the workspace.
 
 ---
 
 ## Financial Forecast Defaults
 
-The Financial Forecast module has a set of org-level defaults that apply to all new financial models created in the workspace. These are configured from within the Financial Forecast module (via its Compare view or Settings link), not from the main Settings module.
+The Financial Forecast module has a set of org-level defaults that apply to all new financial models created in the workspace. Set them in Settings > Modules, on the **Financial Forecast** sub-tab, then click **Save settings**.
 
 | Setting | Default | What it does |
 |---|---|---|
-| Discount Rate | 12% | Rate used to calculate NPV in all new models |
-| Labor Rate | $15,000/month | Default cost per engineer for effort-based assumptions |
-| Fiscal Year Start | January (month 1) | Affects how metrics are reported relative to your fiscal year |
-| Launch Month / Year | Current year, month 1 | Default launch date used when no per-assumption start month is set |
+| Default discount rate | 12% | Rate used to calculate NPV in all new models |
+| Blended engineering labor rate | $15,000/month | Default cost per engineer for effort-based assumptions |
+| Fiscal year start | January (month 1) | Affects how metrics are reported relative to your fiscal year |
+| Default project launch | Current year, month 1 | Default launch date used when no per-assumption start month is set |
 
 Changing org-level defaults does not retroactively update existing models — they apply only to new models. Individual models can always override the org defaults at the model level.
 

@@ -7,11 +7,11 @@
 
 ### Who can access Settings?
 
-Both Admins and Builders can access Settings, but they have different permissions. Builders cannot update the organization name, description, or logo; assign or change member roles; or connect, configure, or disconnect integrations. Admins can do everything.
+Both Admins and Builders can open Settings, but Builders can only view it. Only Admins can make changes there, such as the organization details, roles, status stages, evaluation criteria, the strategy default, Taxonomy and integrations.
 
 ### What's the difference between Admin and Builder?
 
-Admins have full access to all platform features and Settings. Builders have full access to all planning modules (Features, Roadmaps, Releases, Strategy, Documents, Auctions, Extracts) but cannot change organization-level identity, manage roles, or connect and configure integrations.
+Admins have full access to all platform features and Settings. Builders have full access to all planning modules (Features, Roadmaps, Releases, Strategy, Documents, Auctions, Extracts) but can only view Settings.
 
 ### Can I change a member's role after they've joined?
 
@@ -19,7 +19,7 @@ Yes. Admins can change any member's role at any time from Settings > Team. Chang
 
 ### Is there always at least one Admin required?
 
-Yes. Lodestone enforces a minimum of one Admin per workspace. You cannot remove or demote the last Admin.
+Lodestone doesn't enforce it: the last Admin can be removed or demoted. Keep at least two Admins so someone can always manage roles and Settings.
 
 ### What happens when an organization is archived?
 
@@ -31,7 +31,7 @@ Global. All Settings apply across the entire workspace. There are no per-user ov
 
 ### What happens to Features when I delete a status stage?
 
-Features currently in the deleted stage are automatically moved to the default stage. Review which Features are in the stage before deleting to avoid unexpected status changes across your backlog and Release boards.
+When you remove a stage, Lodestone asks which stage its Features should move to. Review which Features are in the stage before removing it to avoid unexpected status changes across your backlog and Release boards.
 
 ### Can I have more than one evaluation framework active at the same time?
 
@@ -43,7 +43,7 @@ It decides the approach for every new Strategy and can't be overridden when you 
 
 ### Can Builders invite new team members?
 
-Yes. Any member can invite new members. However, only Admins can assign or change roles — Builders cannot promote someone to Admin or demote an Admin to Builder.
+No. Only Admins can invite new members and assign or change roles.
 
 ### Who can create and delete object types in Taxonomy?
 
@@ -51,11 +51,11 @@ Only Admins can create, rename, or delete object types in Settings > Taxonomy. A
 
 ### Can I rename an object type prefix after items have been assigned to it?
 
-No. Prefixes are locked once items have been assigned to the type, because changing the prefix would alter existing typed IDs (e.g. FEAT-001 → NEWFEAT-001). Typed IDs are designed to be stable references. If you need a different prefix, create a new type with the correct prefix and reassign items to it.
+Yes. In Settings > Taxonomy, click **Edit** next to the type and use **Rename Prefix**. Every item of that type gets a new typed ID (for example, FEAT-001 becomes NEWFEAT-001), and the old IDs keep working, so existing references still resolve.
 
 ### What happens to items when I delete an object type?
 
-You must reassign all items currently using the type before deletion is allowed. The delete dialog shows the count of affected items and asks you to select a replacement type. Items are moved to the replacement type, and the original type is then removed.
+You must reassign all items currently using the type before deletion is allowed. The delete dialog shows the count of affected items and asks you to select a replacement type. Items are moved to the replacement type, and the original type is then removed. The moved items get new IDs from the replacement type; their old IDs keep working.
 
 ### Can passkeys replace my password?
 
@@ -75,7 +75,7 @@ The most common cause is a missing or vague Organization Description. Go to Sett
 
 ### A team member can't access certain Settings options
 
-Check their role. In Settings, Builder restrictions are visually enforced — unavailable fields and sections appear greyed out and non-interactive, and an Admin-required notice is displayed. Builders cannot change the organization name, description, or logo; assign roles; or connect Gong. The Features sub-tab under Settings > Modules is hidden entirely for Builders.
+Check their role. In Settings, Builder restrictions are visually enforced — unavailable fields and sections appear greyed out and non-interactive, and an Admin-required notice is displayed. Builders can view Settings but can't change anything there, including the organization details, roles and integrations. The Features sub-tab under Settings > Modules is hidden entirely for Builders.
 
 If the team member needs these capabilities, an Admin can promote them to Admin from Settings > Team.
 
@@ -87,11 +87,11 @@ This happens when a status stage is deleted — Features in that stage are autom
 
 ### The evaluation scores have disappeared from the Feature backlog
 
-You've likely switched evaluation frameworks. Previously entered scores aren't deleted — they're preserved for the inactive framework. Switch back to the previous framework in Settings > Modules > Feature Evaluation Criteria to restore visibility of those scores.
+You've likely switched evaluation frameworks. Previously entered scores aren't deleted — they're preserved for the inactive framework. Switch back to the previous framework in Settings > Modules > Features, under **Feature Evaluation Criteria**, to restore visibility of those scores.
 
-### I can't remove the last Admin from the workspace
+### Nobody in the workspace is an Admin
 
-This is a safeguard — there must always be at least one Admin. To remove the current Admin, first promote another member to Admin, then remove or demote the original.
+This can happen if the last Admin was removed or demoted; Lodestone doesn't prevent it. Without an Admin, nobody can change roles or Settings, and there's currently no way to restore Admin access. That's why it's important to keep at least two Admins.
 
 ### A Builder is trying to create or delete an object type in Taxonomy but can't
 

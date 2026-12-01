@@ -5,7 +5,7 @@
 
 ## Configuring Org-Level Defaults
 
-Financial Forecast has a settings page at the organization level that sets defaults applied to all new models. Access it from the Compare view or via the Settings link in any model view.
+Organization-wide defaults for new models are set in Settings > Modules, on the **Financial Forecast** sub-tab. Click **Save settings** after changing them.
 
 | Setting | What it controls |
 |---|---|
