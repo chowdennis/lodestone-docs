@@ -24,6 +24,8 @@ A strong description covers:
 
 That level of specificity produces meaningfully better Document output than "We build software for businesses."
 
+![Settings, Organization: the Organization Name Fernhill and the Organization Description, with the Update button.](https://docs-media.lodestone.pm/documents/documents-09-v1.png)
+
 ---
 
 ## Archiving and Unarchiving Your Organization
@@ -97,6 +99,8 @@ Removed members immediately lose access to the workspace. Their previously creat
 
 Status stage changes apply immediately across the entire platform — the backlog, all Releases, and every view where Feature status appears.
 
+![Settings, Modules, Features: the Statuses section with three status stages, Not Started, In Progress and Completed.](https://docs-media.lodestone.pm/backlog/backlog-19-v1.png)
+
 ---
 
 ## Configuring Feature Evaluation Criteria
@@ -110,6 +114,8 @@ Status stage changes apply immediately across the entire platform — the backlo
 
 Only one evaluation framework is active at a time. Previously entered scores for an inactive framework are preserved and reappear if you switch back.
 
+![Settings, Modules, Features: the Feature Evaluation Criteria section, with Value / Effort selected and RICE and Custom as the other choices.](https://docs-media.lodestone.pm/backlog/backlog-18-v1.png)
+
 ---
 
 ## Setting the Strategy Default
@@ -121,6 +127,8 @@ Only one evaluation framework is active at a time. Previously entered scores for
 
 Every new Strategy uses this setting, and it can't be chosen per Strategy. Changing it later doesn't change existing Strategies.
 
+<img src="https://docs-media.lodestone.pm/settings/settings-07-v1.png" alt="Settings, Modules, Strategy: the Strategy Model setting, "How do you define strategy?", with Top Down selected and Bottom Up as the other choice." width="570" height="220">
+
 ---
 
 ## Configuring Object Types (Taxonomy)
@@ -128,6 +136,8 @@ Every new Strategy uses this setting, and it can't be chosen per Strategy. Chang
 *Admin only.*
 
 The Taxonomy tab lets you define the object types available in your workspace — such as Epics, Bugs, or Tasks — in addition to the built-in Feature type.
+
+![Settings, Taxonomy: the object types table with Goal marked Top tier, and the Top-tier Object Type setting showing Goal (GOAL).](https://docs-media.lodestone.pm/goals/goals-07-v1.png)
 
 ### Creating a new object type
 
