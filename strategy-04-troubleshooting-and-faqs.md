@@ -49,6 +49,8 @@ Nothing. Features are unaffected by archiving a Strategy. They remain in the Fea
 
 Both options are available. You can let it play through automatically or step through intervals manually. Stepping manually is useful when presenting live — it lets you pause and narrate each interval before advancing.
 
+<img src="https://docs-media.lodestone.pm/strategy/strategy-12-v1.png" alt="The growth cube's step back, play and step forward buttons." width="130" height="46">
+
 ---
 
 ## Common Issues

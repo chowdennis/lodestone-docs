@@ -21,6 +21,8 @@ Forecast positions are saved separately from actual status and persist until man
 ### Exporting Forecast views
 Both Actual and Forecast views can be exported as PNG or PPT. A common pattern is to export both and share them side by side — "here's where we are today, and here's where we expect to be by [date]."
 
+![The release board in Forecast mode: the switch is on Forecast beside the Export button, and each card in the Completed column is tagged Forecast.](https://docs-media.lodestone.pm/releases/releases-13-v1.png)
+
 ---
 
 ## Writing Effective Release Notes

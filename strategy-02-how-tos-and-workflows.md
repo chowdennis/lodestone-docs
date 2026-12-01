@@ -49,6 +49,8 @@ Each time interval has an optional Comment field. Comments appear as text on the
 1. Click the Comment field for a time interval.
 2. Enter a short note capturing the narrative context for that interval — what is the strategic focus, what is shifting, and why.
 
+![The first eight quarters of the strategy table, with comments beside Y1 Q1, Y1 Q4 ("Capture is solid. Investment shifts to closing the books.") and Y2 Q4 ("Automation has matured. Enterprise controls catch up.").](https://docs-media.lodestone.pm/strategy/strategy-05-v1.png)
+
 Comments are particularly valuable in exported presentations, where they give each slide a narrative anchor beyond the growth cube visual.
 
 ---
@@ -60,6 +62,8 @@ Strategic dimension names can be changed at any time, even after the strategy ta
 1. Click the axis name at the top of the relevant column.
 2. Edit the name directly.
 
+![The X-Axis, Y-Axis and Z-Axis boxes set to Field Capture, Finance Automation and Enterprise Readiness.](https://docs-media.lodestone.pm/strategy/strategy-06-v1.png)
+
 Renaming an axis does not affect any values in the table — it only changes the label.
 
 ---
@@ -67,6 +71,8 @@ Renaming an axis does not affect any values in the table — it only changes the
 ## Adding or Removing Time Intervals
 
 Time intervals (rows) can be added or removed after a strategy has been created.
+
+<img src="https://docs-media.lodestone.pm/strategy/strategy-07-v1.png" alt="The Total Length setting showing 12." width="182" height="70">
 
 - To **add** an interval, use the option to append a row to the table.
 - To **remove** an interval, delete the relevant row.
@@ -81,6 +87,8 @@ The growth cube visualization is available alongside the strategy table.
 
 - Use the **play** button to animate through intervals automatically
 - Use the **manual step** controls to move through intervals one at a time
+
+<video src="https://docs-media.lodestone.pm/strategy/strategy-08-v1.mp4" poster="https://docs-media.lodestone.pm/strategy/strategy-08-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Play is pressed and the growth cube builds up quarter by quarter from Y1 Q1 to Y3 Q4 as each table row is highlighted, then playback is paused."></video>
 
 Stepping through manually is useful when presenting — it lets you pause at each interval and narrate the strategic shift before moving on.
 
@@ -106,6 +114,8 @@ Archiving removes the Strategy from your active list but preserves it for refere
 ## Exporting a Strategy
 
 Strategies can be exported as a PPT slide deck or as Markdown.
+
+<img src="https://docs-media.lodestone.pm/strategy/strategy-09-v1.png" alt="The strategy's Export menu open, listing PPT, Google Slides, Markdown and Export as HTML." width="207" height="186">
 
 ### PPT export
 

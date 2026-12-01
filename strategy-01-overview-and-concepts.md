@@ -54,6 +54,8 @@ Strategies are visualized using a **growth cube** — an animated 3D representat
 
 Each frame of the animation represents one time interval. The cube can play through automatically or be stepped through manually, making it easy to walk an audience through the strategic arc of your plan — how you're investing early, where you shift emphasis over time, and what tradeoffs you're making at each stage.
 
+![The last row, Y3 Q4, highlighted above the growth cube, which shows the running totals of all twelve quarters for Field Capture, Finance Automation and Enterprise Readiness.](https://docs-media.lodestone.pm/strategy/strategy-02-v1.png)
+
 ---
 
 ## Strategy as a Table
@@ -63,6 +65,8 @@ Under the hood, every Strategy is a table with:
 - A user-defined number of **rows** — one for each time interval
 
 The table drives the growth cube visualization. As you fill in values, the cube updates to reflect your investment allocation across dimensions and over time.
+
+![The Fernhill Three-Year Strategy table: twelve quarters from Y1 Q1 to Y3 Q4 with values for Field Capture, Finance Automation and Enterprise Readiness, and comments on four rows.](https://docs-media.lodestone.pm/strategy/strategy-01-v1.png)
 
 ---
 
@@ -86,6 +90,8 @@ The **constraint of exactly three dimensions is intentional**. It forces meaning
 ## Two Approaches: Top-Down and Bottom-Up
 
 Lodestone supports two fundamentally different ways of building a Strategy. The approach is chosen at creation and cannot be changed afterward.
+
+<img src="https://docs-media.lodestone.pm/strategy/strategy-03-v1.png" alt="The label Top Down above the strategy name Fernhill Three-Year Strategy." width="312" height="66">
 
 ### Top-Down
 Values are entered manually as plain numbers representing relative emphasis. No unit is enforced — the numbers are directional signals, not precise resource allocations. Top-down is favored when the goal is alignment on direction rather than grounding in execution detail.
