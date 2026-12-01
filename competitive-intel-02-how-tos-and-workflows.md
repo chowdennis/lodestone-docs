@@ -85,7 +85,7 @@ Once a report is completed, you can send it to the Extracts module to surface pr
 1. Open a completed report.
 2. Click **Extract Features from Report**.
 3. You are redirected to the Extracts module, where the AI analyzes the report and surfaces ideas as extract cards.
-4. Review the extracts as you would any other extract — add ideas to your backlog or dismiss them.
+4. Review the extracts as you would any other extract — add ideas to your backlog or delete them.
 
 Extracts sourced from a competitive intelligence report carry an **Intel Report** badge, distinguishing them from transcript-sourced ideas.
 

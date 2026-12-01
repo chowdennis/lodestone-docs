@@ -18,8 +18,8 @@ Discovery is the workspace for gathering and combining evidence before deciding 
 
 Usage Analytics unlocks once PostHog is connected and verified in Settings →
 Integrations. Until then, its tab shows a lock. Synthesis brings together data
-from the other Discovery rooms, so add Extracts, run a Competitive Intel report,
-or connect PostHog before you generate it.
+from the other Discovery rooms, so generate trends in Extracts, run a Competitive
+Intel report, or connect PostHog and sync a funnel before you generate it.
 
 ## Discovery Creates Features
 

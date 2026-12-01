@@ -36,9 +36,9 @@ This separation is intentional — it keeps your backlog clean and ensures that 
 Every Extract requires one of two actions:
 
 - **Add to Backlog** — promotes the Extract to a Feature, carrying over the Feature Name and Description
-- **Dismiss** — permanently deletes the Extract
+- **Delete** — permanently deletes the Extract, straight away and without a confirmation
 
-There is no intermediate state, no "maybe later" pile, and no way to recover a dismissed Extract. The module is designed to be decisive.
+There is no intermediate state, no "maybe later" pile, and no way to recover a deleted Extract. The module is designed to be decisive.
 
 ### Noise Is Expected
 
@@ -93,6 +93,7 @@ Each Extract displays a **source badge** indicating where it came from. This mak
 | Manual | Transcript uploaded directly by a team member |
 | Zendesk | Support ticket synced from Zendesk |
 | Freshdesk | Support ticket synced from Freshdesk |
+| Fathom, Granola, tl;dv | Transcript imported from that tool |
 | Intel Report | Extracted from a Competitive Intelligence report |
 
 Source context is preserved when an Extract is promoted to a Feature — the source information carries over into the Feature's quote library.
@@ -101,9 +102,9 @@ Source context is preserved when an Extract is promoted to a Feature — the sou
 
 ## Supported Inputs
 
-Extracts works with **meeting transcripts in text format**, **Zendesk and Freshdesk support tickets**, and **Competitive Intelligence reports**. Audio and video files are out of scope — these are handled upstream by recording platforms like Fireflies or Gong, which produce transcripts that are then brought into Lodestone.
+Extracts works with **meeting transcripts** (text, PDF, Word, CSV or JSON files), **Zendesk and Freshdesk support tickets**, and **Competitive Intelligence reports**. Audio and video files are out of scope — these are handled upstream by recording platforms like Fireflies or Gong, which produce transcripts that are then brought into Lodestone.
 
-Transcripts can be uploaded manually, imported directly via the Fireflies or Gong integrations, or fed from a completed Competitive Intelligence report via the Extract Features from Report action in Competitive Intel. Support tickets arrive through the Zendesk and Freshdesk integrations.
+Transcripts can be uploaded manually, imported from a connected transcript tool such as Fireflies, Gong, Fathom, Granola or tl;dv, or fed from a completed Competitive Intelligence report via the Extract Features from Report action in Competitive Intel, or with **From Competitor Reports** on the **All Extracts** tab. Support tickets arrive through the Zendesk and Freshdesk integrations.
 
 ---
 
