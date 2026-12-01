@@ -83,7 +83,7 @@ If the team member needs these capabilities, an Admin can promote them to Admin 
 
 ### Features have moved to the wrong status after a Settings change
 
-This happens when a status stage is deleted — Features in that stage are automatically moved to the default stage. If this caused unexpected changes, manually update the affected Features to the correct stage. Going forward, review which Features are in a stage before deleting it.
+This happens when a status stage is removed — Features in that stage move to the stage chosen at the time. If this caused unexpected changes, manually update the affected Features to the correct stage. Going forward, review which Features are in a stage before deleting it.
 
 ### The evaluation scores have disappeared from the Feature backlog
 

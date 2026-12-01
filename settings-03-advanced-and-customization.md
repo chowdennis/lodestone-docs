@@ -124,7 +124,7 @@ A quick reference for understanding the ripple effects of Settings changes:
 | Organization Description | All future AI-generated Documents |
 | Organization Name / Logo | Workspace display only |
 | Status Stage renamed | Feature backlog, all Releases, all Feature views |
-| Status Stage deleted | Feature backlog, Releases — affected Features move to default stage |
+| Status Stage removed | Feature backlog, Releases — affected Features move to the stage you choose |
 | Evaluation Framework changed | Feature backlog display, Feature Detail pages |
 | Strategy Default changed | The approach every new Strategy uses |
 | Integration connected / disconnected | Extracts (transcript integrations, Zendesk, Freshdesk), Feature sync (JIRA, Asana), Discovery (Amplitude, PostHog) |
