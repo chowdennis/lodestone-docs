@@ -111,6 +111,8 @@ The Financial Forecast module has a set of org-level defaults that apply to all 
 
 Changing org-level defaults does not retroactively update existing models — they apply only to new models. Individual models can always override the org defaults at the model level.
 
+<img src="https://docs-media.lodestone.pm/settings/settings-10-v1.png" alt="Settings, Modules, Financial Forecast: Financial Forecast Defaults with a default discount rate of 12%, a blended engineering labor rate of 15000 dollars a month, fiscal year start January, default project launch January 2026, and the Save settings button." width="570" height="586">
+
 ---
 
 ## Settings Propagation: What Changes What

@@ -79,6 +79,8 @@ Check their role. In Settings, Builder restrictions are visually enforced — un
 
 If the team member needs these capabilities, an Admin can promote them to Admin from Settings > Team.
 
+<img src="https://docs-media.lodestone.pm/settings/settings-01-v1.png" alt="Settings tabs Organization, Team, Taxonomy, Modules, Integrations and Clone settings, with Organization open and the Organization Name Fernhill." width="570" height="144">
+
 ### Features have moved to the wrong status after a Settings change
 
 This happens when a status stage is deleted — Features in that stage are automatically moved to the default stage. If this caused unexpected changes, manually update the affected Features to the correct stage. Going forward, review which Features are in a stage before deleting it.

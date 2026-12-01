@@ -23,6 +23,8 @@ Settings is organized into four sections:
 | Modules | Strategy defaults, evaluation frameworks, feature status stages, and financial forecast defaults — organized into sub-tabs (Strategy, Features, Financial Forecast) |
 | Integrations | Connections to Fireflies, Gong, Fathom, Granola, tl;dv, Zendesk, Freshdesk, Salesforce, JIRA, Asana, Amplitude, PostHog, and the Lodestone API & MCP |
 
+<img src="https://docs-media.lodestone.pm/settings/settings-01-v1.png" alt="Settings tabs Organization, Team, Taxonomy, Modules, Integrations and Clone settings, with Organization open and the Organization Name Fernhill." width="570" height="144">
+
 ---
 
 ## Roles and Permissions
