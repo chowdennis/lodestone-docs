@@ -55,9 +55,9 @@ Not every document is useful at every stage of a Feature's lifecycle. A rough gu
 |---|---|
 | Early discovery / idea validation | Opportunity Canvas |
 | Stakeholder alignment | Opportunity Canvas, PRD |
-| Engineering handoff | PRD, User Stories, Prototype Prompt |
+| Engineering handoff | PRD, User Stories, Prototype |
 | QA and testing | UAT Test Plan |
-| Launch preparation | Customer Email, Blog Post, Social Posts |
+| Launch preparation | Announcements (Email, Blog, social posts) |
 | User enablement | User Guide Documentation |
 
 Using the right document at the right stage avoids producing artifacts that nobody reads and keeps your effort focused where it matters.
@@ -66,7 +66,7 @@ Using the right document at the right stage avoids producing artifacts that nobo
 
 ## Using the Prototype Prompt
 
-The Prototype Prompt is a document type with a specific use case: it generates a prompt designed to be pasted directly into an AI prototyping tool (such as v0, Bolt, or similar).
+The **Prototype** tab has a specific use case: it generates a prompt designed to be pasted directly into an AI prototyping tool (such as v0, Bolt, or similar).
 
 The Prototype Prompt is optimized for the following AI prototyping tools:
 
@@ -75,7 +75,7 @@ The Prototype Prompt is optimized for the following AI prototyping tools:
 - **Replit**
 - **Bolt**
 
-Copy the generated prompt and paste it directly into any of these tools to get a working prototype of your Feature concept without writing the prompt yourself.
+Click **Copy** to copy the generated prompt, or use the tab's links to open one of these tools, and paste it directly into any of these tools to get a working prototype of your Feature concept without writing the prompt yourself.
 
 ---
 
@@ -100,7 +100,7 @@ This means keeping your Opportunity Canvases up to date pays dividends every tim
 
 ## Documents and Permissions
 
-Any team member can generate, edit, export, and delete Documents — deletion is not restricted to admins. Admin-level configuration such as the Organization Description (which affects AI output quality across all documents) is restricted to admins.
+Admins and Builders can generate, edit and export Documents. There's no delete button for a Document: to remove its content, clear the text in the editor. Deleting the Feature deletes its Documents. Admin-level configuration such as the Organization Description (which affects AI output quality across all documents) is restricted to admins.
 
 ---
 

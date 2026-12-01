@@ -8,10 +8,9 @@
 AI generation is the fastest way to produce a Document. Lodestone uses the Feature Name, Feature Description, and your Organization Description from Settings to produce a structured first draft.
 
 1. Open the Feature Detail page by clicking a Feature name in the backlog.
-2. Navigate to the Documents section.
-3. Select the document type you want to generate (e.g. Opportunity Canvas, PRD, User Stories).
-4. Click Generate.
-5. Review the output — all content is fully editable from this point forward.
+2. Click the tab for the document type you want, for example **Product Requirements Document**, **Opportunity Canvas** or **User Stories**. Emails, blog posts and social posts are on the **Announcements** tab.
+3. Click **Generate Draft**.
+4. Review the output — all content is fully editable from this point forward.
 
 > **Tip:** The richness of your Feature Description has a direct impact on output quality. A one-sentence description produces a generic draft. A well-written paragraph that explains the problem, the user, and the intended outcome produces a significantly more useful starting point.
 
@@ -22,10 +21,8 @@ AI generation is the fastest way to produce a Document. Lodestone uses the Featu
 If you prefer to write from scratch rather than generate with AI, you can do that too.
 
 1. Open the Feature Detail page.
-2. Navigate to the Documents section.
-3. Select the document type.
-4. Choose the option to write manually (rather than generate).
-5. Write directly into the document editor.
+2. Click the tab for the document type.
+3. Click into the empty editor, which shows a placeholder such as "User Stories for this feature", and start typing. It saves as you type.
 
 ![An empty User Stories document with the formatting toolbar and the placeholder "User Stories for this feature".](https://docs-media.lodestone.pm/documents/documents-05-v1.png)
 
@@ -38,8 +35,8 @@ Manual and AI-generated documents are identical once created — both are fully 
 All Documents are editable at any time, regardless of how they were created.
 
 1. Open the Feature Detail page.
-2. Find the Document you want to edit in the Documents section.
-3. Click into the document to open the rich text editor.
+2. Click the Document's tab.
+3. Click into the text.
 4. Use the formatting toolbar to apply bold, italic, headings, lists, and other formatting.
 5. Edit content directly in the editor.
 
@@ -68,7 +65,7 @@ When only part of a Document needs work — a weak paragraph, a vague list of re
 
 Lodestone rewrites the selected passage to fit the text around it, keeps its formatting (headings, lists, bold), and saves the Document right away. The rest of the Document doesn't change.
 
-**Regenerate Selection** is available only while text is selected. It works on every Document type and announcement except Release Notes.
+**Regenerate Selection** is available only while text is selected. It works on every Document type except the announcements on the **Announcements** tab.
 
 > **Tip:** The rewrite is a substantial rework, not a light rephrase. If you only want a small wording change, edit the text directly.
 
@@ -78,21 +75,21 @@ If the rewrite fails, Lodestone shows "Could not regenerate the selected text. P
 
 ## Exporting a Document
 
-Each Document has an **Export** button with three format options: PDF, Markdown, and HTML. Use whichever format fits your destination.
+Each Document except the Prototype has an **Export** button with three format options: PDF, Markdown, and Export as HTML. The Opportunity Canvas adds PowerPoint and Google Slides; the Prototype tab has links to Lovable, v0, Replit and Bolt instead. Use whichever format fits your destination.
 
 <img src="https://docs-media.lodestone.pm/documents/documents-07-v1.png" alt="A document's Export menu open, listing PDF, Markdown and Export as HTML." width="204" height="144">
 
 ### PDF
 
 1. Open the Feature Detail page.
-2. Find the Document you want to export.
+2. Click the Document's tab.
 3. Click the **Export** button and select **PDF**.
 4. The PDF downloads immediately, ready to share.
 
 ### Markdown
 
 1. Open the Feature Detail page.
-2. Find the Document you want to export.
+2. Click the Document's tab.
 3. Click the **Export** button and select **Markdown**.
 4. A `.md` file downloads, containing the document content in Markdown format.
 
@@ -101,7 +98,7 @@ Markdown exports are useful for pasting into Notion, Confluence, GitHub, or any 
 ### HTML (shareable link)
 
 1. Open the Feature Detail page.
-2. Find the Document you want to export.
+2. Click the Document's tab.
 3. Click the **Export** button and select **Export as HTML**.
 4. Lodestone generates a responsive HTML snapshot and creates a shareable `/share/...` link.
 5. Click **Copy last link** to copy the link, then share it with anyone — the recipient can view the document in a browser without logging in to Lodestone.
@@ -115,8 +112,8 @@ Unlike PDF and Markdown, the HTML export does not download a file — it produce
 The Opportunity Canvas has an additional export option beyond PDF.
 
 1. Open the Feature Detail page.
-2. Find the Opportunity Canvas.
-3. Click the Export option and select PPT (or PowerPoint).
+2. Click the **Opportunity Canvas** tab.
+3. Click **Export** and select **PPT**. **Google Slides** is also available, with a connected Google account.
 4. The slide downloads as a single .pptx file.
 
 This is especially useful when you want to include the canvas in a presentation without rebuilding it manually.
@@ -130,8 +127,8 @@ Different document types are suited to different audiences. A few common pattern
 - **Aligning leadership or stakeholders** → Opportunity Canvas (exported as PDF or PPT)
 - **Handing off to engineering** → PRD + User Stories
 - **Preparing for QA** → UAT Test Plan
-- **Announcing to customers** → Customer Email or Blog Post
-- **Supporting a launch** → Social Media Posts (LinkedIn, Twitter, Instagram)
+- **Announcing to customers** → Email or Blog (Announcements tab)
+- **Supporting a launch** → Social posts (Announcements tab: LinkedIn, Twitter, Instagram)
 
 There's no requirement to produce all document types for every Feature — generate what's useful for where the Feature is in its lifecycle.
 

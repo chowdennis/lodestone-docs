@@ -7,7 +7,7 @@
 
 ### Do I need to use AI to generate Documents, or can I write them manually?
 
-Both options are available. You can generate a Document with AI and then edit it, or you can write from scratch using the manual option. Once a Document exists, there's no difference between the two — all Documents are fully editable regardless of how they were created.
+Both options are available. You can generate a Document with AI and then edit it, or you can write from scratch by typing into the empty Document. Once a Document exists, there's no difference between the two — all Documents are fully editable regardless of how they were created.
 
 ### Can a Feature have multiple Documents of the same type?
 
@@ -27,7 +27,7 @@ Documents are internal by default. They are only visible to members of your Lode
 
 ### Can I export Documents in formats other than PDF?
 
-Yes. All Documents can be exported as PDF, Markdown (.md), or HTML (a shareable link). The Opportunity Canvas also supports export as a single PowerPoint slide.
+Yes. Every Document except the Prototype can be exported as PDF, Markdown (.md), or HTML (a shareable link). The Opportunity Canvas also supports PowerPoint and Google Slides.
 
 ### Will regenerating a Document overwrite my edits?
 
@@ -37,7 +37,7 @@ Regenerating the whole Document does — immediately and without a warning promp
 
 ### Can I regenerate just one paragraph or section?
 
-Yes. Select the text in the editor and click **Regenerate Selection** in the action bar at the bottom. Lodestone rewrites only that passage, matches it to the surrounding text, keeps its formatting, and saves the Document. The button is available only while text is selected, and works on every Document type except Release Notes.
+Yes. Select the text in the editor and click **Regenerate Selection** in the action bar at the bottom. Lodestone rewrites only that passage, matches it to the surrounding text, keeps its formatting, and saves the Document. The button is available only while text is selected, and works on every Document type except announcements.
 
 If you see "Could not regenerate the selected text. Please try again.", nothing in your Document has changed. Try again, or select a slightly different passage.
 
@@ -58,9 +58,9 @@ This almost always comes down to one of two things:
 
 If both inputs are strong and output is still off, try a different document type — an Opportunity Canvas often produces more useful output at early stages than a PRD.
 
-### The Generate button isn't producing output
+### The Generate Draft button isn't producing output
 
-The most common cause is a missing Feature Description. Lodestone requires both a Feature Name and a Feature Description to generate a Document. If the Description field is empty, fill it in before trying again.
+The most common cause is a missing Feature Description. Lodestone needs a Feature Description to generate a Document. Without one, **Generate Draft** is greyed out and shows "Add a feature description to generate a draft". Fill in the Description on the Feature's **General** tab, then try again.
 
 Also make sure you don't navigate away while generation is in progress — if you leave the page before generation completes, you'll return to a blank document.
 
@@ -79,8 +79,9 @@ If both are true and it's still not appearing, try regenerating the export.
 
 Documents live on the Feature Detail page of the Feature they belong to. If you can't find a Document:
 
-- Navigate to the Feature backlog and open the Feature by clicking its name
-- Scroll to the Documents section on the Feature Detail page
+- Open the Feature from the Backlog and click the Document's tab along the top of the page.
+- Or check the **Documents** card on the Feature's **General** tab, which lists every type with its status and ID.
+- Recently updated Documents also appear in Home's **Processing Data** column.
 
 <img src="https://docs-media.lodestone.pm/documents/documents-12-v1.png" alt="The Processing Data column on Home listing the Receipt OCR auto-fill PRD with its ID PRD-001." width="325" height="114">
 

@@ -55,26 +55,28 @@ These support execution and handoff to engineering, QA, and other teams.
 | Document | Purpose |
 |---|---|
 | User Stories | Bite-sized descriptions of functionality from the user's perspective |
-| UAT Test Plan | Acceptance criteria and test scenarios for validating the Feature |
+| User Acceptance Tests | Acceptance criteria and test scenarios for validating the Feature |
 | User Guide Documentation | End-user documentation explaining how to use the Feature |
-| Prototype Prompt | A prompt designed to be pasted directly into an AI prototyping tool |
+| Prototype | A prompt designed to be pasted directly into an AI prototyping tool |
 
 ### Communication assets
 These support go-to-market, stakeholder communication, and external announcements.
 
 | Document | Purpose |
 |---|---|
-| Customer Email | A direct communication to customers about the Feature |
-| Company Blog Post | A long-form external post announcing or explaining the Feature |
-| Twitter Posts | Short-form social content for X/Twitter |
-| Instagram Posts | Visual-first social content for Instagram |
-| LinkedIn Posts | Professional social content for LinkedIn |
+| Email | A direct communication to customers about the Feature |
+| Blog | A long-form external post announcing or explaining the Feature |
+| Twitter | Short-form social content for X/Twitter |
+| Instagram | Visual-first social content for Instagram |
+| LinkedIn | Professional social content for LinkedIn |
+
+These five are on the Feature's **Announcements** tab.
 
 ---
 
 ## Where Documents Live
 
-Documents live on the Feature Detail page, which you access by clicking a Feature name in the backlog. From there you can generate, edit, export, and revisit any Document associated with that Feature.
+Documents live on the Feature Detail page, which you access by clicking a Feature name in the backlog. From there you can generate, edit, export, and revisit any Document associated with that Feature. Each document type has its own tab along the top of the Feature page, and the **General** tab's **Documents** card shows each one's status and ID (for example PRD-001).
 
 Documents are living artifacts — they're meant to be updated as a Feature evolves, not written once and forgotten. That said, if you choose to regenerate a whole Document with AI, be aware that regeneration immediately overwrites the existing content with no warning and no recovery path. If you've made edits worth keeping, copy them before regenerating.
 
@@ -86,10 +88,11 @@ All Document types use a **rich text editor** with a formatting toolbar. You can
 
 <img src="https://docs-media.lodestone.pm/documents/documents-03-v1.png" alt="The editor toolbar: bold, italic, underline, strikethrough, text format, bullet and numbered lists, quote, link, code, undo, redo and clear formatting." width="522" height="50">
 
-- **Bold**, *italic*, and other inline styles
-- Headings and subheadings
-- Bullet and numbered lists
-- And more
+- **Bold**, *italic*, underline and strikethrough
+- Paragraph text and three heading levels
+- Bullet and numbered lists, and quotes
+- Links and inline code
+- Undo, redo and clear formatting
 
 This means Documents are not just plain text — they can be structured and formatted for direct sharing without additional cleanup. Formatting is preserved when exporting to PDF.
 
@@ -105,9 +108,9 @@ This means Documents are not just plain text — they can be structured and form
 
 ## Exporting Documents
 
-All Documents can be exported as **PDFs** or **Markdown files (.md)**. The Markdown export is useful for pasting document content into Notion, Confluence, GitHub, or any other Markdown-friendly tool.
+Every Document except the Prototype can be exported as a **PDF** or a **Markdown** file (.md), or shared as an HTML link. The Markdown export is useful for pasting document content into Notion, Confluence, GitHub, or any other Markdown-friendly tool.
 
-The Opportunity Canvas has an additional export option — it can be exported as a single **PowerPoint slide**. Opportunity Canvases also appear automatically as an appendix when you export a Roadmap as a PPT presentation.
+The Opportunity Canvas has an additional export option — it can be exported as a single **PowerPoint slide** or to **Google Slides**. Opportunity Canvases also appear automatically as an appendix when you export a Roadmap as a PPT presentation.
 
 Exports are designed to be immediately shareable and presentation-ready, without requiring any additional formatting work.
 
