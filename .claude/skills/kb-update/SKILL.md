@@ -58,7 +58,7 @@ Write for PMs: headline first, then New / Improved / Fixed, one `- **Lead.** Sen
 **KB changes.** For the same release:
 1. **What changed:** the dossier and the code at the release SHA: new routes, data-model fields, changed UI behavior, new integrations, removed or renamed features. Scope it to this release's range.
 2. **What's documented:** read the affected KB files in this repo (tone, structure, level of detail).
-3. **Module coverage:** list every module in the app's main navigation (`createNavigation` in `app/components/chrome/AppLayout.tsx` at the release SHA, including the Discovery tabs). Each needs all four files here (`<module>-01` to `<module>-04`) and a `moduleGroup("<module>", "<Label>")` entry in `.vitepress/config.mjs`. A gap is a CREATE NEW change.
+3. **Module coverage:** list every module in the app's main navigation (`createNavigation` in `app/components/chrome/AppLayout.tsx` at the release SHA, including the Discovery tabs). Each needs all four files here (`<module>-01` to `<module>-04`), a `moduleGroup("<module>", "<Label>")` entry in `.vitepress/config.mjs`, and a card on the front page: an entry in the `jobGroups` list in `index.md`'s frontmatter (`title`, `description`, `link` to its `-01` page), under the key job it serves, or under "Other" if it spans the platform. A gap in any of these is a CREATE NEW change.
 4. **Gate:** the same flag, hold and internal-only decisions as the changelog. The KB never documents what the changelog leaves out.
 5. **Change list:** one entry per change:
    ```
@@ -68,7 +68,7 @@ Write for PMs: headline first, then New / Improved / Fixed, one `- **Lead.** Sen
    Section: <section heading if updating>
    Reason: <one sentence: what changed in the app>
    ```
-6. **Draft the edits** in the working tree of this repo (uncommitted), editing only affected sections. Uncertain behavior gets `> ⚠️ **[NEEDS REVIEW]** <reason>`. A new module gets all four files, `01` ending with `*Next: How-tos & Workflows — ...*`, plus its sidebar entry.
+6. **Draft the edits** in the working tree of this repo (uncommitted), editing only affected sections. Uncertain behavior gets `> ⚠️ **[NEEDS REVIEW]** <reason>`. A new module gets all four files, `01` ending with `*Next: How-tos & Workflows — ...*`, plus its sidebar entry and its front-page card in `index.md` (`jobGroups`, under the right job or "Other"), so it never goes missing from the front page.
 7. **Keep media.** Keep every existing image and video line (anything pointing to docs-media.lodestone.pm) exactly as it is and where it is, even when rewriting the text around it. If a change makes a picture out of date, list it under 'Media to reshoot' instead of removing it.
 
 ## Step 4: show everything, then wait
