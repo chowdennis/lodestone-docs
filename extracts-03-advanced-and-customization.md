@@ -61,6 +61,8 @@ See the Integrations module guide for Freshdesk setup instructions.
 
 The quality of Extracts depends heavily on the quality of the transcript. A few things that improve output:
 
+![The start of a clean interview transcript: a title, the participants with their roles, a short company profile, and timestamped lines labelled with each speaker's name.](https://docs-media.lodestone.pm/extracts/extracts-13-v1.png)
+
 One of the most powerful ways to use Extracts is to look for patterns across multiple transcripts rather than acting on each Extract in isolation.
 
 If the same problem or request surfaces in three different customer conversations, that's a signal worth paying attention to — even if no single Extract seemed urgent on its own. Strong PMs review Extracts in batches and use them to spot themes before deciding what to promote.

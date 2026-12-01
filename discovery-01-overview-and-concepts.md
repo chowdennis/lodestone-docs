@@ -14,6 +14,8 @@ Discovery is the workspace for gathering and combining evidence before deciding 
 | **Competitive Intel** | Competitor activity and market reports |
 | **Synthesis** | AI-generated opportunities supported by multiple rooms |
 
+![Discovery open on the Extracts room, with room tabs for Extracts, Usage Analytics (locked), Competitive Intel and Synthesis, and the Trends tab ready to generate trends from 3 extracts.](https://docs-media.lodestone.pm/discovery/discovery-01-v1.png)
+
 Usage Analytics unlocks once PostHog is connected and verified in Settings →
 Integrations. Until then, its tab shows a lock. Synthesis brings together data
 from the other Discovery rooms, so add Extracts, run a Competitive Intel report,

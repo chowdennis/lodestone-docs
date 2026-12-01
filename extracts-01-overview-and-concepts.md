@@ -9,6 +9,8 @@ An Extract is a candidate product idea surfaced by AI through the analysis of a 
 
 The name reflects what they are: ideas pulled directly from real conversations, unfiltered and uninterpreted, waiting for a human judgment call.
 
+![Three extracts from a customer interview, each with a suggested feature name, a short description, its number of quotes, a Manual source badge and a + Backlog button.](https://docs-media.lodestone.pm/extracts/extracts-01-v1.png)
+
 ---
 
 ## Why Extracts Exist
@@ -81,6 +83,8 @@ Inside the room, **Trends** groups related Extracts into themes, so you can spot
 ## Source Badges
 
 Each Extract displays a **source badge** indicating where it came from. This makes it easy to see at a glance whether an idea was surfaced from a customer call, a sales conversation, or a competitive analysis:
+
+<img src="https://docs-media.lodestone.pm/extracts/extracts-02-v1.png" alt="An extract's Manual source badge, beside its quote count." width="132" height="35">
 
 | Badge | Source |
 |---|---|

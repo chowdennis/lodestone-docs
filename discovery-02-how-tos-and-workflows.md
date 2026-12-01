@@ -16,6 +16,8 @@
 Usage Analytics finds the steps in your product funnels where too many users
 drop off, and puts them in a review queue.
 
+<img src="https://docs-media.lodestone.pm/discovery/discovery-04-v1.png" alt="The Discovery room tabs, with a lock on the greyed-out Usage Analytics tab." width="565" height="52">
+
 1. Connect and verify PostHog in **Settings → Integrations**. Until you do,
    **Discovery > Usage Analytics** shows **Connect PostHog** with a link to
    **Open integration settings**.
