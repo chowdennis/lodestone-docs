@@ -20,6 +20,7 @@ After each lodestone-app production release, the user says **"kb update"** or **
 ## KB conventions
 
 - Files: `<module>-<nn>-<type>.md`, four per module: `01-overview-and-concepts`, `02-how-tos-and-workflows`, `03-advanced-and-customization`, `04-troubleshooting-and-faqs`. Each module has a `moduleGroup("<module>", "<Label>")` sidebar entry.
+- Front page: the module cards are grouped by the five key jobs. The data is the `jobGroups` list in `index.md`'s frontmatter, rendered by `.vitepress/theme/components/JobGroups.vue`. A new module needs a card there too, under its job (or "Other"), or it won't appear on the front page.
 - Written for product managers, not developers: see `routine/writing-for-customers.md`.
 - Only what is live in production. Uncertain behavior: `> ⚠️ **[NEEDS REVIEW]** <reason>`.
 - Two roles, **Admin** and **Builder**; document role differences in Overview and Troubleshooting files.
