@@ -39,7 +39,7 @@ If Features could plausibly belong to two dimensions, the dimensions aren't dist
 Ideally, every Feature in your backlog should be classifiable under one of the three dimensions. If large chunks of your backlog don't fit, the dimensions may not reflect your actual work.
 
 ### Make them meaningful to your audience
-Dimensions like "Products and Services / Customer Segmentation / Geographic Expansion" resonate with executives thinking about portfolio allocation. Dimensions like "Core / Integrations / Self-Service" may resonate better with a product or engineering audience.
+Dimensions like "Products & Services / Customer Segments / Geographic Expansion" resonate with executives thinking about portfolio allocation. Dimensions like "Core / Integrations / Self-Service" may resonate better with a product or engineering audience.
 
 ### Common dimension sets by context
 
@@ -65,7 +65,7 @@ Presenting both views side by side can be a powerful way to show that your strat
 
 ## Writing Strong Interval Comments
 
-The Comment field for each time interval is one of the most underused features in the Strategy module. In the PPT export, comments appear as slide text alongside the growth cube snapshot — they're the narrative layer that makes the visual meaningful.
+The Comment field for each time interval is one of the most underused features in the Strategy module. Comments appear in the Markdown export, and as slide text beside the growth cube in the PPT export when **Text Descriptions** is turned off — they're the narrative layer that makes the visual meaningful.
 
 A strong interval comment answers three questions:
 1. What is the strategic focus during this interval?

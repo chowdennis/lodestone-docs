@@ -13,13 +13,13 @@ Forecast mode is one of the most underused features in the Releases module. Used
 - For "what if" planning — exploring what the board looks like if certain Features slip or accelerate
 
 ### How Forecast and Actual coexist
-Forecast positions are saved separately from actual status and persist until manually cleared. This means:
+Forecast moves stay on the page only and are never saved. This means:
 - You can freely move cards in Forecast without worrying about corrupting real data
-- Your forecast positions are remembered between sessions — you don't need to rebuild them each time
-- Toggling to Actual always shows the true state; toggling back to Forecast restores your last forecast positions
+- Forecast positions aren't remembered: switching to Actual or reloading the page resets them, so export the forecast view before you leave it
+- Toggling to Actual always shows the true state
 
 ### Exporting Forecast views
-Both Actual and Forecast views can be exported as PNG or PPT. A common pattern is to export both and share them side by side — "here's where we are today, and here's where we expect to be by [date]."
+Both Actual and Forecast views can be exported as PNG, PPT or Google Slides. A common pattern is to export both and share them side by side — "here's where we are today, and here's where we expect to be by [date]."
 
 ![The release board in Forecast mode: the switch is on Forecast beside the Export button, and each card in the Completed column is tagged Forecast.](https://docs-media.lodestone.pm/releases/releases-13-v1.png)
 
@@ -84,7 +84,7 @@ For teams using JIRA, the Release board effectively becomes a live view of deliv
 | Primary question | WHAT and WHY | WHEN and HOW IS IT GOING |
 | Time orientation | Forward-looking | Current state + near-term |
 | Visual format | Sunburst chart | Kanban board |
-| AI content in export | Yes (PPT) | No |
+| AI content in export | Yes (PPT) | Only in Markdown (your Release Notes) |
 | HTML shareable export | Yes | Yes |
 | Typical audience | Leadership, sales, customers | CS, ops, team, stakeholders |
 | Updated cadence | When priorities shift | Regularly as work progresses |

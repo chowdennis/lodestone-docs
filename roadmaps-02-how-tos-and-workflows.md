@@ -98,6 +98,20 @@ Archiving removes the Roadmap from your active list but preserves it for referen
 
 ---
 
+## Copying or Moving a Roadmap to Another Workspace
+
+If you belong to more than one workspace, you can copy or move a Roadmap into another one.
+
+1. On the Roadmaps list, open the ⋮ menu on the Roadmap's row and choose **Copy or move…**.
+2. Under **Action**, choose **Copy** (the original stays here) or **Move** (it leaves this workspace, with its history).
+3. Under **To workspace**, choose where it should go.
+4. Under **What to include**, choose **Just these items** (links to anything else are removed) or **Everything linked** (child items, and the backlog items on the Roadmap).
+5. Click **Copy** or **Move**. Documents, financial models and customer quotes always come along.
+
+You need the Admin or Builder role in both workspaces. Admins can move any item; Builders can move only items they created.
+
+---
+
 ## Exporting a Roadmap
 
 Roadmaps can be exported six ways from the **Export** menu:

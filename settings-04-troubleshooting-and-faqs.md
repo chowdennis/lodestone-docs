@@ -39,7 +39,7 @@ No. Only one evaluation framework is active at a time. Switching frameworks chan
 
 ### Is the Strategy Default setting a hard constraint or just a preference?
 
-It's a default, not a constraint. The workspace default pre-selects an approach when creating a new Strategy, but it can be overridden at the point of creation. Each Strategy keeps its own approach regardless of what the default is set to.
+It decides the approach for every new Strategy and can't be overridden when you create one. Each Strategy keeps the approach it was created with, even if the setting changes later.
 
 ### Can Builders invite new team members?
 

@@ -114,11 +114,12 @@ Only one evaluation framework is active at a time. Previously entered scores for
 
 ## Setting the Strategy Default
 
-1. Go to Settings > Modules > Strategy Configuration.
-2. Choose **Top-Down** or **Bottom-Up** as the workspace default.
-3. Save.
+*Admin only.*
 
-This sets the default approach when creating a new Strategy. It can be overridden at the point of creating any individual Strategy — the workspace default is a starting point, not a constraint.
+1. Go to Settings > Modules and select the **Strategy** sub-tab.
+2. Under **Strategy Model**, choose **Top Down** or **Bottom Up**. The change saves straight away.
+
+Every new Strategy uses this setting, and it can't be chosen per Strategy. Changing it later doesn't change existing Strategies.
 
 ---
 
