@@ -25,6 +25,8 @@ Every row in the Dashboard is a link. Clicking any item takes you directly to th
 - An Export row → the source artifact (Roadmap, Strategy, etc.)
 - A Release Board row → the Release Kanban board
 
+<video src="https://docs-media.lodestone.pm/dashboard/dashboard-05-v1.mp4" poster="https://docs-media.lodestone.pm/dashboard/dashboard-05-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="The Fernhill 5.2 item in the Executing Plans column is clicked and its release board opens."></video>
+
 The Dashboard is a jumpboard — it surfaces the most recently touched objects across your workspace and lets you get to them in one click.
 
 ---
@@ -50,6 +52,8 @@ To drag: click and hold the column header, then drag it to a new position.
 ## Reading Feature Keys
 
 Backlog items show their unique feature key (e.g. FEAT-7) below the item title. These keys are persistent identifiers — they appear in the backlog, in exports, and in integrations. You can use these keys to reference specific features in Copilot ("update FEAT-7 to Completed") or in conversations with your team.
+
+<img src="https://docs-media.lodestone.pm/dashboard/dashboard-07-v1.png" alt="Feature keys FEAT-019, FEAT-014, FEAT-010 and FEAT-007, each with a FEATURE badge." width="135" height="104">
 
 ---
 

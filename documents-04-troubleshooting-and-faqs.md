@@ -82,6 +82,8 @@ Documents live on the Feature Detail page of the Feature they belong to. If you 
 - Navigate to the Feature backlog and open the Feature by clicking its name
 - Scroll to the Documents section on the Feature Detail page
 
+<img src="https://docs-media.lodestone.pm/documents/documents-12-v1.png" alt="The Processing Data column on Home listing the Receipt OCR auto-fill PRD with its ID PRD-001." width="325" height="114">
+
 If the Feature itself has been deleted, its Documents will have been permanently deleted along with it.
 
 ### The exported PDF doesn't look right

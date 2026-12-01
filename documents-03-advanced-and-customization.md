@@ -19,6 +19,8 @@ The more specific and context-rich your description, the less generic the output
 ### Organization Description
 Set in Settings > Organization, the Organization Description provides Lodestone with context about your company, industry, and customer base. This context is applied to every document generation across the platform.
 
+![Settings, Organization: the Organization Name Fernhill and the Organization Description, with the Update button.](https://docs-media.lodestone.pm/documents/documents-09-v1.png)
+
 If your AI output consistently feels off-brand or irrelevant to your domain, improving the Organization Description is usually the fastest fix. A description that captures your industry, business model, and customer type makes a meaningful difference.
 
 > **Example:** A generic Organization Description like "We build software" will produce generic output. A description like "We build project management software for mid-market construction firms" gives the AI enough context to produce industry-relevant language.

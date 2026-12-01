@@ -7,6 +7,8 @@
 
 A Document in Lodestone is a written artifact created to provide context, clarity, and narrative support for a Feature. Documents reflect the real-world artifacts product managers are expected to produce — justifications, requirements, communication drafts, go-to-market assets — without requiring you to start from a blank page.
 
+![The Product Requirements Document for Receipt OCR auto-fill open in the editor, with the feature's tabs, the formatting toolbar and the Export button.](https://docs-media.lodestone.pm/documents/documents-01-v1.png)
+
 Every Document in Lodestone is tied to a Feature. Documents don't exist independently; they exist to explain and support the Feature they belong to.
 
 ---
@@ -36,6 +38,8 @@ This design means you're never forced into producing all document types for ever
 ## Available Document Types
 
 Lodestone currently supports eleven document types, organized by their primary job:
+
+![A feature's tabs: General, Financial Forecast, Opportunity Canvas, Product Requirements Document, User Stories, User Acceptance Tests, User Guide Documentation, Announcements and Prototype.](https://docs-media.lodestone.pm/documents/documents-02-v1.png)
 
 ### Thinking aids
 These help you clarify reasoning, articulate tradeoffs, and build a shared understanding of what you're building and why.
@@ -79,6 +83,8 @@ To refresh only part of a Document, select the passage and use **Regenerate Sele
 ## The Rich Text Editor
 
 All Document types use a **rich text editor** with a formatting toolbar. You can apply formatting directly to document content:
+
+<img src="https://docs-media.lodestone.pm/documents/documents-03-v1.png" alt="The editor toolbar: bold, italic, underline, strikethrough, text format, bullet and numbered lists, quote, link, code, undo, redo and clear formatting." width="522" height="50">
 
 - **Bold**, *italic*, and other inline styles
 - Headings and subheadings
