@@ -27,25 +27,25 @@ Yes. Release names can be edited at any time.
 
 ### Does Forecast mode affect real Feature status?
 
-No. Forecast mode is completely separate from actual status. Moving a Feature card in Forecast mode does not update the Feature's real status anywhere. Forecast positions are saved separately and persist until manually cleared.
+No. Forecast mode is completely separate from actual status. Moving a Feature card in Forecast mode does not update the Feature's real status anywhere. Forecast positions aren't saved at all.
 
 <img src="https://docs-media.lodestone.pm/releases/releases-02-v1.png" alt="The release board's switch between Actual and Forecast, set to Actual." width="186" height="44">
 
 ### Are Forecast changes saved when I toggle back to Actual?
 
-Yes. Forecast positions are saved separately and persist between sessions. When you toggle back to Forecast, your last forecast positions are restored — you don't need to rebuild them each time.
+No. Forecast moves are lost when you switch back to Actual or reload the page. Export the forecast view first if you want to keep it.
 
 ### Can both Actual and Forecast views be exported?
 
-Yes. Export whichever view is currently active — make sure you're in the correct mode before exporting. A common practice is to export both and share them side by side to show current state and projected state.
+Yes. Export whichever view is currently active — make sure you're in the correct mode before exporting. This applies to PNG, PPT and Google Slides; Markdown and Export as HTML always show the Actual board. A common practice is to export both and share them side by side to show current state and projected state.
 
 ### Do Release PPT exports include AI-generated content?
 
-No. Release exports — PNG, PPT, and HTML — are clean visuals of the board with no AI-generated text or speaker notes. What you see on the board is what you get in the export.
+No. PNG, PPT and Google Slides exports are an image of the board, and Export as HTML shows the board. Only the Markdown export includes text from your Release Notes.
 
 ### Can Release Notes be exported?
 
-Yes. Release Notes can be exported as a PDF, in addition to being copied as plain text.
+Not as a separate file. Use **Copy** to copy a set's text; the Release's Markdown export also includes the text of every set.
 
 ### Can I generate Release Notes more than once?
 
@@ -53,11 +53,15 @@ Yes. Release Notes can be regenerated at any time. However, regenerating overwri
 
 ### Can a single Release have Release Notes for different audiences?
 
-Yes. Generate internal notes, export or copy them, then generate again with the External audience setting. Each generation overwrites the last, so complete and save one version before switching audiences.
+Yes. Create a separate set for each audience with **+ New Release** in the Release Notes section. Regenerating overwrites only the set you're generating.
 
 ### What happens to Features when I archive a Release?
 
 Nothing. Features are unaffected by archiving — they remain in the backlog and any other Releases they belong to. Archiving only removes the Release from your active list.
+
+### Can I copy or move a Release to another workspace?
+
+Yes, if you're an Admin or Builder in both workspaces. Use **Copy or move…** in the ⋮ menu on the Release Boards list. Copy leaves the original in place; Move takes it, with its history, to the other workspace. See the How-tos page for the steps.
 
 ---
 
@@ -73,7 +77,7 @@ This is usually a status mapping issue. Check Settings > Integrations > JIRA and
 
 ### My Forecast positions disappeared
 
-Forecast positions persist between sessions but can be manually cleared. Check whether someone on your team cleared the forecast. If positions are missing after a session, also check whether you were in Actual mode when you last left the page — the positions are still there, just hidden until you toggle back to Forecast.
+This is expected. Forecast moves aren't saved: they reset when you switch back to Actual, reload the page, or leave it.
 
 ### The Release Notes don't reflect the audience I selected
 
@@ -81,7 +85,7 @@ Regenerating with the correct audience setting selected should fix this. Double-
 
 ### I can't find a Release I previously created
 
-Check whether the Release has been archived. Archived Releases are removed from the active list but are preserved and accessible from the archived section.
+Check whether the Release has been archived: click **Show Archived** at the top of the Release Boards list. It may also have been moved to another workspace with **Copy or move…**.
 
 ### The Release board is showing outdated status for Features synced from JIRA
 

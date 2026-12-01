@@ -15,7 +15,7 @@ Yes. There is no limit on the number of Strategies in a workspace. A common patt
 
 ### Can I change from top-down to bottom-up (or vice versa) after creating a Strategy?
 
-No. The approach is chosen at creation and cannot be changed afterward. If you need to switch approaches, create a new Strategy with the desired type.
+No. Each Strategy keeps the approach it was created with. New Strategies use the workspace's **Strategy Model** setting (Settings > Modules > Strategy, Admin only); to use the other approach, change the setting and create a new Strategy.
 
 ### Can I rename a Strategy after creating it?
 
@@ -23,11 +23,11 @@ Yes. Strategy names can be edited at any time.
 
 ### Can I rename the three strategic dimensions after the Strategy has been created?
 
-Yes. Axis names can be edited at any time, even after the table has been populated. Renaming an axis does not affect the values in the table.
+Yes. Axis names can be edited at any time, even after the table has been populated. Renaming an axis does not affect the values in the table. In a Bottom-Up Strategy, changing an axis's tag clears that column's values.
 
 ### Can I add or remove time intervals after the Strategy has been created?
 
-Yes. Rows can be added or removed at any time. Note that removing a row permanently deletes all values and Feature selections in that interval — there is no undo.
+Yes, with **Total Length**. Raising it adds rows at the end; lowering it removes rows from the end, with their values and Feature selections. There is no undo.
 
 ### What format do the values take in a top-down strategy?
 
@@ -39,11 +39,15 @@ No. The value/effort toggle is only available in bottom-up strategies, where cel
 
 ### What export formats are available for Strategy?
 
-Strategy exports as PPT, Markdown (.md), or HTML (shareable link). The PPT export produces one slide per time interval with a growth cube snapshot; bottom-up strategies also include a Feature list per interval per dimension. The Markdown export produces a structured text version of the strategy, suitable for Notion, Confluence, GitHub, or any Markdown-friendly tool. The HTML export generates a responsive snapshot published to a `/share/...` URL that anyone can view in a browser without logging in.
+Strategy exports as PPT, Google Slides, Markdown (.md), or HTML (shareable link). The PPT export produces one slide per time interval with a growth cube snapshot; bottom-up strategies also list each interval's Features when Text Descriptions is off. The Markdown export produces a structured text version of the strategy, suitable for Notion, Confluence, GitHub, or any Markdown-friendly tool. The HTML export generates a responsive snapshot published to a `/share/...` URL that anyone can view in a browser without logging in.
 
 ### What happens to Features if I archive a Strategy?
 
-Nothing. Features are unaffected by archiving a Strategy. They remain in the Feature backlog as normal. Archiving only removes the Strategy from your active list.
+Strategies can't currently be archived or deleted. A Strategy never changes your Features.
+
+### Can I copy or move a Strategy to another workspace?
+
+Yes, if you're an Admin or Builder in both workspaces. Use **Copy or move…** on the Strategy's row in the Strategies list. Copy leaves the original in place; Move takes it, with its history, to the other workspace. See the How-tos page for the steps.
 
 ### Does the growth cube animate automatically?
 
@@ -70,17 +74,17 @@ The most likely cause is that your Features aren't tagged, or the tags don't mat
 
 ### The growth cube looks the same across all intervals
 
-This usually means the values across your intervals are similar or identical. Strategy becomes most interesting when the allocation *shifts* over time — if your cube isn't changing, consider whether your strategy is actually articulating a route or just a steady state.
+The cube shows running totals, so it grows at every interval with values. If its shape barely changes, your allocation across the three dimensions is about the same in every interval. Strategy becomes most interesting when the allocation *shifts* over time — if your cube isn't changing, consider whether your strategy is actually articulating a route or just a steady state.
 
 ### I can't find a Strategy I previously created
 
-Check whether the Strategy has been archived. Archived Strategies are removed from the active list but are preserved and can be viewed from the archived section.
+Strategies can't be archived, so every Strategy is on the Strategies list. If one is missing, it may have been moved to another workspace with **Copy or move…**.
 
 ### The PPT export slides don't have narrative text
 
 Narrative text on slides comes from two sources:
-- **Comment fields** — these must be filled in manually for each time interval before exporting
-- **AI-generated descriptions** — these must be enabled in the export settings before generating
+- **AI-written Text Descriptions** — turned on in the export settings (on by default)
+- **Comment fields** — used as slide text when Text Descriptions is off; fill them in for each time interval before exporting
 
 If both are empty, the slides will show the growth cube visual only. Add interval comments and/or enable AI generation in the export options to populate the narrative layer.
 

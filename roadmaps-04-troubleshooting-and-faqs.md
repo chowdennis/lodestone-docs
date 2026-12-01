@@ -29,6 +29,10 @@ Yes. Drag items up or down within their level to reorder them. The sunburst upda
 
 Nothing — Features are unaffected by archiving. They remain in your Feature backlog exactly as before. Archiving only removes the Roadmap from your active list; it doesn't touch the Features within it.
 
+### Can I copy or move a Roadmap to another workspace?
+
+Yes, if you're an Admin or Builder in both workspaces. Use **Copy or move…** in the ⋮ menu on the Roadmaps list. Copy leaves the original in place; Move takes it, with its history, to the other workspace. See the How-tos page for the steps.
+
 ### Can I rename a Roadmap after creating it?
 
 Yes. Roadmap names can be edited at any time.

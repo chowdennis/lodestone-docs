@@ -44,7 +44,7 @@ Strategy sits at the longest time horizon in Lodestone's planning stack:
 | Roadmaps | Months |
 | **Strategy** | **Years** |
 
-A Strategy typically spans multiple years. Users define both the total length and the time interval — monthly, quarterly, or annually. A three-year strategy with quarterly intervals produces 12 intervals.
+A Strategy typically spans multiple years. You set the number of intervals with **Total Length** and name each one yourself in the Interval column, by month, quarter or year. A three-year strategy named by quarter has 12 intervals.
 
 ---
 
@@ -52,7 +52,7 @@ A Strategy typically spans multiple years. Users define both the total length an
 
 Strategies are visualized using a **growth cube** — an animated 3D representation that shows how investment allocation shifts across your three strategic dimensions over time.
 
-Each frame of the animation represents one time interval. The cube can play through automatically or be stepped through manually, making it easy to walk an audience through the strategic arc of your plan — how you're investing early, where you shift emphasis over time, and what tradeoffs you're making at each stage.
+Each frame of the animation represents one time interval. The cube shows running totals: each frame adds that interval's values to all the intervals before it. The cube can play through automatically or be stepped through manually, making it easy to walk an audience through the strategic arc of your plan — how you're investing early, where you shift emphasis over time, and what tradeoffs you're making at each stage.
 
 ![The last row, Y3 Q4, highlighted above the growth cube, which shows the running totals of all twelve quarters for Field Capture, Finance Automation and Enterprise Readiness.](https://docs-media.lodestone.pm/strategy/strategy-02-v1.png)
 
@@ -74,8 +74,8 @@ The table drives the growth cube visualization. As you fill in values, the cube 
 
 The three columns represent your strategic investment dimensions — the areas where you're making deliberate allocation decisions. The default dimensions are:
 
-- Products and Services
-- Customer Segmentation
+- Products & Services
+- Customer Segments
 - Geographic Expansion
 
 These can be renamed to anything that fits your organization. Common alternatives include:
@@ -89,7 +89,7 @@ The **constraint of exactly three dimensions is intentional**. It forces meaning
 
 ## Two Approaches: Top-Down and Bottom-Up
 
-Lodestone supports two fundamentally different ways of building a Strategy. The approach is chosen at creation and cannot be changed afterward.
+Lodestone supports two fundamentally different ways of building a Strategy. Each new Strategy takes its approach from your workspace's **Strategy Model** setting (Settings > Modules > Strategy), and keeps it: it can't be changed afterward.
 
 <img src="https://docs-media.lodestone.pm/strategy/strategy-03-v1.png" alt="The label Top Down above the strategy name Fernhill Three-Year Strategy." width="312" height="66">
 
@@ -99,7 +99,7 @@ Values are entered manually as plain numbers representing relative emphasis. No 
 ### Bottom-Up
 Strategy dimensions are mapped to Feature tags. Each table cell is populated by selecting Features that match that tag, and their evaluation scores (value or effort) roll up into the cell value. Bottom-up is favored when you want to ground strategy in the actual work your team is planning.
 
-Both types can coexist — a workspace can have multiple Strategies simultaneously, and you can create one of each type.
+Both types can coexist — a workspace can have multiple Strategies simultaneously, and you can have one of each type by changing the Strategy Model setting before creating the second.
 
 ---
 

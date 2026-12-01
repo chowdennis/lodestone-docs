@@ -124,7 +124,7 @@ A quick reference for understanding the ripple effects of Settings changes:
 | Status Stage renamed | Feature backlog, all Releases, all Feature views |
 | Status Stage deleted | Feature backlog, Releases — affected Features move to default stage |
 | Evaluation Framework changed | Feature backlog display, Feature Detail pages |
-| Strategy Default changed | Default selection when creating a new Strategy |
+| Strategy Default changed | The approach every new Strategy uses |
 | Integration connected / disconnected | Extracts (transcript integrations, Zendesk, Freshdesk), Feature sync (JIRA, Asana), Discovery (Amplitude, PostHog) |
 
 ---

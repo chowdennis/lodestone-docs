@@ -43,12 +43,12 @@ Every Release has two modes:
 - **Actual** — the real current state of Features based on their true status
 - **Forecast** — a hypothetical projection where you can move Features forward to represent anticipated progress
 
-Forecast mode lets you communicate expected timelines and upcoming milestones without altering real data. Forecast changes are saved separately and persist until manually cleared — toggling back to Actual shows the real state, but your forecast positions are preserved for next time.
+Forecast mode lets you communicate expected timelines and upcoming milestones without altering real data. Forecast moves aren't saved: they last only while you stay in Forecast on that page. Switching back to Actual, or reloading the page, returns every card to its real column.
 
 <img src="https://docs-media.lodestone.pm/releases/releases-02-v1.png" alt="The release board's switch between Actual and Forecast, set to Actual." width="186" height="44">
 
 ### Release Notes
-Each Release includes a built-in Release Notes generator. Select the Features you want to include, choose an audience (internal or external), and Lodestone generates a tailored set of notes. Release Notes can be exported as a PDF or copied directly for use elsewhere. A single Release can produce multiple sets of notes — for example, one internal and one external — though regenerating overwrites the previous version.
+Each Release includes a built-in Release Notes generator. Select the Features you want to include, choose an audience (internal or external), and Lodestone generates a tailored set of notes. Release Notes can be copied directly for use elsewhere. A single Release can hold multiple sets of notes, for example one internal and one external; regenerating a set overwrites that set.
 
 ![An AI-written release note for an External audience, with highlights such as pre-filling expense details from a receipt photo, and the Generate Draft, Copy and Create Bento Grid buttons below it.](https://docs-media.lodestone.pm/releases/releases-03-v1.png)
 
