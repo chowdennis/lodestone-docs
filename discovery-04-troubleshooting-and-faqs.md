@@ -33,12 +33,13 @@ The funnel stops syncing and moves to **Removed funnels**. Its snapshots and
 review history are kept. To restore it, select **Import funnels** and select the
 funnel again.
 
-## Why Is Synthesis Locked?
+## Why Does Synthesis Say "Nothing to synthesize yet"?
 
-Synthesis brings together data from the other Discovery rooms — Extracts,
-Competitive Intel, and Usage Analytics. If it's locked, give it more to work
-with: add Extracts, run a Competitive Intel report, or connect PostHog. The
-Synthesis page shows which rooms are ready.
+Synthesis needs data from at least one other Discovery room. Until it has some,
+it shows "Nothing to synthesize yet." with links to the other rooms. Generate
+trends in Extracts (Extracts that aren't in a trend don't count yet), run a
+Competitive Intel report, or connect PostHog and sync a funnel. If only one room
+has data, Synthesis still works and says its results use only one room.
 
 ![The Synthesis room with nothing to synthesize yet, and links to add an extract, run a Competitive Intel report, or connect a product analytics tool.](https://docs-media.lodestone.pm/discovery/discovery-11-v1.png)
 

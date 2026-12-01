@@ -7,19 +7,19 @@
 
 ### What file format does my transcript need to be in?
 
-Transcripts must be uploaded as files — there is no paste field. Audio and video files are not supported; these need to be transcribed first by a recording platform (such as Fireflies or Gong) before being brought into Lodestone. Competitive Intelligence reports can also be sent to Extracts using the Extract Features from Report action in Competitive Intel — no file upload required for those.
+Transcripts must be uploaded as files — there is no paste field. You can upload text (.txt), PDF, Word (.docx), CSV and JSON files, several at once. Audio and video files are not supported; these need to be transcribed first by a recording platform (such as Fireflies or Gong) before being brought into Lodestone. Competitive Intelligence reports can also be sent to Extracts using the Extract Features from Report action in Competitive Intel — no file upload required for those.
 
 ### How long does analysis take after I upload a transcript?
 
-Processing time varies depending on the length of the transcript. A processing indicator is shown while analysis is in progress. There is no notification when Extracts are ready — you'll need to return to **Discovery > Extracts** and check manually.
+Processing time varies depending on the length of the transcript. A processing indicator shows while analysis runs, and a message such as **Analysis complete!** appears when it finishes. Keep the browser tab open until then: the analysis runs from the open page.
 
 ### Can I edit an Extract before promoting it to my backlog?
 
 No. Extracts are not editable before promotion. The AI-generated Feature Name and Description carry over as-is when you add an Extract to the backlog. If you want to refine them, add the Extract to the backlog first and then edit the Feature from the Feature Detail page.
 
-### Can I recover a dismissed Extract?
+### Can I recover a deleted Extract?
 
-No. Dismissing an Extract permanently deletes it — there is no undo, no recycle bin, and no recovery path. If the idea matters, you'll need to create it manually as a Feature in the backlog.
+No. Deleting an Extract removes it permanently — there is no undo, no recycle bin, and no recovery path. If the idea matters, you'll need to create it manually as a Feature in the backlog.
 
 ### Do Extracts automatically get added to my backlog?
 
@@ -27,15 +27,15 @@ No. Every Extract requires an explicit decision. Nothing moves to your backlog w
 
 ### What happens to the transcript after Extracts are generated?
 
-The original transcript is not stored in Lodestone. Only the generated Extracts are retained. If you need to refer back to the source transcript, you'll find it in the platform you uploaded or imported it from (e.g. Fireflies or Gong).
+The original transcript is not stored in Lodestone. Only the generated Extracts and their quotes are kept. If you need to refer back to the source transcript, you'll find it in the platform you uploaded or imported it from (e.g. Fireflies or Gong).
 
 ### Can multiple team members review the same set of Extracts?
 
-Yes. Extracts are visible to all workspace members, not just the user who uploaded the transcript. Any member can add an Extract to the backlog or dismiss it.
+Yes. Extracts are visible to all workspace members, not just the user who uploaded the transcript. Any member can add an Extract to the backlog or delete it.
 
 ### The AI surfaced a lot of irrelevant Extracts. Is something wrong?
 
-No. The AI is designed to surface everything that might represent an opportunity — noise is expected and intentional. Its job is comprehensive signal capture, not pre-filtering. Your job is to review and decide what matters. Dismiss the irrelevant ones and keep what's useful.
+No. The AI is designed to surface everything that might represent an opportunity — noise is expected and intentional. Its job is comprehensive signal capture, not pre-filtering. Your job is to review and decide what matters. Delete the irrelevant ones and keep what's useful.
 
 ---
 
@@ -70,7 +70,7 @@ Common reasons shown with **Analysis partly complete** or **Analysis failed**:
 | "The AI's answer was too long and got cut off. Please try again." | Try again. If it keeps happening, split the transcript into smaller files. |
 | "The AI's reply couldn't be read as feature suggestions." | Try again. This is usually temporary. |
 | "This part of the transcript is too long for the AI to read. Try a shorter file." | Split the transcript into smaller files. |
-| "Content too long. Maximum 500,000 characters allowed." | The transcript exceeds the size limit. Split it into smaller files. |
+| "Content too long. Maximum 500,000 characters allowed." | The transcript is longer than Lodestone can analyze in one go. Split it into smaller files. |
 | "The AI service has reached its usage limit. Please contact support." | Contact Lodestone support. Retrying does not help. |
 | "The AI model used for extraction is unavailable. Please contact support." | Contact Lodestone support. |
 | "The AI service rejected our credentials. Please contact support." | Contact Lodestone support. |
@@ -84,9 +84,9 @@ This usually comes down to transcript quality. If the transcription itself conta
 
 It's also worth remembering that the AI surfaces ideas based on what appears in the text — if something important was said but didn't make it into the transcript clearly, it won't appear as an Extract.
 
-### I accidentally dismissed an Extract I wanted to keep
+### I accidentally deleted an Extract I wanted to keep
 
-There is no recovery path. Dismissed Extracts are permanently deleted. You'll need to create the Feature manually from the backlog. Going forward, take a moment to read each Extract carefully before dismissing — the action is irreversible.
+There is no recovery path. Deleted Extracts can't be recovered. You'll need to create the Feature manually from the backlog. Going forward, take a moment to read each Extract carefully before deleting — the action is irreversible.
 
 ### I can't see Extracts in the navigation
 

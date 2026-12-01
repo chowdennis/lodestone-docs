@@ -114,9 +114,9 @@ If you recently switched evaluation frameworks in Settings, the fields shown wil
 
 See the FAQ above on AI-generated documents. The most effective fix is improving the Feature Description and the Organization Description in Settings. If the output is still off after doing both, consider whether the document type is the right one for your needs — for example, an Opportunity Canvas may be more useful than a PRD at early stages.
 
-### I accidentally dismissed an Extract — can I recover it?
+### I accidentally deleted an Extract — can I recover it?
 
-No. Dismissing an Extract permanently deletes it — there is no undo or recovery path. If the idea was important, you'll need to create it manually as a Feature in the Backlog.
+No. Deleting an Extract removes it permanently — there is no undo or recovery path. If the idea was important, you'll need to create it manually as a Feature in the Backlog.
 
 ### My CSV or Excel import failed
 

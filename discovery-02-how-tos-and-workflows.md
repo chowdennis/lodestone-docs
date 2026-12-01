@@ -19,8 +19,7 @@ drop off, and puts them in a review queue.
 <img src="https://docs-media.lodestone.pm/discovery/discovery-04-v1.png" alt="The Discovery room tabs, with a lock on the greyed-out Usage Analytics tab." width="565" height="52">
 
 1. Connect and verify PostHog in **Settings → Integrations**. Until you do,
-   **Discovery > Usage Analytics** shows **Connect PostHog** with a link to
-   **Open integration settings**.
+   the **Usage Analytics** tab shows a lock and can't be opened.
 2. Open **Discovery > Usage Analytics** and select **Import funnels**.
 3. Select the saved PostHog funnels you want to track, then select
    **Import selected**. Only funnels that use the Steps visualization can be
@@ -55,8 +54,8 @@ transition can then appear again after a future sync.
 
 ## Generate Synthesis
 
-1. Make sure the other rooms have data to draw on: add Extracts, run a
-   Competitive Intel report, or connect PostHog.
+1. Make sure at least one other room has data to draw on: generate trends in
+   Extracts, run a Competitive Intel report, or connect PostHog and sync a funnel.
 2. Open **Discovery > Synthesis**.
 3. Optionally enter a topic, such as `integrations`, to focus the results.
 4. Select **Generate Synthesis**.
@@ -75,8 +74,8 @@ Use **View source room** beside an evidence section to inspect the underlying Di
 ## Add a Trend Feature to the Backlog
 
 1. Expand a trend in Extracts.
-2. Select **Add to Backlog** on a Feature.
-3. Confirm its Feature type.
+2. Select **+ Backlog** on an Extract in the trend.
+3. In the **Add to Backlog** dialog, confirm its type and select **Add to Backlog**.
 4. Open the new backlog Feature.
 
 The parent trend name appears automatically in the Feature's tags.
