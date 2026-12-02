@@ -52,7 +52,7 @@ Grids created from file uploads are stored as standalone grids and are not linke
 Exports the entire grid as one image. Best for sharing in emails, Slack, or dropping into a document.
 
 ### PowerPoint (.pptx)
-Exports the grid as a PowerPoint file. In Single Image mode, this produces one slide. In Presentation mode, it produces one slide per cell, which is useful for narrating the release in a meeting.
+Exports the grid as a PowerPoint file. In Single Image mode, this produces one slide. In Full Presentation mode, that slide is followed by one slide per section, each showing the whole grid with the other tiles faded, which is useful for narrating the release in a meeting.
 
 ### Google Slides
 Sends the grid to your Google Drive as a Google Slides presentation and opens it. A Google sign-in window opens the first time; it doesn't use Lodestone's integration settings.
