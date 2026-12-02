@@ -19,17 +19,17 @@ For most situations where the grid will be shared in a presentation or stakehold
 
 ---
 
-## Single Image vs Presentation Mode
+## Single Image vs Full Presentation
 
 This setting controls whether the export contains one image or multiple slides.
 
-**Single image** is better when:
+**Single Image** is better when:
 - You want a quick visual summary to drop into a Slack message, email, or document
 - The audience will see everything at once without narration
 
-**Presentation mode** is better when:
+**Full Presentation** is better when:
 - You'll be walking through the release in a meeting
-- Each feature deserves its own moment — one slide per cell lets you pace the conversation
+- Each feature deserves its own moment — a spotlight slide per section lets you pace the conversation
 - You want to add speaker notes or context to individual items in PowerPoint or Google Slides
 
 ---
@@ -38,27 +38,27 @@ This setting controls whether the export contains one image or multiple slides.
 
 The AI groups your release content into cells by identifying distinct topics and themes. The quality of the grouping depends on how the source content is structured.
 
-**If you're generating from Release Notes**, write your notes with distinct headings or feature blocks. Notes that run together as a single paragraph are harder to parse into meaningful cells.
+**If you're generating from Release Notes**, name each feature clearly and keep one feature to a sentence or short paragraph. The AI reads the note as one block of text, so headings and line breaks don't separate topics on their own.
 
 **If you're uploading a file**, use a structured format — markdown with clear headings works best. Avoid content that mixes multiple features in one paragraph.
 
 The review step exists precisely because the AI isn't always right. Use it to:
-- Split a cell that has too many ideas
-- Merge cells that cover the same topic
-- Reorder cells to tell a better story
+- Edit a section that has too many ideas, or add a section for one of them
+- Remove a section that repeats another
+- Reorder sections to tell a better story
 
 ---
 
 ## Using Bento Grids for Different Audiences
 
 ### Customer-facing teams (Sales, CS, Marketing)
-Use a light theme, enable icons, and choose Presentation mode. Walk through what shipped and what it means for customers. The visual format is more digestible than a text-based release note and easier to reference in a customer conversation.
+Use a light theme, enable icons, and choose Full Presentation. Walk through what shipped and what it means for customers. The visual format is more digestible than a text-based release note and easier to reference in a customer conversation.
 
 ### Leadership and executives
 Use Single Image mode. One concise slide that shows the release at a glance — no scrolling or narration required. Ideal for a weekly or monthly status summary.
 
 ### Internal retrospectives
-Use Presentation mode in dark theme. Work through each cell in your retrospective meeting, using each slide as a conversation starter.
+Use Full Presentation with the Dark theme (the default). Work through each cell in your retrospective meeting, using each slide as a conversation starter.
 
 ---
 
@@ -79,7 +79,7 @@ This makes the Bento Grid a natural by-product of your existing workflow rather 
 
 The Google Slides export is useful when you want to edit the grid after export — for example, to add customer logos, callout notes, or additional slides.
 
-Upload the grid to Google Slides and then edit it directly in Google. This works best when the Bento Grid is your starting point, and you want to add context or customization on top.
+Send the grid to Google Slides (you'll sign in to Google in a pop-up the first time), then edit it there. This works best when the Bento Grid is your starting point, and you want to add context or customization on top.
 
 ---
 

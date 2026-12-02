@@ -9,12 +9,12 @@ Organization-wide defaults for new models are set in Settings > Modules, on the 
 
 | Setting | What it controls |
 |---|---|
-| Discount Rate | Default rate used for NPV calculations in new models (default: 12%) |
-| Labor Rate | Default monthly cost per engineer, used for effort-based cost assumptions |
-| Fiscal Year Start | Which month your fiscal year begins (affects how metrics are reported) |
-| Launch Month / Year | Default launch date assumed when no per-assumption start month is specified |
+| Default discount rate | Default rate used for NPV calculations in new models (default: 12%) |
+| Blended engineering labor rate | Monthly cost per engineer; Guided Intake multiplies it by the engineer-months you give |
+| Fiscal year start | Which month your fiscal year begins; used to label the yearly summaries |
+| Default project launch | The month and year that month 1 stands for in the yearly summaries |
 
-Changing org-level defaults does not retroactively update existing models — they apply only to new models created after the change. Individual models can always override the org defaults.
+A new discount rate applies only to models created afterwards. The other three settings apply to every model straight away. Models can't override them.
 
 <img src="https://docs-media.lodestone.pm/settings/settings-10-v1.png" alt="Settings, Modules, Financial Forecast: Financial Forecast Defaults with a default discount rate of 12%, a blended engineering labor rate of 15000 dollars a month, fiscal year start January, default project launch January 2026, and the Save settings button." width="570" height="586">
 
@@ -42,15 +42,7 @@ The most compelling financial case for a Feature is one where the Bear NPV is st
 
 ## Linking Evidence to Assumptions
 
-Evidence linking is the practice of attaching customer quotes to specific financial assumptions. This is particularly useful when:
-
-- Presenting to finance or executives who will ask "where does this number come from?"
-- Building a business case that needs to survive scrutiny
-- Tracking which customers or segments drove a revenue assumption
-
-Evidence is drawn from the Feature's quote library — quotes already associated with the Feature in Lodestone. You cannot link quotes from other Features or from the general extract queue.
-
-> **Tip:** Build your quote library before building your financial model. Accepting extracts that reference pricing, willingness to pay, or competitive comparisons enriches the evidence available for your assumptions.
+Linking customer quotes to assumptions as evidence isn't available yet. Until it is, record where a number comes from in the assumption's **Rationale & Notes** (the speech-bubble icon at the end of its row).
 
 ---
 
@@ -64,16 +56,16 @@ NPV is the present-day value of all future cash flows from the Feature, discount
 NPV is most useful for comparing Features against each other — the Compare view ranks by NPV by default.
 
 ### ROI (Return on Investment)
-ROI is the total return as a percentage of total cost over the forecast period. It does not account for the time value of money (unlike NPV), but it is intuitive and easy to communicate.
+ROI is the total return as a percentage of total cost over the forecast period, using the same discounted values as NPV. It is intuitive and easy to communicate.
 
 ### IRR (Internal Rate of Return)
 IRR is the discount rate at which the NPV equals zero — in other words, the implied return rate of the investment. If your IRR is higher than your cost of capital (discount rate), the Feature is a financially sound investment.
 
 ### Payback Period
-Payback is the number of months until cumulative returns exceed cumulative costs. Shorter payback periods are generally better, especially in high-uncertainty environments where you want to see returns quickly.
+Payback is the number of months until cumulative returns exceed cumulative costs. Shorter payback periods are generally better, especially in high-uncertainty environments where you want to see returns quickly. The model's summary shows discounted payback (click **(disc.)** to switch to simple); the scenario cards and Compare show simple payback, so the numbers can differ slightly.
 
 ### When metrics are incomplete
-If assumptions are missing, incomplete, or have zero values, metrics may not calculate correctly. The Compare view shows a **completeness** score for each Feature's model — models with low completeness should be reviewed before using their metrics for decision-making.
+If assumptions are missing, incomplete, or have zero values, metrics may not calculate correctly. Review a model's assumptions before using its metrics for decisions.
 
 ---
 
@@ -86,7 +78,6 @@ The organization-level Compare view is designed for portfolio-level financial re
 - Sort by NPV to see the highest-value Features first
 - Sort by Payback to identify Features with quick returns
 - Look at ROI alongside NPV — a Feature with moderate NPV but very high ROI may be a better bet than one with high NPV but massive cost
-- Use the completeness score to identify models that need more work before their metrics should be trusted
 
 Features without any financial model appear in the table with blank metrics. This is intentional — it makes the gap between modeled and unmodeled Features visible.
 
@@ -112,9 +103,10 @@ The ramp type controls how an assumption's impact builds over time after the sta
 
 | Ramp Type | Shape | Use when |
 |---|---|---|
-| Immediate | Full impact from month 1 | Cost savings that take effect instantly, one-time costs |
-| Linear | Impact grows at a constant rate | Gradual adoption, sales ramp, incremental cost increase |
-| Exponential | Impact accelerates over time | Viral growth, compounding retention, platform network effects |
+| Immediate | Full impact from the start month; as Cost up, a one-time cost before month 1 | One-time costs such as the build, instant savings |
+| Linear | Grows evenly to full impact over a year | Gradual adoption, sales ramp, incremental cost increase |
+| Step | Full impact from the start month | Ongoing costs or savings that start on a known date |
+| S-curve | Slow start, fast middle, levelling off over about a year | Adoption that takes off after early users |
 
 Choosing the wrong ramp type can significantly distort NPV and payback calculations. When uncertain, Linear is the most defensible default.
 

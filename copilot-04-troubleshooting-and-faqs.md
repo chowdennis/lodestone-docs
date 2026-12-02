@@ -21,7 +21,7 @@ For anything Copilot cannot undo (like a mistaken creation you want removed), de
 
 ## Copilot isn't finding the right feature when I ask it to act on one.
 
-If your workspace has multiple features with similar names, Copilot may ask for clarification or act on the wrong one. The most reliable way to reference a specific feature is to use its feature key (e.g. FEAT-7) instead of a partial name.
+If your workspace has multiple features with similar names, Copilot may ask for clarification or act on the wrong one. The most reliable way to reference a specific feature is to use its feature key (e.g. FEAT-007) instead of a partial name.
 
 You can ask Copilot to list features first: "List features with 'auth' in the name" — then use the key from the results in your next instruction.
 
@@ -29,13 +29,13 @@ You can ask Copilot to list features first: "List features with 'auth' in the na
 
 ## Copilot answered my question incorrectly or gave outdated information.
 
-Copilot's knowledge base is periodically updated to reflect changes to the platform. If you receive incorrect information about Lodestone:
+Copilot's answers about Lodestone come from its own knowledge files, which are updated separately from this documentation and can lag behind it. If you receive incorrect information about Lodestone:
 
 - Try rephrasing the question
 - Check the relevant help documentation directly
 - If the answer seems significantly wrong, it may indicate the knowledge base hasn't been updated yet for a recent feature
 
-For questions about your own workspace data (features, roadmaps, etc.), Copilot reads live from your workspace, so that information is always current.
+For questions about your own workspace data (features, roadmaps, etc.), Copilot reads live from your workspace when it acts or looks things up, so that information is current.
 
 ---
 
@@ -55,13 +55,13 @@ Try rephrasing as a clear instruction:
 
 ## Copilot is returning a rate limit error.
 
-Copilot is rate-limited per user. If you've sent many messages in a short time, wait a minute and try again. This resolves automatically — no page reload is needed.
+Copilot shares a per-user rate limit with the other changes you make in Lodestone. Wait the number of seconds it gives and try again. This resolves automatically — no page reload is needed.
 
 ---
 
 ## I lost my conversation history. What happened?
 
-Conversation history is stored locally in your browser and expires. Once a conversation expires, it is gone — it is not recoverable from the server. Starting a fresh conversation is the only option.
+Conversations are stored in your browser, not on Lodestone's servers. Each one is kept for 24 hours after its last message, and you can keep up to three at a time (one per tab in the panel). Closing a chat's tab deletes it straight away, and logging out clears them all. Conversations aren't tied to a workspace, so switch to a new chat when you change workspace. Once a conversation expires, it is gone — it is not recoverable from the server. Starting a fresh conversation is the only option.
 
 This is intentional: conversation history is session context, not a permanent record. Use Copilot for in-the-moment tasks, not as a log of past actions.
 
@@ -71,7 +71,7 @@ This is intentional: conversation history is session context, not a permanent re
 
 ## Can Copilot access my quotes, evaluation scores, or financial models?
 
-Not currently. Copilot's workspace access is limited to backlog items (name, status, description, key), roadmaps, releases, and strategies. It does not have access to customer quotes, RICE scores, custom evaluation fields, or Financial Forecast data.
+Not currently. Copilot's workspace access is limited to backlog items (name, key, status, description and tags), object types and parent links, goals, roadmaps, releases and strategies. It does not have access to customer quotes, RICE scores, custom evaluation fields, or Financial Forecast data.
 
 If you need to act on those objects, use the relevant module directly.
 
@@ -79,13 +79,13 @@ If you need to act on those objects, use the relevant module directly.
 
 ## Can Copilot take actions in JIRA or other external tools?
 
-No. Copilot operates only within Lodestone. It does not have access to external tools, even if you have integrations connected (JIRA, Gong, Fireflies, etc.). Actions taken through Copilot in Lodestone will sync to JIRA in the normal way if the JIRA integration is active.
+No. Copilot operates only within Lodestone. It does not have access to external tools, even if you have integrations connected (JIRA, Gong, Fireflies, etc.). Features created or updated through Copilot are not sent to JIRA, even when the JIRA integration is active. Make those changes in the Backlog if they need to reach JIRA.
 
 ---
 
 ## Does Copilot delete things?
 
-Copilot cannot delete features, roadmaps, releases, or any other objects. If you ask it to delete something, it will tell you it can't and suggest how to do it manually.
+Copilot cannot delete features, roadmaps, releases, or any other objects. If you ask it to delete something, it may offer to archive it instead. Delete it yourself from the Backlog if you need to.
 
 ---
 

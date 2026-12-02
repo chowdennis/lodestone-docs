@@ -23,14 +23,14 @@ Bento Grids give release notes a visual form that travels well — a self-contai
 
 ## How Bento Grids Work
 
-A Bento Grid takes source content — either a set of Release Notes from an existing Release, or a file you upload — and uses AI to group it into sections. Each section becomes a cell in the grid. You review and approve the grouping, then export or save the result.
+A Bento Grid takes source content — either a set of Release Notes from an existing Release, or a file you upload — and uses AI to group it into sections. Each section becomes a cell in the grid. You review and edit the sections, then approve them; approving renders and saves the grid.
 
 The process has four steps:
 
 1. **Source** — select a Release Note from an existing Release, or upload a file with release content
-2. **Configure** — choose your appearance settings (aspect ratio, theme, layout)
-3. **Review** — the AI groups the content into cells; you review and can adjust before confirming
-4. **Export or save** — download as PNG or PowerPoint, upload to Google Slides, or save the grid to return to later
+2. **Configure** — choose your appearance settings (aspect ratio, output type, theme, tags, icons)
+3. **Review** — the AI groups the content into sections; you can edit, add, remove or reorder them and pick a layout template
+4. **Approve & Render** — the grid is drawn and saved; export it as PNG or PowerPoint, send it to Google Slides, or share it as an HTML link
 
 ---
 
@@ -40,16 +40,16 @@ The process has four steps:
 When you create a Bento Grid from an existing Release Note, it is linked to that note. These grids appear in the Bento Grids list alongside the name of the Release they came from. If you already have a saved grid for a given Release Note, returning to it opens the saved version.
 
 ### Standalone Bento Grids
-If you upload a file (rather than selecting a Release Note), the resulting grid is standalone — it is not linked to any Release. Standalone grids still appear in the Bento Grids list but are labeled as file-sourced.
+If you upload a file (rather than selecting a Release Note), the resulting grid is standalone — it is not linked to any Release. Standalone grids still appear in the Bento Grids list but are labeled **Uploaded file**.
 
 ### Appearance Configuration
-When you create or regenerate a Bento Grid, you choose:
+When you create a Bento Grid, you choose:
 
 | Setting | Options | Effect |
 |---|---|---|
-| Aspect ratio | 1:1, 4:3, 16:9 | Controls the grid's proportions — 16:9 works well for slides, 1:1 for social media |
-| Output type | Single image, Presentation | Single produces one full grid; Presentation produces one slide per cell |
-| Theme | Light, Dark | Controls the colour scheme of the exported grid |
+| Aspect ratio | 1:1, 4:3, 16:9 (default) | Controls the grid's proportions — 16:9 works well for slides, 1:1 for social media |
+| Output type | Single Image (default), Full Presentation | Single Image produces one slide with the whole grid; Full Presentation adds a slide per section that spotlights it |
+| Theme | Dark (default), Light | Controls the colour scheme of the exported grid |
 | Tags | On / Off | Whether each cell includes a category tag |
 | Icons | On / Off | Whether each cell includes an icon |
 
@@ -63,8 +63,8 @@ The AI reads the source content and groups related items into distinct cells. Yo
 | Object | Relationship |
 |---|---|
 | Releases | The most common source for Bento Grids. A Release Note generated from a Release becomes the content input for the grid. |
-| Release Notes | Each Bento Grid is either linked to a Release Note or standalone. The Bento Grids list shows all Release Notes for which a grid has been saved. |
-| Exports | Bento Grids export as PNG, PowerPoint, or can be uploaded directly to Google Slides. |
+| Release Notes | Each Bento Grid is either linked to a Release Note or standalone. The Bento Grids list shows every Release Note on an active Release, with or without a grid, plus grids made from uploaded files. |
+| Exports | Bento Grids export as PNG or PowerPoint, can be sent to Google Slides, or shared as an HTML link. |
 
 ---
 
