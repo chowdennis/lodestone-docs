@@ -1,5 +1,5 @@
 # Integrations — Advanced Features & Customization
-*Sync strategy, status mapping, managing multiple projects, and getting the most from each integration*
+*Sync strategy, status mapping, one JIRA project per workspace, and getting the most from each integration*
 
 ---
 

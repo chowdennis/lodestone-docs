@@ -422,4 +422,4 @@ drop-offs once funnels are imported.
 
 ---
 
-*Next: Advanced Features & Customization — sync strategy, status mapping best practices, and managing multiple projects.*
+*Next: Advanced Features & Customization — sync strategy, status mapping best practices, and one JIRA project per workspace.*
