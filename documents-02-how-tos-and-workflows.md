@@ -24,7 +24,7 @@ If you prefer to write from scratch rather than generate with AI, you can do tha
 2. Click the tab for the document type.
 3. Click into the empty editor, which shows a placeholder such as "User Stories for this feature", and start typing. It saves as you type.
 
-![An empty User Stories document with the formatting toolbar and the placeholder "User Stories for this feature".](https://docs-media.lodestone.pm/documents/documents-05-v1.png)
+![An empty User Stories document with the formatting toolbar and the placeholder 'User Stories for this feature'.](https://docs-media.lodestone.pm/documents/documents-05-v1.png)
 
 Manual and AI-generated documents are identical once created — both are fully editable going forward.
 

@@ -7,7 +7,7 @@
 
 ### What file format does my transcript need to be in?
 
-Transcripts must be uploaded as files — there is no paste field. You can upload text (.txt), PDF, Word (.docx), CSV and JSON files, several at once. Audio and video files are not supported; these need to be transcribed first by a recording platform (such as Fireflies or Gong) before being brought into Lodestone. Competitive Intelligence reports can also be sent to Extracts using the Extract Features from Report action in Competitive Intel — no file upload required for those.
+Transcripts must be uploaded as files — there is no paste field. You can upload text (.txt), PDF, Word (.docx), CSV and JSON files, several at once. Audio and video files are not supported; these need to be transcribed first by a recording platform (such as Fireflies or Gong) before being brought into Lodestone. Competitive Intelligence reports can also be sent to Extracts with **From Competitor Reports** on the **All Extracts** tab — no file upload required for those.
 
 ### How long does analysis take after I upload a transcript?
 
