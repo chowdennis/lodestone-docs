@@ -12,6 +12,8 @@ Every persona's eight attributes can be adjusted directly.
 3. Drag the sliders. Each slider is labeled at 1, 4, and 7 so you can see what each score means — for example, Risk Aversion runs from "Comfortable with high uncertainty" to "Will block over unresolved downside exposure".
 4. Click **Save Changes**.
 
+![The Skepticism slider set to 7, labelled Takes claims at face value, Evaluates evidence on its merits and Assumes claims are unproven until verified.](https://docs-media.lodestone.pm/arc/arc-10-v1.png)
+
 If you try to switch personas or leave with unsaved changes, ARC asks whether to save or discard them first.
 
 New attribute scores apply to future simulations only. Past simulation results don't change.

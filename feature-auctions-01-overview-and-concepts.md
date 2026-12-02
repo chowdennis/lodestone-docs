@@ -37,6 +37,8 @@ Each buyer is assigned a fixed amount of fictitious currency by the auctioneer. 
 ### Feature Pricing
 The auctioneer sets a price for each Feature in the auction. Prices reflect relative weight or complexity, not real monetary value. Higher-priced Features naturally require more of a buyer's budget, making them harder to prioritize alongside other items.
 
+![Step 3, setting a price for each of six features beside its value and effort, with a total of 450 dollars.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-04-v1.png)
+
 ### The Auction Dashboard
 The auctioneer's view of live and completed auction results. Shows spend per Feature, quantity purchased, and buyer participation. Results are only visible to the auctioneer — buyers cannot see each other's activity or the aggregate results.
 

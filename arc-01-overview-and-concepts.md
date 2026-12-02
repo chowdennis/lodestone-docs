@@ -50,9 +50,13 @@ Every persona is scored from 1 to 7 on eight attributes, grouped into three clus
 
 A score of 4 is the balanced midpoint for every attribute. The Information Processing and Evaluation Lens attributes shape *what* a persona objects to; the Delivery Style attributes shape *how* they say it.
 
+![The Attributes tab for Priya, CFO, showing the Information Processing sliders: Skepticism 7, Trust Baseline 2 and Detail Orientation 6.](https://docs-media.lodestone.pm/arc/arc-02-v1.png)
+
 ### Persona Templates
 
 ARC includes 12 built-in templates you can start a persona from: CEO, CFO, COO, CTO, General Counsel, VP Sales, VP Marketing, VP Customer Success, Engineering Lead, Sales Manager, Marketing Manager, and CS Manager. Each template comes with a role description and attribute scores you can adjust afterwards.
+
+<img src="https://docs-media.lodestone.pm/arc/arc-00-v1.png" alt="ARC's Personas tab before any personas exist, with Upload Transcript and Add Persona buttons and a note about the 12 built-in templates." width="555" height="190">
 
 ### Persona Groups
 
@@ -81,6 +85,8 @@ Calibration tunes a persona's attributes from a real meeting transcript. ARC rea
 | **Attributes** | Adjust a persona's eight attribute sliders and review calibration proposals |
 | **Simulate** | Pick an artifact and the personas or group to run against it |
 | **History** | Reopen past simulations |
+
+![The ARC Personas tab listing Elena, VP Customer Success, Marcus, VP Sales and Priya, CFO, and a Fernhill leadership group of 3 personas.](https://docs-media.lodestone.pm/arc/arc-01-v1.png)
 
 ---
 

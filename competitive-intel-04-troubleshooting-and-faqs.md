@@ -57,6 +57,8 @@ Competitive Intelligence is now the **Competitive Intel** room inside **Discover
 
 This means your competitor list is empty. Add at least one competitor before attempting to generate a report.
 
+![Competitive Intelligence with no competitors: the Generate Report button is greyed out and the Competitors list says no competitors have been added yet.](https://docs-media.lodestone.pm/competitive-intel/competitive-intel-09-v1.png)
+
 ### A report shows "Failed" status
 
 Generation failure can happen if the AI encountered an error during analysis. Click into the failed report to see any error details. The recommended resolution is to go back to the reports list and generate a new report. If the issue persists, check that your industry description is filled in and that your competitor list is not empty.

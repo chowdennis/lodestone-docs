@@ -17,15 +17,21 @@ Any workspace member can create a Feature Auction. The creation flow has five st
    - **Start Date and Time** (required)
    - **End Date and Time** (required)
 
+![Step 1 of the Create Feature Auction wizard with the auction name Fernhill H1 priorities, a description, start and end times and a duration of 1 day.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-02-v1.png)
+
 ### Step 2: Select Features
 
 4. Select the Features you want to include from your backlog. Only Features can be auction items.
+
+![Step 2, Select Features for Auction, with Policy rules engine, Mileage tracking with GPS and Corporate card transaction matching ticked.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-03-v1.png)
 
 > **Important:** The Feature list is locked once the auction is created. You cannot add or remove Features after creation, so make sure your selection is final before proceeding.
 
 ### Step 3: Set Pricing
 
 5. Set a price for each Feature. Prices represent relative weight — a higher-priced Feature costs buyers more of their budget to prioritize.
+
+![Step 3, setting a price for each of six features beside its value and effort, with a total of 450 dollars.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-04-v1.png)
 
 There are no fixed rules for pricing. A common approach is to price Features proportionally to their perceived complexity or strategic weight, so that buyers feel the tradeoff between big bets and smaller wins.
 
@@ -34,12 +40,16 @@ There are no fixed rules for pricing. A common approach is to price Features pro
 6. Invite buyers by entering their email addresses.
 7. Assign each buyer a wallet amount. Different buyers can receive different amounts — use this to weight stakeholder input as needed.
 
+![Step 4, Assign Buyers, with three buyers given wallets of 200, 150 and 150 dollars.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-05-v1.png)
+
 > **Important:** The buyer list is locked once the auction is created. You cannot add new buyers after the auction has started, so confirm your list before proceeding.
 
 ### Step 5: Review and Create
 
 8. Review all details — Features, prices, buyers, and wallet amounts.
 9. Create the auction. Invitation emails are sent to all buyers automatically.
+
+![Step 5, Review Auction, listing the name, dates, six priced features and three buyers before the auction is created.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-11-v1.png)
 
 ---
 
