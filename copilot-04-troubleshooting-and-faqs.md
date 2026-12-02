@@ -65,6 +65,8 @@ Conversation history is stored locally in your browser and expires. Once a conve
 
 This is intentional: conversation history is session context, not a permanent record. Use Copilot for in-the-moment tasks, not as a log of past actions.
 
+<img src="https://docs-media.lodestone.pm/copilot/copilot-08-v1.png" alt="The Copilot panel reopened after a page reload, still showing the earlier question about Actual and Forecast and its answer." width="410" height="508">
+
 ---
 
 ## Can Copilot access my quotes, evaluation scores, or financial models?

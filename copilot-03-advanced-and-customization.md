@@ -23,6 +23,8 @@ Copilot maintains the context of your current conversation — up to the last se
 
 To keep Copilot on track during complex multi-step tasks, complete one logical sequence in one conversation before starting something entirely different.
 
+<img src="https://docs-media.lodestone.pm/copilot/copilot-07-v1.png" alt="A follow-up question, Which of those are in the Trip expenses theme?, answered from the previous reply: Per diem calculation and Trip expense bundling." width="410" height="508">
+
 ---
 
 ## Giving Copilot Enough Context

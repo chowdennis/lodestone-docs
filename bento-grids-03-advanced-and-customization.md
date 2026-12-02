@@ -15,6 +15,8 @@ The aspect ratio shapes how the grid looks and where it can be used most effecti
 
 For most situations where the grid will be shared in a presentation or stakeholder meeting, 16:9 is the right choice.
 
+![The same release note previewed as a 1:1 grid and as a 16:9 grid, side by side.](https://docs-media.lodestone.pm/bento-grids/bento-grids-06-v1.webp)
+
 ---
 
 ## Single Image vs Presentation Mode

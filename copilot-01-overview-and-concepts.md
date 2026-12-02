@@ -17,6 +17,8 @@ Click **Copilot** in the left-hand navigation. A chat panel opens on top of the 
 
 Copilot is available from every module in Lodestone. You don't need to navigate to a special page to use it.
 
+![The Lodestone Copilot panel open over the Backlog, with the greeting How can I help you with Lodestone? and an empty message box.](https://docs-media.lodestone.pm/copilot/copilot-01-v1.png)
+
 ---
 
 ## Two Modes
@@ -33,6 +35,8 @@ Used when you ask a question or want to learn something.
 
 In Chatbot mode, Copilot draws from Lodestone's knowledge base (platform guides, tutorials, FAQs) and product management best practices (RICE, user stories, frameworks, templates) to give you accurate, contextual answers.
 
+<video src="https://docs-media.lodestone.pm/copilot/copilot-02-v1.mp4" poster="https://docs-media.lodestone.pm/copilot/copilot-02-poster-v1.jpg" width="410" height="508" autoplay muted loop playsinline controls preload="metadata" aria-label="Asking Copilot what the difference is between Actual and Forecast on a release board; after a short wait it explains that Actual shows real progress and Forecast lets you try out moves that are not saved."></video>
+
 ### Agentic Mode
 Used when you ask Copilot to do something.
 
@@ -43,6 +47,8 @@ Used when you ask Copilot to do something.
 - "Create a release called v2.1"
 
 In Agentic mode, Copilot uses tools connected to your workspace to carry out the requested action. It returns a confirmation of what it did, including links where relevant. All actions respect your current role and permissions — Copilot cannot do things you couldn't do yourself.
+
+<video src="https://docs-media.lodestone.pm/copilot/copilot-03-v1.mp4" poster="https://docs-media.lodestone.pm/copilot/copilot-03-poster-v1.jpg" width="410" height="508" autoplay muted loop playsinline controls preload="metadata" aria-label="Asking Copilot which features are on the Fernhill Next-Phase Roadmap; Copilot lists the eight features with their IDs, grouped by theme."></video>
 
 ---
 

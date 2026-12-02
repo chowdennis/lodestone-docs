@@ -28,6 +28,8 @@ A financial model is the container for a Feature's forecast. It has a name, a di
 
 By convention, models are named `[Feature Name] Financial Forecast` by default, though they can be renamed.
 
+![A financial model for Corporate card transaction matching: NPV 163,339 dollars, ROI 181% and discounted payback in month 18.6, above its four assumptions: Upsell revenue, Support tickets, Engineering build cost and Infrastructure cost.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-01-v1.png)
+
 ### Assumptions
 Assumptions are the individual estimates that make up a model. Each assumption represents one driver of financial impact — a revenue increase, a cost reduction, a new expense, or a cost savings. Assumptions have:
 
@@ -64,6 +66,8 @@ The discount rate is used to calculate NPV. It represents the minimum acceptable
 ## The Compare View
 
 Beyond individual Feature models, Lodestone provides an **organization-level Compare view** accessible from Financial Forecast. This view shows all Features that have financial models in a single ranked table, sorted by NPV by default. It lets you compare the financial cases for multiple Features side-by-side to inform prioritization decisions.
+
+![Compare Features: NetSuite two-way sync, Corporate card transaction matching and Policy rules engine listed by NPV, with ROI and payback; features without a model show dashes.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-02-v1.png)
 
 ---
 

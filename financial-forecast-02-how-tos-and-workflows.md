@@ -9,6 +9,8 @@
 2. Click the **Financial Forecast** tab (the second tab on the Feature Detail page).
 3. If no model exists yet, you will see an empty state with options to create one.
 
+<img src="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-03-v1.png" alt="The empty Financial Forecast tab: No Financial Model Yet, with the New Financial Model and How To buttons." width="470" height="235">
+
 ---
 
 ## Creating a Model: Guided Intake (Recommended)
@@ -21,6 +23,8 @@ Guided Intake is the recommended starting point for new models. It walks you thr
 4. Review and refine the generated assumptions as needed.
 
 > **Tip:** Guided Intake is designed to lower the barrier to getting started. You don't need precise numbers — provide your best estimates and adjust them later as you learn more.
+
+<video src="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-04-v1.mp4" poster="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-04-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Building a model with Guided Intake: answering each question with a button or a typed value, then Generate model opens the finished model with its NPV, ROI and payback."></video>
 
 ---
 
@@ -48,6 +52,8 @@ If you prefer to build from scratch:
 3. Optionally add Bull and Bear scenario values (see Scenarios below).
 4. Save. Metrics are recalculated automatically.
 
+![The Assumptions table header with Sort and the Add button, the Bull, Base and Bear columns, and the first assumption.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-05-v1.png)
+
 ---
 
 ## Editing an Assumption
@@ -71,6 +77,8 @@ For any assumption, you can add optimistic (Bull) and pessimistic (Bear) alterna
 3. Save. The model will now show metrics for all three scenarios: Base, Bull, and Bear.
 
 This is particularly useful when you're uncertain about a key assumption and want to show a range of outcomes to stakeholders.
+
+<img src="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-06-v1.png" alt="Scenario Comparison: Bull with NPV 335,053 dollars, Base with NPV 163,339 dollars and Bear with NPV 53,268 dollars, each with ROI and payback." width="527" height="352">
 
 ---
 
@@ -121,6 +129,8 @@ Each model has an optional context notes field. Use it to document the reasoning
 1. From the Financial Forecast tab, click **Export** or the download icon.
 2. An Excel (.xlsx) file downloads containing the full assumption table, scenario values, and calculated metrics.
 
+<img src="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-08-v1.png" alt="The Export menu of a financial model: PDF — Financial Summary, Excel — Full Model (.xlsx) and JSON data." width="320" height="144">
+
 ---
 
 ## Deleting a Model
@@ -138,6 +148,8 @@ To see all Features with financial models ranked by NPV in a single view:
 1. Navigate to the **Financial Forecast** section at the organization level (accessible from the navigation or a link within the Financial Forecast tab).
 2. The Compare view shows a table of all Features with models, their key metrics, and model completeness.
 3. Sort the table by any column to change the ranking.
+
+![Compare Features: NetSuite two-way sync, Corporate card transaction matching and Policy rules engine listed by NPV, with ROI and payback; features without a model show dashes.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-02-v1.png)
 
 ---
 

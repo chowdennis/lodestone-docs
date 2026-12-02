@@ -21,6 +21,8 @@ This is the most common workflow. If you have an existing Release with Release N
 7. Confirm the layout. The grid renders.
 8. Export or save (see below).
 
+<video src="https://docs-media.lodestone.pm/bento-grids/bento-grids-02-v1.mp4" poster="https://docs-media.lodestone.pm/bento-grids/bento-grids-02-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Creating a Bento Grid: choosing the Fernhill 5.2 release note, the Configure your Bento Grid settings, Generate sections, reviewing the sections and clicking Approve and Render, which saves the grid."></video>
+
 ---
 
 ## Creating a Bento Grid from a File Upload
@@ -36,9 +38,13 @@ Use this when your release content lives outside of Lodestone — in a document,
 
 Grids created from file uploads are stored as standalone grids and are not linked to any Release.
 
+<img src="https://docs-media.lodestone.pm/bento-grids/bento-grids-03-v1.png" alt="The New Bento Grid page with the Select Release Note list, an upload box for .txt, .md or .docx files, and sample buttons." width="630" height="527">
+
 ---
 
 ## Exporting a Bento Grid
+
+<img src="https://docs-media.lodestone.pm/bento-grids/bento-grids-04-v1.png" alt="The Export menu of a saved Bento Grid: PowerPoint (.pptx), Google Slides, Image (.png) and Export as HTML." width="440" height="195">
 
 ### PNG (Single Image)
 Exports the entire grid as one image. Best for sharing in emails, Slack, or dropping into a document.
@@ -76,6 +82,8 @@ The Bento Grids index shows two groups:
 - **Standalone grids** — listed as file-sourced with the grid name.
 
 Click **View Grid** on any entry to open it and access export options.
+
+![The Bento Grids list after saving: New Release Note, Fernhill 5.2, Saved, last updated December 1, 2026, created by Demo, with Copy or move and View Grid.](https://docs-media.lodestone.pm/bento-grids/bento-grids-05-v1.png)
 
 ---
 
