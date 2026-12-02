@@ -43,7 +43,7 @@ No. The JIRA integration currently supports JIRA Cloud only. JIRA Server is not 
 
 ### Can I connect multiple JIRA projects?
 
-Yes. A workspace can connect to multiple JIRA projects, each with its own sync configuration and status mapping.
+No. Each workspace connects to one JIRA project, with one status mapping.
 
 ### Do Fireflies and Gong sync any data back to those platforms?
 
@@ -51,11 +51,11 @@ No. Both are discovery-only integrations — they bring transcripts into Lodesto
 
 ### Can I manually link an existing JIRA issue to a Lodestone Feature?
 
-Yes. From the Feature Detail page, you can link any existing JIRA issue to the Feature. Once linked, it syncs according to your configured sync behavior.
+No. Lodestone links an item to a JIRA issue when you push it with **Push to JIRA** or when a sync imports the issue; there's no option to link an existing issue by hand.
 
 ### Can I unlink a Feature from a JIRA issue?
 
-Yes. Unlinking from the Feature Detail page stops future sync between the two objects but does not delete either. Both remain in their respective systems.
+No. There's no unlink option. If the JIRA issue is deleted, Lodestone clears the link the next time it pushes the item.
 
 ### What happens to my data if I disconnect an integration?
 
@@ -83,15 +83,15 @@ Salesforce has no sync settings. Once connected, the Salesforce card shows **Con
 
 ### Should I use Automatic Sync, Webhooks, or both for JIRA?
 
-Most teams should use both. Webhooks provide real-time sync; Automatic Sync acts as a safety net for any webhook events that are missed. Running both gives you real-time accuracy with built-in redundancy.
+Use webhooks for live updates, and select **Sync** on the JIRA card when you need to catch up. The card's **Automatic Sync** setting doesn't currently run on a schedule.
 
-### What JIRA object level should I map Lodestone Features to?
+### What default issue type should I choose?
 
-It depends on how your team structures JIRA. Epic and Story are the most common choices. Use Epic if each Feature represents a large initiative with multiple delivery tasks beneath it; use Story if Features map more directly to individual user-facing capabilities.
+It depends on how your team structures JIRA. Epic and Story are the most common. Use Epic if each Feature is a large initiative with delivery tasks beneath it; use Story if Features map to individual user-facing capabilities.
 
 ### Will changing the status mapping affect existing Features?
 
-Status mapping changes apply to future sync events — they don't retroactively update Features that have already been synced. If a Feature is stuck at an incorrect status due to a previous mapping error, update it manually after correcting the mapping.
+The next **Sync** re-reads every issue in the project and applies the new mapping, so items stuck at the wrong status update then.
 
 ---
 
@@ -102,18 +102,18 @@ Status mapping changes apply to future sync events — they don't retroactively 
 Check the following in order:
 
 1. Confirm the JIRA integration is connected in Settings > Integrations
-2. Check that Automatic Sync is enabled, or trigger a manual sync
-3. Review the status mapping — if the JIRA status isn't mapped to a Lodestone stage, the update won't come through
+2. Select **Sync** on the JIRA card, or turn on webhooks (**Automatic Sync** doesn't currently run on a schedule)
+3. Review the status mapping — a JIRA status Lodestone doesn't recognise sets the item to Not Started
 4. If webhooks are configured, verify they're still active in your JIRA webhook settings
 5. Confirm the Feature is linked to a JIRA issue — unlinked Features don't receive sync updates
 
 ### A Feature's status isn't updating even though JIRA shows it as done
 
-This is almost always a status mapping issue. Check Settings > Integrations > JIRA and confirm that the "Done" status (or whatever your JIRA workflow uses) is mapped to the Lodestone "Completed" stage. If your JIRA project uses a custom status name like "Released" or "Closed", it needs to be explicitly mapped.
+This is almost always a status mapping issue. Check Settings > Integrations > JIRA and confirm that the "Done" status (or whatever your JIRA workflow uses) is mapped to the Lodestone "Completed" stage. If your JIRA project uses a custom status name like "Released", it needs to be mapped. ("Done" and "Closed" are mapped by default.)
 
 ### I'm seeing duplicate Features after connecting JIRA
 
-This can happen if automatic sync creates new Lodestone Features from JIRA issues that already exist as Features in Lodestone. To fix this, manually link the existing Lodestone Features to their corresponding JIRA issues and remove the duplicates. Going forward, use the manual link option for existing issues rather than relying on auto-creation.
+This happens when a sync, or the issue-created webhook, imports JIRA issues that already exist as items in Lodestone: every issue in the connected project is imported. Remove the duplicates, and avoid creating the same item in both places. To send an existing Lodestone item to JIRA, use **Push to JIRA** rather than creating the issue in JIRA first.
 
 ### Fireflies or Gong meetings aren't appearing in the Extracts import list
 
@@ -124,16 +124,16 @@ For Fireflies:
 
 For Gong:
 - Confirm the Gong integration is connected in Settings > Integrations
-- Check that the accounts you selected during setup include the user whose calls you're looking for
-- To change which accounts are included, update the Gong configuration in Settings > Integrations
+- Check the **Team Members** filter in **Configure Gong Sync**. It limits automatic imports; the Extracts import list shows all calls.
+- To change the filter, select **Configure** on the Gong card in Settings > Integrations
 
 ### JIRA webhooks stopped working and JIRA shows rejected deliveries
 
-Each organization now has its own JIRA webhook URL, and Lodestone rejects deliveries that aren't signed with your organization's webhook secret. Webhooks set up with the older shared Lodestone URL, or without a secret, no longer deliver updates. To fix this, go to Settings > Integrations, select **Disable** under the JIRA integration's **Real-time Webhooks**, then select **Enable Webhooks**. If Lodestone asks for manual setup, update the webhook in JIRA under **⚙ Settings → System → WebHooks** with the new URL and secret it shows.
+Each organization now has its own JIRA webhook URL, and Lodestone rejects deliveries that aren't signed with your organization's webhook secret. Webhooks set up with the older shared Lodestone URL, or without a secret, no longer deliver updates. To fix this, go to Settings > Integrations, select **Disable Webhooks** under the JIRA integration's **Real-time Webhooks**, then select **Enable Webhooks**. If Lodestone asks for manual setup, update the webhook in JIRA under **⚙ Settings → System → WebHooks** with the new URL and secret it shows.
 
 ### I lost the JIRA webhook secret
 
-Lodestone shows the secret only once. Select **Disable** and then **Enable Webhooks** to get a new secret, then paste it into the webhook's **Secret** field in JIRA.
+Lodestone shows the secret only once. Select **Disable Webhooks** and then **Enable Webhooks** to get a new secret, then paste it into the webhook's **Secret** field in JIRA.
 
 ### Webhooks stopped working after a JIRA configuration change
 
@@ -169,7 +169,7 @@ Lodestone lists the failed tickets after the sync. Select **Sync** on the Zendes
 
 ### Status updates are appearing in Lodestone with a delay
 
-If webhooks are configured, updates should be near-instant. A delay usually means the webhook isn't firing correctly — check JIRA's webhook delivery log for errors. If automatic sync is your only method, updates will arrive on the next polling cycle (e.g. hourly). To reduce delay, enable webhooks alongside automatic sync.
+If webhooks are configured, updates should be near-instant. A delay usually means the webhook isn't firing correctly — check JIRA's webhook delivery log for errors. If you rely on manual syncs, changes arrive the next time you select **Sync**. To reduce delay, turn on webhooks.
 
 ---
 

@@ -7,6 +7,8 @@
 
 Every API key should carry the minimum scopes needed for its purpose. This principle — least privilege — limits the blast radius if a key is ever compromised.
 
+Keys created in the app get every scope your role allows. Treat every key as powerful, keep it to one integration, and revoke it as soon as it's no longer needed. The scopes below are what each use case needs; the app can't yet create narrower keys.
+
 ### Practical scope examples
 
 | Use case | Recommended scopes |
@@ -17,21 +19,15 @@ Every API key should carry the minimum scopes needed for its purpose. This princ
 | External reporting dashboard (read-only) | `features:read`, `projects:read`, `releases:read`, `strategies:read` |
 | Automated sync from an external system | Scopes specific to what is being synced |
 
-Never use `*` (full access) for integrations that only need to read data.
+Prefer giving read-only integrations a key from an account whose role only needs to read.
 
 ---
 
-## Managing Multiple API Keys
+## Managing Keys
 
-You can generate multiple API keys for a single organization. This is useful when:
+The app shows one key at a time on the **API Key** card in Settings > Integrations, with its name, when it was created and when it was last used. The **API & MCP** tile appears again only after that key is revoked.
 
-- Different tools need different scopes
-- Different people or teams need separate keys they can revoke independently
-- You're rotating a key and want to keep the old one active while transitioning
-
-Each key is listed in Settings > Integrations with its name, a masked key prefix, and its last-used date. Revoke individual keys without affecting others.
-
-**Key rotation best practice:** When rotating a key, generate the new key first and configure the integration to use it before revoking the old key. This prevents downtime.
+**Key rotation:** revoke the current key, generate a new one straight away, and update the integration. Plan a short gap: the old key stops working as soon as you revoke it.
 
 ---
 
@@ -41,11 +37,11 @@ When building a ChatGPT or Claude assistant powered by the Lodestone API, the in
 
 ### Ground the assistant in your context
 
-Include your Organization ID and any relevant context directly in the assistant instructions:
+Include the context the assistant needs directly in its instructions. The key (or the MCP sign-in) already sets the organization:
 
-> "When the user asks about features, always query organization ID `abc123`. The team uses a 3-level Roadmap hierarchy: Goal → Theme → Feature. Status stages are: Not Started, In Design, In Dev, In QA, Shipped."
+> "The team uses a 3-level Roadmap hierarchy: Goal → Theme → Feature. Status stages are: Not Started, In Design, In Dev, In QA, Shipped."
 
-Without this grounding, the assistant will ask for IDs and context on every request, which creates friction.
+Without this grounding, the assistant will ask for context on every request, which creates friction.
 
 ### Define what the assistant should and shouldn't do
 
@@ -86,7 +82,7 @@ Write operations (endpoints that create or update data) follow the same rules as
 
 - Creating a Feature adds it to the organization's backlog — it is immediately visible in Lodestone
 - Updating a Feature's status follows the same rules as dragging a card in a Release — the status propagates everywhere. Status accepts the platform statuses or any custom status stage your organization has configured; an invalid value returns `400` with the list of valid values
-- Regenerating Discovery trends (`regenerate_discovery_trends`) and Discovery Synthesis (`regenerate_synthesis`) is available through MCP only — not through the REST API or the in-app Copilot
+- Regenerating Discovery trends (`regenerate_discovery_trends`) and Discovery Synthesis (`regenerate_synthesis`) is available through MCP and in the Discovery screens — not through the REST API or the in-app Copilot
 - Creating a Feature does not automatically add it to any Roadmap or Release — you must do that as a separate operation
 - Deleting a backlog object through `DELETE /api/v1/objects/{objectId}` is deprecated as of September 22, 2026. It remains available during the compatibility period, and no removal date has been announced. Its responses include a `Deprecation` header and a `Link` to the archive operation. Use `POST /api/v1/objects/{objectId}/archive` instead; archive is reversible and preserves the previous status. MCP's `delete_object` tool is also deprecated and returns a migration warning; use `archive_object`.
 
@@ -96,7 +92,7 @@ Delete requests are logged by organization, credential, operating mode, endpoint
 
 ## Rate Limiting and Reliability
 
-The API enforces rate limits on all endpoints. If you build automation that makes many requests in a short period (for example, syncing a large number of Features at once), implement exponential backoff and retry logic.
+The API limits each key to a set number of requests per minute, with a lower limit for writes than for reads. Requests over the limit get `429 Too Many Requests` with a `Retry-After` header. If you build automation that makes many requests in a short period (for example, syncing a large number of Features at once), implement exponential backoff and retry logic.
 
 Signs you're being rate-limited:
 - HTTP `429 Too Many Requests` responses

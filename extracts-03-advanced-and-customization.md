@@ -15,7 +15,7 @@ Fireflies and Gong are the sources of truth for transcripts — they handle reco
 When importing from Fireflies, any meeting in your connected Fireflies instance is accessible for import.
 
 ### Gong access scope
-When you first connect the Gong integration, you're prompted to select which Gong accounts to pull transcripts from. This allows you to scope the integration to your front-line customer-facing colleagues — such as AEs, CSMs, or SDRs — rather than ingesting every call across the organization.
+After connecting Gong, you can open **Configure Gong Sync** on the Gong card and choose which **Team Members**' calls to import automatically — for example AEs, CSMs or SDRs — rather than every call across the organization. The import list on the Extracts page still shows all calls.
 
 See the Integrations module guide for full setup instructions for both integrations.
 

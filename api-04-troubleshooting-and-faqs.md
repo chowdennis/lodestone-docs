@@ -14,7 +14,7 @@ A `403` can also come from the key's creator: a key never has more access than i
 
 ### My API key lost access or scopes after a role change
 
-Lodestone checks each key against its creator's current role on every request. If the creator was changed from Admin to Builder, the key loses scopes Builders cannot hold (such as `settings:write`). If the creator was removed from the organization, the key stops working. Create a replacement key from an account with the access the integration needs, update the integration, then revoke the old key.
+Lodestone checks each key against its creator's current role on every request. If the creator was changed from Admin to Builder, the key loses scopes Builders cannot hold (such as `settings:write`). If the creator was removed from the organization, the key stops working. Revoke the old key, then generate a replacement from an account with the access the integration needs, and update the integration.
 
 ### MCP cannot access the intended organization
 

@@ -36,13 +36,13 @@ If your team uses Fireflies or Gong, you can import transcripts directly into th
 
 ### Importing from Gong
 
-1. Ensure the Gong integration is connected in Settings > Integrations. During initial setup, you'll be prompted to select which Gong accounts to pull transcripts from — typically your front-line customer-facing colleagues such as AEs, CSMs, and SDRs.
+1. Ensure the Gong integration is connected in Settings > Integrations.
 2. Open **Discovery > Extracts** and select the **All Extracts** tab.
 3. Under **Import from Connected Services**, select **Gong**. Only connected tools appear here.
 4. Find the call. You can search and filter by date.
 5. Select **Import →** on the call, or tick several and select **Import N Selected**. Lodestone pulls the transcript and begins analysis.
 
-> **Tip:** When setting up the Gong integration, be deliberate about which accounts you select. Including too many accounts can surface a large volume of transcripts; focusing on your highest-signal roles (e.g. AEs running discovery calls) gives you more actionable Extracts.
+> **Tip:** The import list shows all calls. To limit what Gong imports automatically, select **Configure** on the Gong card in Settings > Integrations and choose your highest-signal **Team Members** (e.g. AEs running discovery calls).
 
 See the Integrations module guide for full setup instructions for both integrations.
 

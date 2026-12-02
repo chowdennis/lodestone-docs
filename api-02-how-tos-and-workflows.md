@@ -2,12 +2,12 @@
 
 ## Create and manage an API key
 
-1. Open **Settings > API & MCP** and choose API access.
-2. Generate a key, give it a recognizable integration name, and select the minimum required scopes.
+1. Open **Settings > Integrations**, select **Add Integration**, then **API & MCP**.
+2. Enter a **Key Name** you'll recognise and select **Generate Key**. The key gets every scope your role allows.
 3. Copy and securely store the full key when it is displayed; it cannot be retrieved later.
-4. Revoke a key from the same settings page when it is no longer needed or may be compromised. Rotate by creating a replacement with the required scopes, updating the integration, then revoking the old key.
+4. To revoke the key, select **Revoke** on the **API Key** card. It stops working at once, with no confirmation. The app shows one key at a time and offers **API & MCP** again only after the current key is revoked, so to rotate a key, revoke it first, then generate the new one and update the integration straight away.
 
-Only the key's creator or an Admin of the organization can revoke a key; anyone else receives `403`. You can only select scopes your own role allows — a request for scopes above your role is refused. Keys an integration depends on should belong to someone who will stay in the organization with the right role, because a key follows its creator's current access.
+In the app, only Admins can generate or revoke keys. Through the API, a key's creator or an Admin can revoke it; anyone else receives `403`. A key never holds scopes above its creator's role. Keys an integration depends on should belong to someone who will stay in the organization with the right role, because a key follows its creator's current access.
 
 <img src="https://docs-media.lodestone.pm/api/api-02-v1.png" alt="The API Key and MCP Server dialog with the MCP server address and an empty Key Name box above Generate Key." width="400" height="485">
 
@@ -71,11 +71,11 @@ Set `status` with `PATCH /objects/{objectId}` (`features:write`), or with the `u
 
 ## Connect an MCP client
 
-Use the MCP connection URL shown in **Settings > API & MCP** and complete Lodestone's OAuth sign-in flow in the MCP client. Do not paste an API key into the MCP client as its authentication mechanism. The first time you connect, call `list_organizations`, then `set_active_organization`, and use the exposed tools for the desired task. Lodestone remembers your active organization across sessions; call `set_active_organization` again only when you want to switch. The MCP tool catalog is intentionally curated and need not match the REST API endpoint catalog.
+Use the MCP Server URL shown in **Settings > Integrations > API & MCP** and complete Lodestone's OAuth sign-in flow in the MCP client. Do not paste an API key into the MCP client as its authentication mechanism. The first time you connect, call `list_organizations`, then `set_active_organization`, and use the exposed tools for the desired task. Lodestone remembers your active organization across sessions; call `set_active_organization` again only when you want to switch. The MCP tool catalog is intentionally curated and need not match the REST API endpoint catalog.
 
 ## Refresh Discovery from an MCP client
 
-Discovery trends and Synthesis can be regenerated only through MCP — not through the REST API or the in-app Copilot. With the right organization active:
+From an MCP client, you can regenerate Discovery trends and Synthesis (in the app, use **Regenerate Trends** and **Regenerate Synthesis**; the REST API and Copilot don't offer this). With the right organization active:
 
 1. Call `regenerate_discovery_trends` to rebuild trends from your ungrouped Extracts. At least three Extracts are required.
 2. Call `regenerate_synthesis` to generate a new Discovery Synthesis from your available sources. Optionally pass a topic to focus the results.
