@@ -9,6 +9,8 @@ A Bento Grid is a visual release summary — a polished, at-a-glance layout that
 
 The name comes from bento boxes: every compartment serves a purpose. Each cell in the grid highlights a shipped feature, improvement, or fix in a compact, structured format. The result is something that communicates what went out without requiring anyone to parse a wall of bullet points.
 
+![A finished Bento Grid for the Fernhill 5.2 release note: a large title tile and three tiles, Flexible Approval Chains, Receipt Auto-Fill and Project Cost Allocation, each tagged New Feature.](https://docs-media.lodestone.pm/bento-grids/bento-grids-01-v1.webp)
+
 ---
 
 ## The Problem It Solves

@@ -16,6 +16,8 @@ Organization-wide defaults for new models are set in Settings > Modules, on the 
 
 Changing org-level defaults does not retroactively update existing models — they apply only to new models created after the change. Individual models can always override the org defaults.
 
+<img src="https://docs-media.lodestone.pm/settings/settings-10-v1.png" alt="Settings, Modules, Financial Forecast: Financial Forecast Defaults with a default discount rate of 12%, a blended engineering labor rate of 15000 dollars a month, fiscal year start January, default project launch January 2026, and the Save settings button." width="570" height="586">
+
 ---
 
 ## Using Bull / Bear Scenarios Effectively
@@ -53,6 +55,8 @@ Evidence is drawn from the Feature's quote library — quotes already associated
 ---
 
 ## Interpreting the Key Metrics
+
+![The key metrics: NPV 163,339 dollars, ROI 181%, payback in month 18.6 (discounted), IRR 101% and a 12% discount rate.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-11-v1.png)
 
 ### NPV (Net Present Value)
 NPV is the present-day value of all future cash flows from the Feature, discounted by your rate. A positive NPV means the Feature is expected to generate more value than it costs (in today's dollars). A negative NPV means it costs more than it returns, at least over the modeled period.

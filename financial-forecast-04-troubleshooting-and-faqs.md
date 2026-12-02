@@ -90,6 +90,8 @@ Try refreshing the page and attempting the export again. If the problem persists
 
 The Financial Forecast tab is the second tab on the Feature Detail page. If you don't see it, confirm you're on the Feature Detail page (accessed by clicking the Feature name) rather than a Roadmap or Release view.
 
+<img src="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-12-v1.png" alt="The feature tab row: General, Financial Forecast (selected), Opportunity Canvas and Product Requirements Document." width="590" height="42">
+
 ---
 
 *This is version 1 of the Financial Forecast documentation, documenting confirmed platform behavior.*

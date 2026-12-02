@@ -48,6 +48,10 @@ When you want Copilot to do something for you, phrase it as an instruction.
 
 Copilot will create the feature in your backlog and confirm with a link.
 
+<video src="https://docs-media.lodestone.pm/copilot/copilot-04-v1.mp4" poster="https://docs-media.lodestone.pm/copilot/copilot-04-poster-v1.jpg" width="410" height="508" autoplay muted loop playsinline controls preload="metadata" aria-label="Asking Copilot to create a feature called Recurring expense templates with a description; Copilot confirms it created FEAT-046, Not Started."></video>
+
+![The Backlog after Copilot created the feature: FEAT-046 Recurring expense templates, a Feature, Not Started, created 2026-12-01, listed above FEAT-045 Reimbursement Payment Tracker.](https://docs-media.lodestone.pm/copilot/copilot-04b-v1.png)
+
 ### Finding Features
 > "Show me all In Progress features"  
 > "List features with 'auth' in the name"

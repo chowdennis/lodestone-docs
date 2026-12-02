@@ -53,6 +53,8 @@ Open the Bento Grids module from the left-hand navigation. The list shows:
 
 If a Release Note appears without a "Saved" indicator, a grid has not been saved for it yet. The entry is shown so you can start creating one.
 
+![The Bento Grids list after saving: New Release Note, Fernhill 5.2, Saved, last updated December 1, 2026, created by Demo, with Copy or move and View Grid.](https://docs-media.lodestone.pm/bento-grids/bento-grids-05-v1.png)
+
 ---
 
 ## The PNG export looks blurry or low-resolution.
