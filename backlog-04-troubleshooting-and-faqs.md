@@ -100,7 +100,7 @@ A few things to check:
 - Check whether it's Completed. The Backlog hides Completed and Archived items by default. To see them, click **Filter**, choose **Status**, and pick **Completed** (or **Archived**). While a status filter is on, the Backlog shows only the statuses you've picked, so pick the others too if you want everything. If your team has renamed or added status stages, the hidden one is the last stage in your list.
 - If you created the Feature from a Roadmap and it's already been made a parent item, it won't appear in the Backlog. Check the Roadmap to find it.
 
-<video src="https://docs-media.lodestone.pm/backlog/backlog-23-v1.mp4" poster="https://docs-media.lodestone.pm/backlog/backlog-23-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="&quot;receipt&quot; is typed into the Backlog's search box and the list narrows to the ten features that match."></video>
+<video src="https://docs-media.lodestone.pm/backlog/backlog-23-v1.mp4" poster="https://docs-media.lodestone.pm/backlog/backlog-23-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="'receipt' is typed into the Backlog's search box and the list narrows to the ten features that match."></video>
 
 ### A Feature's status isn't updating when I change it in a Release
 
