@@ -15,9 +15,9 @@ Sam Patel: Fair — the model assumes 20% adoption in the first quarter.
 
 Some meeting tools export timestamps or speaker labels on a separate line. Edit the transcript so each turn starts with `Name:`, then go **Back** and try **Detect Speakers** again.
 
-### "Select at least one persona or group."
+### **Run Simulation** is greyed out
 
-The simulation needs at least one persona or a group. In the **Who's in the room** step of the **Simulate** tab, select one or more personas, or choose a group. If you have no personas yet, click **Create new persona**.
+**Run Simulation** stays greyed out until you've chosen something to simulate (for a Feature, one of its documents) and, under **Who's in the room**, at least one persona or a group. If you have no personas yet, click **Create new persona**.
 
 <img src="https://docs-media.lodestone.pm/arc/arc-09-v1.png" alt="The ARC Simulate tab with nothing selected: Who's in the room offers only Create new persona, and the Run Simulation button is greyed out." width="528" height="432">
 
@@ -39,7 +39,7 @@ Overlapping Concerns only appear when ARC finds a theme raised by more than one 
 
 ### My calibration results disappeared
 
-Calibration proposals are held on the page until you click **Save Calibration**. If you navigate away first, they're lost. Upload the transcript again, run calibration, and save before leaving the **Attributes** tab.
+Calibration proposals are held on the page until you click **Save Calibration**. If you navigate away first, they're lost. Upload the transcript again, run calibration, and save before leaving the **Attributes** tab. Each upload keeps another copy of the transcript.
 
 ### A persona I mapped wasn't calibrated
 
@@ -47,7 +47,7 @@ If ARC couldn't process a speaker's portion of the transcript, that persona won'
 
 ### Simulations take a long time
 
-Each persona's response is generated separately, so time grows with the number of personas. Runs with many personas may take a minute or two. Keep the page open until the results load.
+Each persona's response is generated separately, so time grows with the number of personas. Runs with many personas may take a minute or two. Keep the page open to see the results as soon as they're ready; if you leave, the simulation still finishes and appears in **History**.
 
 ---
 
@@ -59,7 +59,7 @@ No. ARC only reads the artifact. Suggested edits are recommendations; apply the 
 
 ### If I edit a persona, do past simulations change?
 
-No. Each simulation keeps the results it produced. Changes to a persona's attributes or profile apply to future runs only.
+No. Each simulation keeps the results it produced. Changes to a persona's attributes or profile apply to future runs only. If you rename a persona, past simulations show the new name.
 
 ### What happens to past simulations if I delete a persona?
 
@@ -68,6 +68,10 @@ They're unaffected. The persona no longer appears in the Personas list or in fut
 ### Can I edit a persona created from a template?
 
 Yes. A template is only a starting point. Once created, the persona's name, profile, and attributes are fully editable.
+
+### Can I copy or move a persona or group to another workspace?
+
+Yes, if you're an Admin or Builder in both workspaces. Click **Copy or move** on its row in the **Personas** tab. Builders can move only the personas and groups they created.
 
 ### Who can see my personas and simulations?
 

@@ -29,14 +29,14 @@ A competitor is a named company or product you want to track. You add competitor
 <img src="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-01-v1.png" alt="Competitive Intelligence listing three competitors, Tollgrove, Brackwell and Roamledger, with the Generate Report button now available and no reports yet." width="658" height="370">
 
 ### Intelligence Reports
-A report is an AI-generated document that analyzes your competitors' public activity and positions it in the context of your market. Each report covers the competitors you have on record at the time it is generated. Reports have a status:
+A report is an AI-generated document that describes your competitors and positions them in the context of your market. The AI writes it from what it already knows about the competitors you've entered. It doesn't research the web, so recent changes may be missing, and the report page reminds you to verify key claims. Each report covers the competitors you have on record at the time it is generated. Reports have a status:
 
-- **Generating** — the AI is currently producing the report
+- **Pending** — the report has started and the AI is still writing it
 - **Completed** — the report is ready to read and download
 - **Failed** — generation did not complete; a new report can be generated
 
 ### Report Generation
-Reports are generated on demand or on a recurring schedule. When you generate a report, Lodestone uses your competitor list and your organization's industry description to produce structured analysis. Generation typically takes a few minutes.
+Reports are generated on demand or on a recurring schedule. When you generate a report, Lodestone uses your competitor list and, if you've saved one, your industry description to produce structured analysis. A **Generate Report** window stays open until the report is ready. Once started, generation can't be stopped.
 
 ### Industry Description
 Your industry description is the context the AI uses to frame competitive analysis. A specific, accurate description produces more relevant output. It is set in the Competitive Intelligence settings and is separate from the Organization Description used by Documents.
@@ -50,7 +50,7 @@ Automatic reports start only after someone saves the Competitive Intelligence se
 
 ## Connecting Intel to Planning
 
-One of the most powerful features of the Competitive Intelligence module is the ability to extract product ideas from a completed report. When you open a completed report, you can send it to the Extracts module for AI analysis — just as you would a meeting transcript. The AI surfaces feature ideas, problems, and opportunities found in the competitive analysis, which then appear in your extract queue for review.
+One of the most powerful features of the Competitive Intelligence module is the ability to extract product ideas from a completed report. In **Discovery > Extracts**, on the **All Extracts** tab, select **From Competitor Reports** and choose a completed report. The AI analyzes it — just as it would a meeting transcript — and turns the feature opportunities it finds into Extracts, grouped as a trend, for you to review.
 
 This closes the loop between market intelligence and product planning:
 

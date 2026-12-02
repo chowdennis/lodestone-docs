@@ -33,13 +33,13 @@ Setting all Features at the same price treats the auction as a pure vote — eve
 Pricing Features differently based on perceived complexity, effort, or strategic weight makes the auction feel more like real prioritization. A large platform investment costs more than a quick enhancement — buyers have to choose between a few big bets or many smaller wins.
 
 ### Proportional pricing
-Some auctioneers price Features in proportion to their Value/Effort scores or development estimates. This grounds the fictitious currency in something meaningful and makes the tradeoffs feel more realistic to buyers.
+Some auctioneers price Features in proportion to their Value/Effort scores or development estimates. This grounds the fictitious currency in something meaningful and makes the tradeoffs feel more realistic to buyers. The **Value/Effort** and **RICE** switch on the Pricing step shows those scores beside each price.
 
 ---
 
 ## Using Opportunity Canvases to Improve Buyer Decisions
 
-When a buyer clicks on a Feature during an auction, they see a modal with the Feature name and description. If an Opportunity Canvas has been generated for that Feature in Lodestone, it is displayed here as well.
+When a buyer clicks on a Feature during an auction, they see a window with the Feature name, its price and its Opportunity Canvas. If no Opportunity Canvas has been generated for that Feature, the canvas is empty.
 
 This is a significant advantage: buyers who understand what they're spending on make more meaningful choices. Before running an important auction, consider generating Opportunity Canvases for all included Features. The additional context leads to richer signal and more informed stakeholder conversations afterward.
 
@@ -63,9 +63,9 @@ The dashboard offers two lenses for reading results:
 | Metric | What it tells you |
 |---|---|
 | Total dollars spent | Which Features attracted the most budget overall — reflects intensity of preference, especially when wallet sizes differ |
-| Quantity purchased | Which Features were chosen by the most buyers — reflects breadth of interest across participants |
+| Quantity purchased | How many units of each Feature were bought in total — reflects how often buyers chose it, though one buyer can buy several |
 
-These two views can tell very different stories. A Feature with high total spend but low quantity might mean one or two high-wallet buyers felt strongly about it. A Feature with low spend but high quantity might be a broad-based preference that no single buyer prioritized heavily.
+These two views can tell very different stories. A Feature with high total spend but low quantity might mean one or two high-wallet buyers felt strongly about it. A Feature with low spend but high quantity might be a cheaper Feature that several buyers picked up. Neither the dashboard nor the CSV export shows who bought what, so ask buyers directly if you need to know.
 
 Reading both together gives you a more complete picture of stakeholder sentiment than either metric alone.
 

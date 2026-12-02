@@ -14,7 +14,7 @@ Every persona's eight attributes can be adjusted directly.
 
 ![The Skepticism slider set to 7, labelled Takes claims at face value, Evaluates evidence on its merits and Assumes claims are unproven until verified.](https://docs-media.lodestone.pm/arc/arc-10-v1.png)
 
-If you try to switch personas or leave with unsaved changes, ARC asks whether to save or discard them first.
+While you have unsaved changes, you can't switch to another persona; ARC shows a reminder to save or discard them first. If you leave the tab or page, ARC asks whether to save or discard them.
 
 New attribute scores apply to future simulations only. Past simulation results don't change.
 
@@ -45,18 +45,18 @@ Calibration uses a real meeting transcript to tune personas toward how the actua
 3. **Step 2 of 5 — Paste your transcript** (or **Upload your transcript file**). Paste or upload it, then click **Continue**. Each speaker turn should start with the speaker's name followed by a colon, for example `Dana Lee: I'm not convinced the numbers hold up.`
 4. **Step 3 of 5 — Review and tag source.** Check the preview and pick the **Source system**: Manual / Paste, Zoom, Microsoft Teams, Fireflies, Otter.ai, or Other. Click **Detect Speakers**.
 5. **Step 4 of 5 — Map speakers to personas.** For each detected speaker, choose the persona they represent, or **— skip this speaker —**.
-6. **Step 5 of 5 — Confirm and calibrate.** Review the personas that will be calibrated and click **Run Calibration**.
+6. **Step 5 of 5 — Confirm and calibrate.** Review the personas that will be calibrated and click **Run Calibration**. Lodestone keeps a copy of the transcript from this point; it can't be removed.
 
 Calibration takes a moment per persona. When it finishes, ARC opens the **Attributes** tab, and each calibrated persona shows a **Review** badge in the Personas list.
 
 ### Reviewing calibration proposals
 
-1. On the **Attributes** tab, select a persona with pending calibration. The heading reads **Calibration review**.
+1. On the **Attributes** tab, select a persona with pending calibration. The persona's name is shown with **Calibration review** beneath it.
 2. For each attribute ARC proposes changing, the slider is preset to the proposed score, with a marker at the current score and a short justification drawn from the transcript beneath it.
 3. Keep the proposed score, move the slider back toward the current score, or set any value in between.
 4. Click **Save Calibration** to apply the scores.
 
-Calibration results are held only on the page until you save. If you leave ARC before clicking **Save Calibration**, the results are lost and you'll need to run calibration again.
+Calibration results are held only on the page until you save. If you leave ARC before clicking **Save Calibration**, the results are lost and you'll need to run calibration again. The transcript itself was already stored when you clicked **Run Calibration**.
 
 ### Getting good calibration results
 

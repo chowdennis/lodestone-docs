@@ -19,7 +19,7 @@ Yes. Wallet amounts are set individually for each buyer during auction setup. Us
 
 ### Can buyers see what other buyers are spending?
 
-No. Each buyer only sees their own wallet balance and their own purchases. Aggregate results and individual buyer activity are only visible to the auctioneer via the dashboard.
+No. Each buyer only sees their own wallet balance and their own purchases. Aggregate results and individual buyer activity are only visible in Lodestone, on the Auctioneer Dashboard.
 
 ### Can buyers leave comments or feedback when purchasing a Feature?
 
@@ -27,7 +27,7 @@ No. The auction is purchases only — there is no commentary or note field for b
 
 ### Can I add buyers or Features after the auction has been created?
 
-No. Both the buyer list and the Feature list are locked once the auction is created. Make sure both are final before you create the auction.
+You can add buyers: click **Add Buyer** on the Auctioneer Dashboard, and each new buyer is emailed an invitation. You can't add or remove Features, or remove buyers, after the auction is created.
 
 ### Can I change a buyer's wallet amount after the auction has started?
 
@@ -39,19 +39,19 @@ Yes — wallet amounts are set individually per buyer during setup, so you have 
 
 ### Are buyers reminded before the auction closes?
 
-Yes. Buyers receive a reminder email before the auction ends, in addition to the initial invitation.
+Usually. Buyers get a reminder a day before the end of auctions longer than a day, and a week before the end of auctions longer than a week. Buyers who still have a good part of their wallet left also get reminders to spend it.
 
 ### What happens if a buyer loses their invitation email?
 
-The auctioneer can resend the invitation link from the Auctioneer Dashboard at any time during the auction.
+There's no way to resend an invitation from the app. Ask the buyer to check their spam folder for an email about the auction.
 
 ### Can I cancel an auction that's already running?
 
-Yes. The auctioneer can cancel an in-progress auction from the dashboard. This is useful if you need to restart with different parameters — for example, if you realize a Feature was included by mistake or a key buyer wasn't added before the list locked.
+Not as such. To stop an auction early, click **Update Auction End Time** on the Auctioneer Dashboard, then **End Now**. Every buyer is emailed that it has ended. You can then create a new auction with different settings. If you only forgot a buyer, add them with **Add Buyer** instead.
 
 ### Are results visible to buyers?
 
-No. Results are only visible to the auctioneer. If you want to share results with buyers or other stakeholders, export the CSV from the dashboard and distribute it manually.
+No. Buyers never see the results; in Lodestone, any Admin or Builder can open the dashboard. If you want to share results with buyers or other stakeholders, export the CSV from the dashboard and distribute it manually.
 
 ### Are past auctions saved?
 
@@ -69,7 +69,7 @@ No. Auction results do not write back to Features, Roadmaps, or Strategies. Any 
 
 ### A buyer says they didn't receive their invitation
 
-First, ask them to check their spam folder. If it's not there, resend the invitation from the Auctioneer Dashboard — there's a resend option available for each buyer.
+Ask them to check their spam folder. There's no resend option in the app.
 
 ### A buyer wants to change their purchases but the auction has ended
 
@@ -77,15 +77,15 @@ Once the auction end time has passed, buyers can no longer make changes. If part
 
 ### I created the auction with the wrong Features or buyers
 
-Because the Feature list and buyer list are locked at creation, the only option is to cancel the current auction and create a new one with the correct parameters. Use the cancel option in the Auctioneer Dashboard.
+If a buyer is missing, add them with **Add Buyer** on the Auctioneer Dashboard. Features can't be changed after creation, so if the Features are wrong, end the auction early with **End Now** (this emails every buyer) and create a new one with the correct Features.
 
 ### Results look skewed toward one or two buyers
 
-This can happen when wallet amounts vary significantly across buyers — a buyer with a much larger wallet will naturally dominate total spend metrics. If this is a concern, check results using the **quantity purchased** view alongside total spend. Quantity purchased is less affected by wallet size and gives a better picture of how broadly a Feature was valued across all participants.
+This can happen when wallet amounts vary significantly across buyers — a buyer with a much larger wallet will naturally dominate total spend metrics. If this is a concern, sort by **Quantity** as well as by **$ Spent**. Quantity counts how many were bought rather than how much was spent, though one buyer can still buy several of the same Feature.
 
 ### The Opportunity Canvas isn't showing up in the buyer's Feature modal
 
-Opportunity Canvases only appear in the auction if they have been generated for that Feature in Lodestone before the auction was created. Check the Feature Detail page to confirm an Opportunity Canvas exists. If it doesn't, you can generate one and it should become available — though you may need to verify whether this updates an active auction in real time.
+The buyer's Feature window shows the Feature's current Opportunity Canvas, so a canvas generated after the auction was created appears too, the next time the buyer opens the page. If the window shows an empty canvas, none has been generated yet: open the Feature in the Backlog and generate one on its Opportunity Canvas tab.
 
 ---
 

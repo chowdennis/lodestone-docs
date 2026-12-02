@@ -40,7 +40,7 @@ The auctioneer sets a price for each Feature in the auction. Prices reflect rela
 ![Step 3, setting a price for each of six features beside its value and effort, with a total of 450 dollars.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-04-v1.png)
 
 ### The Auction Dashboard
-The auctioneer's view of live and completed auction results. Shows spend per Feature, quantity purchased, and buyer participation. Results are only visible to the auctioneer — buyers cannot see each other's activity or the aggregate results.
+The auctioneer's view of live and completed auction results. Shows spend per Feature, quantity purchased, and buyer participation. Results are visible only in Lodestone, where any Admin or Builder can open the dashboard — buyers cannot see each other's activity or the aggregate results.
 
 ---
 

@@ -69,7 +69,7 @@ A simulation (also called a run) is one artifact reviewed by one or more persona
 - **Concern** — what the persona would push back on
 - **Suggested edit** — a change to the artifact that would address it
 
-When more than one persona responds, ARC also produces **Overlapping Concerns**: themes raised by several personas, with the personas who raised each one.
+When several personas raise the same theme, ARC also lists it under **Overlapping Concerns**, with the personas who raised it.
 
 ### Calibration
 
