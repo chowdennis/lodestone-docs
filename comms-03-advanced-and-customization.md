@@ -11,7 +11,7 @@ This has important practical implications:
 
 - **Edits after sending don't change what recipients received.** If you update a roadmap the day after a send, the previous recipients still see the roadmap as it was when the package went out.
 - **Each send creates new snapshots.** A recurring weekly package takes a fresh snapshot on each send date. Recipients always see the current state as of that week's send, not a stale version from the first time the package ran.
-- **Snapshot links are permanent.** The link in a delivered email continues to work indefinitely. If a stakeholder archives the email and reopens it months later, the snapshot is still accessible.
+- **Snapshot links don't expire.** The link in a delivered email keeps working, so a stakeholder who reopens the email months later still sees the snapshot. Anyone with the link can open it without signing in.
 
 This design is intentional. It preserves the integrity of what was communicated and creates a traceable record of what stakeholders received and when.
 
@@ -46,7 +46,7 @@ The **subject line** is the email subject recipients see in their inbox. A clear
 
 The **intro message** appears at the top of the email body, before the artifact links. Use it to add context that the artifacts alone don't provide: what changed since the last update, what you want recipients to focus on, or what decision or feedback you're looking for.
 
-Both fields are optional. Packages without a subject line use a default subject; packages without an intro message go straight to the artifact list.
+Both fields are optional. Without a subject, the email uses the package name (or "Lodestone update" and the date if there's no name). Without an intro message, the email shows a short default line before the links.
 
 ---
 
@@ -62,13 +62,13 @@ A package's recipient list is independent of the group it was created from. If y
 
 ## Package Naming
 
-Package names are internal labels — they are not visible to recipients. A consistent naming convention makes the Comms Package Center list easier to scan. Examples:
+Recipients see the package name as the email heading, and as the subject if you don't set one, so choose names you're happy for them to read. A consistent naming convention also makes the Comms Package Center list easier to scan. Examples:
 
 - `Weekly eng-leadership update`
 - `Q4 2026 strategy — exec team`
 - `Post-launch bento — customer-facing`
 
-If you leave the name blank, the package appears in the list without a label.
+If you leave the name blank, the package shows as **Untitled package** in the list.
 
 ---
 

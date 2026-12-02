@@ -67,8 +67,8 @@ Only Admins can connect or disconnect Amplitude.
 The Fireflies integration allows meeting transcripts to be imported directly into the Extracts module, without manual file upload.
 
 1. Go to Settings > Integrations.
-2. Find the Fireflies integration and select Connect.
-3. Authenticate with your Fireflies account.
+2. Select **Add Integration**, then select **Fireflies** under **Transcripts**.
+3. Enter your **Fireflies API Key** (from your Fireflies account settings) and select **Connect**. Lodestone checks the key, then saves it.
 4. Once connected, the Fireflies import option becomes available in the Extracts module.
 
 Once connected, any meeting in your Fireflies instance is available for import into Extracts. See the Extracts module guide for how to use this in practice.
@@ -79,12 +79,12 @@ Once connected, any meeting in your Fireflies instance is available for import i
 
 After connecting, you can configure Lodestone to pull new Fireflies transcripts automatically:
 
-1. In the Fireflies integration settings, enable **Automatic Sync**.
-2. Choose a **Sync Interval**: every 12 hours, 24 hours, or weekly.
-3. Set a **Lookback Window** — how many days back Lodestone should look for new transcripts on each sync cycle (1–90 days).
-4. Save. Lodestone will now pull new transcripts from Fireflies on your chosen schedule and queue them for analysis in Extracts automatically.
+1. On the Fireflies card in Settings › Integrations, select **Settings**.
+2. Turn on **Auto Sync**.
+3. Choose how often under **Sync every**: 12 hours, 24 hours, or 7 days. Changes save straight away.
+4. Lodestone then pulls transcripts from about the past week on that schedule and queues them for analysis in Extracts.
 
-> **Tip:** A 24-hour interval with a 7-day lookback is a good default for most teams — you get daily updates without capturing stale meetings.
+> **Tip:** A 24-hour interval is a good default for most teams.
 
 ---
 
@@ -93,7 +93,7 @@ After connecting, you can configure Lodestone to pull new Fireflies transcripts 
 The Fathom integration imports meeting transcripts and AI-generated meeting notes directly into the Extracts module.
 
 1. Go to Settings > Integrations.
-2. Find the Fathom integration and select Connect.
+2. Select **Add Integration**, then select **Fathom** under **Transcripts**.
 3. Enter your Fathom API key. You can generate an API key from your Fathom account settings.
 4. Lodestone verifies the connection. Once confirmed, it is saved automatically.
 
@@ -101,10 +101,10 @@ The Fathom integration imports meeting transcripts and AI-generated meeting note
 
 After connecting, you can configure Lodestone to pull new Fathom transcripts automatically:
 
-1. In the Fathom integration settings, enable **Automatic Sync**.
-2. Choose a **Sync Interval**: every 12 hours, 24 hours, or weekly.
-3. Set a **Lookback Window** — how many days back Lodestone should look for new transcripts on each sync cycle (1–90 days).
-4. Save. Lodestone will now pull new Fathom transcripts on your chosen schedule and queue them for analysis in Extracts automatically.
+1. On the Fathom card in Settings › Integrations, select **Settings**.
+2. Turn on **Auto Sync**.
+3. Choose how often under **Sync every**: 12 hours, 24 hours, or 7 days. Changes save straight away.
+4. Lodestone then pulls transcripts from about the past week on that schedule and queues them for analysis in Extracts.
 
 ---
 
@@ -113,7 +113,7 @@ After connecting, you can configure Lodestone to pull new Fathom transcripts aut
 The Granola integration imports your Granola meeting notes into the Extracts module for AI analysis.
 
 1. Go to Settings > Integrations.
-2. Find the Granola integration and select Connect.
+2. Select **Add Integration**, then select **Granola** under **Transcripts**.
 3. Enter your Granola API key. You can find your API key in your Granola account settings.
 4. Lodestone verifies the connection and saves it automatically.
 
@@ -121,10 +121,10 @@ The Granola integration imports your Granola meeting notes into the Extracts mod
 
 After connecting:
 
-1. In the Granola integration settings, enable **Automatic Sync**.
-2. Choose a **Sync Interval**: every 12 hours, 24 hours, or weekly.
-3. Set a **Lookback Window** for how far back to look on each sync cycle.
-4. Save.
+1. On the Granola card in Settings › Integrations, select **Settings**.
+2. Turn on **Auto Sync**.
+3. Choose how often under **Sync every**: 12 hours, 24 hours, or 7 days. Changes save straight away.
+4. Lodestone then pulls transcripts from about the past week on that schedule and queues them for analysis in Extracts.
 
 ---
 
@@ -133,7 +133,7 @@ After connecting:
 The tl;dv integration imports recorded meeting transcripts from tl;dv into the Extracts module.
 
 1. Go to Settings > Integrations.
-2. Find the tl;dv integration and select Connect. (tl;dv may also appear in the Add Integration modal — look for it there if it's not visible in your main integrations list.)
+2. Select **Add Integration**, then select **tl;dv** under **Transcripts**.
 3. Enter your tl;dv API key.
 4. Lodestone verifies the connection and saves it automatically.
 
@@ -141,10 +141,10 @@ The tl;dv integration imports recorded meeting transcripts from tl;dv into the E
 
 After connecting:
 
-1. In the tl;dv integration settings, enable **Automatic Sync**.
-2. Choose a **Sync Interval**: every 12 hours, 24 hours, or weekly.
-3. Set a **Lookback Window** for how far back to look on each sync cycle.
-4. Save.
+1. On the tl;dv card in Settings › Integrations, select **Settings**.
+2. Turn on **Auto Sync**.
+3. Choose how often under **Sync every**: 12 hours, 24 hours, or 7 days. Changes save straight away.
+4. Lodestone then pulls transcripts from about the past week on that schedule and queues them for analysis in Extracts.
 
 ---
 
@@ -153,25 +153,20 @@ After connecting:
 The Gong integration works similarly to Fireflies — it brings call transcripts into the Extracts module for AI analysis.
 
 1. Go to Settings > Integrations.
-2. Find the Gong integration and select Connect.
-3. Authenticate with your Gong account.
-4. During setup, you'll be prompted to select which Gong accounts to pull transcripts from. Select the front-line customer-facing colleagues whose calls you want to analyze — typically AEs, CSMs, and SDRs.
+2. Select **Add Integration**, then select **Gong** under **Transcripts**.
+3. Enter your **Gong API Key (Access Key)** and **Gong API Secret (Access Key Secret)**, then select **Test Connection**. Lodestone saves the connection when the test passes.
+4. Optionally, select **Configure** on the Gong card to open **Configure Gong Sync**. There you can limit automatic imports to chosen **Team Members** — typically AEs, CSMs and SDRs — and choose how far back to import.
 5. Once connected, the Gong import option becomes available in the Extracts module.
 
-> **Tip:** Be deliberate about which accounts you select during setup. Selecting too broadly brings in calls with low product signal. Focusing on customer-facing roles produces the most actionable Extracts.
+> **Tip:** Be deliberate about which team members you include. Selecting too broadly brings in calls with low product signal. The filter applies to automatic sync; the import list on the Extracts page shows all calls.
 
-To change which accounts are included after initial setup, return to Settings > Integrations and update the Gong configuration.
+To change the filter later, select **Configure** on the Gong card.
 
 <img src="https://docs-media.lodestone.pm/integrations/integrations-08-v1.png" alt="The Connect Gong dialog asking for the Gong access key and access key secret." width="400" height="548">
 
 ### Configuring Gong auto-sync
 
-After connecting, you can configure Lodestone to pull new Gong transcripts automatically:
-
-1. In the Gong integration settings, enable **Automatic Sync**.
-2. Choose a **Sync Interval**: every 12 hours, 24 hours, or weekly.
-3. Set a **Lookback Window** — how many days back Lodestone should look for new calls on each sync cycle (1–90 days).
-4. Save. Lodestone will now pull new Gong transcripts on your chosen schedule and queue them for analysis in Extracts automatically.
+In **Configure Gong Sync**, choose a **Sync Schedule** (every 12 hours, every day, or every week) and how far back to import under **Import History**, then select **Save Settings**. **Sync Now** runs an import straight away.
 
 ---
 
@@ -192,7 +187,7 @@ When you connect, Lodestone asks Zendesk for read-only access to tickets (the `t
 4. Enter the **Zendesk Client ID** and **Zendesk Client Secret** from your OAuth client.
 5. Select **Connect**, then sign in to Zendesk and approve read access to tickets.
 
-Lodestone returns you to Settings > Integrations, where the Zendesk card shows the connection.
+After you approve access, Lodestone brings you back to its settings. Open **Settings > Integrations** to see the Zendesk card and its connection. If you cancel the sign-in, the card shows **Inactive**; select **Disconnect** or connect again.
 
 <img src="https://docs-media.lodestone.pm/integrations/integrations-10-v1.png" alt="The Connect Zendesk dialog asking for the Zendesk subdomain, client ID and client secret." width="400" height="428">
 
@@ -223,7 +218,7 @@ The Freshdesk integration turns customer support conversations in your Freshdesk
 Before you start, copy your API key from your Freshdesk profile settings.
 
 1. In Lodestone, go to Settings > Integrations.
-2. Select **Add Integration**, then select **Freshdesk** under **CRM**.
+2. Select **Add Integration**, then select **Freshdesk** under **Customer Support**.
 3. Enter your **Freshdesk domain** — your subdomain or full domain, such as `company.freshdesk.com`.
 4. Enter your **API key**.
 5. Select **Test Connection** to check the details. Lodestone shows "Connection test passed." when they work.
@@ -269,7 +264,7 @@ Then connect in Lodestone:
 3. Enter the Consumer Key as the **Salesforce Client ID** and the Consumer Secret as the **Salesforce Client Secret**.
 4. Select **Connect**, then sign in to Salesforce and approve access.
 
-Lodestone returns you to Settings > Integrations, where the Salesforce card shows **Connected** and the date you connected. Salesforce has no sync settings to configure.
+After you approve access, open **Settings > Integrations** to see the Salesforce card with **Connected** and the date you connected. Salesforce has no sync settings to configure.
 
 <img src="https://docs-media.lodestone.pm/integrations/integrations-11-v1.png" alt="The Connect Salesforce dialog asking for a client ID and client secret." width="400" height="522">
 
@@ -283,14 +278,14 @@ Only Admins can connect or disconnect Salesforce.
 
 ## Connecting JIRA
 
-The JIRA integration keeps Features and delivery status in sync between Lodestone and JIRA Cloud. It operates at the Feature level — Lodestone Features map to JIRA issues at a level you define (Epic, Story, Task, or Subtask).
+The JIRA integration keeps Features and delivery status in sync between Lodestone and JIRA Cloud. It operates at the Feature level — each Backlog item can be linked to one JIRA issue.
 
 ### Step 1: Activate the integration
 
 1. Go to Settings > Integrations.
-2. Find the JIRA integration and select Connect.
-3. Paste your JIRA API key to authenticate.
-4. Select which JIRA object level Lodestone Features should map to (Epic, Story, Task, or Subtask).
+2. Select **Add Integration**, then select **JIRA** under **Project Management**.
+3. Enter your **JIRA Site URL**, the **Email Address** of your Atlassian account and an **API Token**, then select **Test Connection**.
+4. Choose the **JIRA Project** to sync with and a **Default Issue Type** for issues Lodestone creates (for example Task, Story, Epic or Bug), then select **Save Integration**.
 
 > **Note:** The JIRA integration supports JIRA Cloud only. JIRA Server is not currently supported.
 
@@ -301,19 +296,19 @@ The JIRA integration keeps Features and delivery status in sync between Lodeston
 After activating, configure how data flows between systems using three controls:
 
 **Automatic Sync**
-Enables interval-based polling. Lodestone checks JIRA for updates at a frequency you define (e.g. every hour). Recommended as a baseline for all teams.
+The card has an **Automatic Sync** setting, but it doesn't currently pull changes on a schedule. To bring JIRA changes in, select **Sync** on the JIRA card, or turn on webhooks.
 
 **Webhooks**
-Enables real-time bidirectional updates. Changes in Lodestone immediately update JIRA, and changes in JIRA immediately update Lodestone — no polling delay. Recommended for teams that need immediate status accuracy. See *Setting up JIRA webhooks* below.
+Enables real-time updates in both directions. Edits to linked items in Lodestone update JIRA, and changes in JIRA update Lodestone. While webhooks are on, every new Backlog item (including imported ones) is also created as a JIRA issue. Recommended for teams that need immediate status accuracy. See *Setting up JIRA webhooks* below.
 
 **Status Mapping**
-Defines how JIRA issue statuses correspond to Lodestone Feature status stages. Because JIRA and Lodestone may use different terminology, you must map them manually. Example:
+Defines how JIRA issue statuses correspond to Lodestone Feature status stages. Lodestone applies a default mapping (below), and any JIRA status it doesn't recognise sets the item to Not Started, so add mappings for the other statuses your workflow uses. Defaults:
 
 | JIRA status | Lodestone status stage |
 |---|---|
-| To Do, Backlog | Not Started |
-| In Progress, In Review | In Progress |
-| Done, Closed | Completed |
+| To Do, Backlog, Open | Not Started |
+| In Progress, In Development, In Review, Code Review, Testing, QA | In Progress |
+| Done, Closed, Resolved, Cancelled, Won't Do | Completed |
 
 Status mappings can be edited at any time. Getting this right is critical — incorrect mapping means Release boards and Roadmaps will reflect inaccurate delivery progress.
 
@@ -331,50 +326,31 @@ If your JIRA account has admin access, Lodestone registers the webhook in JIRA f
 3. Paste the secret into the webhook's **Secret** field.
 4. Select the **Issue: Created** and **Issue: Updated** events, then save.
 
-> **Note:** Lodestone shows the secret only once. If you lose it, select **Disable** and then **Enable Webhooks** again to get a new secret, and update the webhook's **Secret** field in JIRA.
+> **Note:** Lodestone shows the secret only once. If you lose it, select **Disable Webhooks** and then **Enable Webhooks** again to get a new secret, and update the webhook's **Secret** field in JIRA.
 
-### Step 3: Connect multiple JIRA projects (if needed)
+### Step 3: One JIRA project per workspace
 
-A single workspace can connect to multiple JIRA projects. Repeat the connection process for each project, configuring sync behavior and status mapping per project as needed.
-
----
-
-## Manually Linking a Feature to an Existing JIRA Issue
-
-If you have existing JIRA issues that predate the integration, you can manually link them to Lodestone Features rather than creating new ones.
-
-1. Open the Feature Detail page for the Feature you want to link.
-2. Find the JIRA link option.
-3. Enter or search for the JIRA issue to link.
-4. Once linked, the Feature and JIRA issue sync according to your configured sync behavior.
+Each workspace connects to one JIRA project. To sync with a different project, disconnect and connect again with the new project.
 
 ---
 
-## Unlinking a Feature from a JIRA Issue
+## Linking a Feature to JIRA
 
-If you need to break the connection between a Feature and a JIRA issue:
-
-1. Open the Feature Detail page.
-2. Find the linked JIRA issue.
-3. Select the unlink option.
-
-Unlinking stops future sync between the two objects but does not delete either. The Feature remains in Lodestone; the JIRA issue remains in JIRA.
+Lodestone links a Backlog item to a JIRA issue in two ways: when you select **Push to JIRA** on the item, or when a sync imports the issue. There's no option to link an existing issue by hand or to unlink one. If the linked issue is deleted in JIRA, Lodestone clears the link the next time it pushes the item.
 
 ---
 
 ## Triggering a Manual Sync
 
-If automatic sync or webhooks aren't configured, or you want to force an immediate update:
+To bring changes in from JIRA, select **Sync** on the JIRA card in Settings > Integrations, or open the Backlog and choose **Sync › Sync from JIRA**.
 
-1. Go to Settings > Integrations.
-2. Find the JIRA integration.
-3. Trigger a manual sync.
+To send items to JIRA, open an item and select **Push to JIRA**, or choose **Sync › Sync to JIRA** in the Backlog. **Sync to JIRA** sends every item and creates a JIRA issue for each one that isn't linked yet, so use it with care.
 
 ---
 
 ## Connecting Asana
 
-The Asana integration lets you push Backlog items to Asana as tasks and keeps status updates flowing back into Lodestone automatically.
+The Asana integration lets you push Backlog items to Asana as tasks, and brings tasks and their status in from one Asana project.
 
 ### Step 1: Generate a Personal Access Token in Asana
 
@@ -386,11 +362,11 @@ The Asana integration lets you push Backlog items to Asana as tasks and keeps st
 ### Step 2: Connect the integration
 
 1. Go to Settings > Integrations in Lodestone.
-2. Find the Asana integration and select Connect.
-3. Paste your Personal Access Token.
+2. Select **Add Integration**, then select **Asana** under **Project Management**.
+3. Paste your Personal Access Token into **API Token** and select **Test Connection**.
 4. Lodestone validates the token and fetches your accessible Asana projects.
 5. Select the Asana project you want to sync Backlog items to.
-6. Save. The integration is now active.
+6. Select **Save Integration**. The integration is now active.
 
 <img src="https://docs-media.lodestone.pm/integrations/integrations-09-v1.png" alt="The Connect to Asana dialog with a box for a personal access token." width="598" height="473">
 
@@ -402,9 +378,9 @@ Once connected, a **Push to Asana** button appears on each Backlog item detail p
 2. Click **Push to Asana**.
 3. Lodestone creates a new task in your connected Asana project.
 
-If the item has already been pushed, the button shows the linked Asana task ID instead of creating a new one.
+If the item has already been pushed, the button becomes **Update Asana Task** and updates that task instead of creating a new one.
 
-> **Note:** Pushing to Asana creates a task from the Backlog item's name and description. Subsequent status updates from Asana sync back to Lodestone automatically — you do not need to push again after the initial sync.
+> **Note:** Pushing to Asana creates a task from the Backlog item's name and description. Status comes back from Asana when you select **Sync** on the Asana card, or on a schedule once **Auto Sync** is on. Each sync imports every task in the connected project, creating Backlog items for tasks Lodestone hasn't seen.
 
 ---
 
@@ -414,6 +390,8 @@ To disconnect any integration:
 
 1. Go to Settings > Integrations.
 2. Find the integration and select Disconnect.
+
+Only JIRA and Zendesk ask you to confirm; the other integrations disconnect at once. Disconnecting JIRA or Asana also removes their sync settings and status mapping, so set those up again after reconnecting.
 
 Disconnecting stops all future syncing but preserves existing data in Lodestone. Features, status updates, and any other data already in Lodestone are not removed.
 

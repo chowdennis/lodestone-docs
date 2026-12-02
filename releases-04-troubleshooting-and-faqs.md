@@ -73,7 +73,7 @@ This shouldn't happen — status is a single source of truth and updates everywh
 
 ### A Feature's status updated in JIRA but isn't showing on the Release board
 
-This is usually a status mapping issue. Check Settings > Integrations > JIRA and review the status mapping configuration — the JIRA status may not be mapped to a Lodestone status stage. Also check whether automatic sync or webhooks are enabled; if only manual sync is configured, you may need to trigger a sync manually.
+This is usually a status mapping issue. Check Settings > Integrations > JIRA and review the status mapping configuration — the JIRA status may not be mapped to a Lodestone status stage. Also check whether webhooks are on; without them, select **Sync** on the JIRA card to bring changes in.
 
 ### My Forecast positions disappeared
 
@@ -89,7 +89,7 @@ Check whether the Release has been archived: click **Show Archived** at the top 
 
 ### The Release board is showing outdated status for Features synced from JIRA
 
-Check your JIRA sync configuration in Settings > Integrations. If automatic sync is enabled, confirm the polling interval and wait for the next sync cycle. If webhooks are configured, check that they're still active. As a quick fix, trigger a manual sync from the integration settings.
+Check your JIRA setup in Settings > Integrations. If webhooks are on, check that they're still active. Otherwise select **Sync** on the JIRA card (the **Automatic Sync** setting doesn't currently run on a schedule).
 
 ---
 

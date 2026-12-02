@@ -5,17 +5,16 @@
 
 ## Choosing the Right JIRA Sync Configuration
 
-The three JIRA sync options — Manual, Automatic, and Webhooks — are not mutually exclusive. Most teams should run both Automatic Sync and Webhooks simultaneously for maximum reliability.
+There are two ways to keep JIRA changes flowing into Lodestone: select **Sync** on the JIRA card (or **Sync from JIRA** in the Backlog), or turn on webhooks. The **Automatic Sync** setting on the card doesn't currently run on a schedule.
 
 | Configuration | Best for |
 |---|---|
-| Manual only | Teams that want explicit control and rarely need real-time accuracy |
-| Automatic Sync only | Teams that can tolerate a short lag (e.g. hourly) before updates appear |
-| Webhooks only | Teams that need instant sync but want a simple setup |
-| Automatic + Webhooks | Most teams — webhooks provide real-time sync, automatic polling acts as a safety net if a webhook event is missed |
+| Sync on demand only | Teams that want explicit control and rarely need real-time accuracy |
+| Webhooks | Teams that need changes to appear straight away |
+| Webhooks plus an occasional Sync | Most teams — webhooks keep things current, and a manual Sync catches anything a webhook missed |
 
-### Why run both Automatic and Webhooks?
-Webhooks can occasionally miss events — network issues, JIRA downtime, or configuration gaps can cause a change to not propagate. Automatic Sync catches anything the webhook missed on the next polling cycle. Running both gives you real-time accuracy with built-in redundancy.
+### Why sync now and then even with webhooks?
+Webhooks can occasionally miss events — network issues, JIRA downtime, or configuration gaps. Selecting **Sync** on the JIRA card re-reads every issue in the project and catches anything that was missed.
 
 ---
 
@@ -26,50 +25,44 @@ Status mapping is the most important configuration step in the JIRA integration,
 ![Diagram of the JIRA two-way sync and the default mapping of JIRA statuses to Not Started, In Progress and Completed.](https://docs-media.lodestone.pm/integrations/integrations-04-v1.png)
 
 ### Map all JIRA statuses
-JIRA workflows often have more statuses than you'd expect — In Review, UAT, Blocked, Waiting, Ready for Dev, and so on. Any JIRA status that isn't mapped will not update Feature status in Lodestone. Check your JIRA workflow for every possible status and map each one.
+JIRA workflows often have more statuses than you'd expect — In Review, UAT, Blocked, Waiting, Ready for Dev, and so on. Any JIRA status that Lodestone doesn't recognise sets the Feature to Not Started, so a missing mapping can move work backwards. Check your JIRA workflow for every possible status and map each one.
 
 ### Update mappings when JIRA workflows change
-If your engineering team changes their JIRA workflow — adding new statuses, renaming existing ones, or changing their board configuration — your status mapping may become stale. An unmapped status means Lodestone stops receiving updates for Features in that state.
+If your engineering team changes their JIRA workflow — adding new statuses, renaming existing ones, or changing their board configuration — your status mapping may become stale. A new or renamed status that isn't mapped puts the affected Features back to Not Started on the next sync.
 
 ### Use the most semantically accurate match
 When a JIRA status doesn't map cleanly to a Lodestone stage, choose the closest match. For example, a "Ready for QA" status in JIRA is closer to "In Progress" than "Completed" — keep it in progress until it's actually done.
 
 ---
 
-## Managing Multiple JIRA Projects
+## One JIRA Project per Workspace
 
-A workspace can connect to multiple JIRA projects, each with its own sync configuration and status mapping. This is useful for organizations with separate JIRA projects per team, product line, or region.
-
-A few things to consider:
-
-- Each project has its own status mapping — if your JIRA projects use different workflows, configure each mapping independently
-- Features created in Lodestone are assigned to a specific JIRA project at the point of sync — make sure the correct project is selected when linking or auto-syncing a Feature
-- If projects share the same JIRA statuses, you can apply a consistent mapping across them; if they diverge, map each separately
+Each workspace connects to one JIRA project, with one status mapping. Teams that track work in several JIRA projects can connect the project that matches each workspace, or choose the project that holds most of their delivery work.
 
 ---
 
-## Choosing the Right JIRA Object Level
+## Choosing a Default Issue Type
 
-When connecting JIRA, you choose which object level Lodestone Features map to: Epic, Story, Task, or Subtask. This is an important architectural decision.
+When connecting JIRA, you choose the **Default Issue Type** for issues Lodestone creates, for example Task, Story, Epic or Bug.
 
 | JIRA level | When to use |
 |---|---|
 | Epic | Features represent large initiatives; each Feature maps to a JIRA Epic containing multiple stories |
 | Story | Features represent user-facing capabilities; maps directly to JIRA Stories |
 | Task | Features represent work items of any type; Task is the most flexible mapping |
-| Subtask | Features represent granular work; less common, used in highly structured workflows |
+| Bug | Rare; only if your team tracks requests as bugs |
 
-Most teams use Epic or Story. Choosing the right level depends on how granularly your team tracks work in JIRA relative to how you define Features in Lodestone.
+Most teams use Epic or Story. Choose the type that matches how your team tracks work at the level of a Lodestone Feature.
 
 ---
 
 ## Asana Sync Behavior
 
-The Asana integration operates at the individual item level — each Backlog item you push to Asana becomes its own Asana task. Unlike JIRA, there is no workspace-wide continuous sync: you initiate the connection per item by clicking Push to Asana on the item detail page.
+The Asana integration works in both directions with one Asana project. **Push to Asana** on an item creates a task (or updates it). **Sync** on the Asana card, or **Auto Sync** once turned on, imports every task in the project as Backlog items with their status.
 
 Once a Backlog item is linked to an Asana task:
 
-- **Status updates from Asana sync back to Lodestone automatically** — when the Asana task status changes (e.g. moves to Complete), the Lodestone Backlog item's status updates accordingly
+- **Status from Asana comes back on each sync.** A completed task marks the item Completed; otherwise the item follows its section, using your status mapping.
 - **The link is permanent for that item** — the Asana task ID is stored on the Backlog item; disconnecting and reconnecting the integration does not break existing item links
 - The mapping between Asana task statuses and Lodestone status stages follows the status mapping configuration in Settings > Integrations
 
@@ -79,9 +72,9 @@ Both integrations keep Backlog item status in sync with a delivery tool, but the
 
 | | Asana | JIRA |
 |---|---|---|
-| Sync scope | Per-item push | Workspace-wide automatic sync |
-| Setup complexity | Low — Personal Access Token + project selection | Higher — API key, object level, status mapping, optional webhooks |
-| Real-time sync | Status updates from Asana are polled automatically | Webhooks + polling available |
+| Sync scope | One project: push items, and sync imports every task | One project: push items, and sync or webhooks import every issue |
+| Setup complexity | Low — Personal Access Token and project | Higher — site URL, email, API token, project, default issue type, status mapping, optional webhooks |
+| Real-time sync | Scheduled (Auto Sync) or on demand | Webhooks, or on demand |
 | Best for | Teams using Asana for task management | Teams using JIRA for engineering workflows |
 
 You can run both integrations simultaneously if your team uses both tools.
@@ -105,7 +98,7 @@ All five integrations are discovery-only — they bring transcripts and notes in
 ![Diagram of how conversations, support tickets and usage data feed Extracts, Trends, Usage Analytics and Synthesis.](https://docs-media.lodestone.pm/discovery/discovery-12-v1.png)
 
 ### Gong's additional value: CRM enrichment
-Gong is the only transcript integration that also enriches extracted features with CRM context. When Lodestone imports a Gong call, it automatically attaches company metadata from the associated Gong account to the extracted features. This means you can see not just what was said, but who said it — and whether that company represents high-value revenue. This makes Gong the strongest choice for teams where ARR/opportunity data should influence prioritization decisions.
+Gong is the only transcript integration that also enriches extracted features with CRM context. When Lodestone imports a Gong call, it attaches the CRM details Gong holds for the call (company, revenue, deal) to the quotes behind each extracted feature. This means you can see not just what was said, but who said it — and whether that company represents high-value revenue. This makes Gong the strongest choice for teams where ARR/opportunity data should influence prioritization decisions.
 
 ---
 
@@ -113,7 +106,7 @@ Gong is the only transcript integration that also enriches extracted features wi
 
 Integrations expand what Lodestone can see, but they don't change how Lodestone works. A few things to keep in mind:
 
-- **Releases** benefit most from JIRA sync — Feature status updates flow into Release boards automatically, making them live views of delivery progress without manual updates
+- **Releases** reflect JIRA progress through item status — when a sync or webhook updates an item's status, its card on the Release board shows the new status.
 - **Extracts** benefit most from Fireflies and Gong — transcripts flow in without manual upload, and the AI surfaces ideas directly from customer conversations
 - **Features** are the integration anchor point for JIRA — every sync, link, and status update operates at the Feature level
 - **Asana** benefits most from targeted use — push the Backlog items your team is actively tracking in Asana, and let status flow back automatically without manual updates in both systems
@@ -129,7 +122,7 @@ Disconnecting any integration stops all future syncing but preserves existing da
 - **Asana disconnect** — existing Asana task links on Backlog items are preserved but inactive; status updates from Asana stop flowing until reconnected
 - **Fireflies/Gong disconnect** — previously imported transcripts and their generated Extracts (if still in the queue) are unaffected; future imports are no longer available until reconnected
 
-Reconnecting an integration restores sync behavior. You may need to reconfigure status mapping if it was reset during disconnection.
+Reconnecting an integration restores sync behavior. Disconnecting JIRA or Asana removes their sync settings and status mapping; set them up again after reconnecting. Links on items stay.
 
 ---
 

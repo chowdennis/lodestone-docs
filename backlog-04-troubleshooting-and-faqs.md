@@ -21,7 +21,7 @@ Yes. Status is a single value on the Feature itself. When you move a Feature car
 
 Features represent product intent — the idea, the context, and the narrative around something your team might build. JIRA tickets represent delivery tasks — the implementation work that developers pick up and execute.
 
-The two can be synced via the JIRA integration, so a Feature in Lodestone maps to an Epic, Story, or Task in JIRA. But they serve different purposes. Lodestone is for planning and communication; JIRA is for execution.
+The two can be synced via the JIRA integration, so a Feature in Lodestone is linked to one JIRA issue, created with the default issue type you choose (for example Epic, Story or Task). But they serve different purposes. Lodestone is for planning and communication; JIRA is for execution.
 
 ### Why did my Feature disappear from the Backlog after I added it to a Roadmap?
 

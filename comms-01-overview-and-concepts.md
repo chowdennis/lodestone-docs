@@ -7,7 +7,7 @@
 
 Comms is in the left-hand navigation as **Comms** and opens the **Comms Package Center**, where you build and manage Comms Packages.
 
-A Comms Package is a curated collection of Lodestone artifacts — roadmaps, releases, strategies, bento grids, and documents — assembled into a single stakeholder communication and delivered by email. You choose what to include, who receives it, and how often it goes out. Lodestone handles the rest.
+A Comms Package is a curated collection of Lodestone artifacts — roadmaps, releases, strategies, bento grids, and the documents generated on Backlog items — assembled into a single stakeholder communication and delivered by email. You choose what to include, who receives it, and how often it goes out. Lodestone handles the rest.
 
 Each send delivers a clean, formatted email with named links to each included artifact. The artifacts are sent as **frozen snapshots** — recipients see exactly what you shared at the moment of delivery, not the live artifact as it appears after subsequent edits. The record of what was communicated stays intact.
 
@@ -35,7 +35,7 @@ An artifact is anything you include in a package. The following artifact types a
 | Release | Releases module |
 | Strategy | Strategy module |
 | Bento Grid | Bento Grids module |
-| Document (PRD, Opportunity Canvas, etc.) | Documents, generated from a Backlog item |
+| Document (PRD, Opportunity Canvas, User Stories, test plans, user guides, announcement copy) | Documents, generated from a Backlog item. Business cases can't be included yet. |
 
 You can include multiple artifacts of different types in a single package. They are delivered in the order you arrange them.
 
@@ -45,13 +45,13 @@ When a package is sent, each included artifact is captured as a snapshot — a f
 
 - Subsequent edits to the roadmap, release, or strategy do not change what recipients received
 - Each send creates a new set of snapshots reflecting the current state at that send time
-- Snapshot links remain permanently accessible
+- Snapshot links don't expire, and anyone with the link can open them without signing in
 
 This behavior is intentional: it preserves the integrity of what was communicated.
 
 ### Recipients
 
-Recipients are the email addresses that receive each package send. You can enter individual addresses manually. Recurring packages support saving a recipient list as a **Recipient Group** — a named, reusable list you can apply to future packages without re-entering addresses.
+Recipients are the email addresses that receive each package send. You can enter individual addresses manually. Any package can save its recipient list as a **Recipient Group** — a named, reusable list you can apply to future packages without re-entering addresses.
 
 ### Cadence
 
@@ -59,12 +59,12 @@ Cadence controls when and how often a package is sent:
 
 | Cadence | Behavior |
 |---|---|
-| Once | Sends once at the scheduled time. |
+| Once | Sends once, either straight away or at the date and time you set. |
 | Weekly | Sends automatically on the same day of the week, every week. |
 | Biweekly | Sends automatically every two weeks. |
 | Monthly | Sends automatically once per month. |
 
-For one-time packages, you can schedule delivery for a specific date and time, or send immediately.
+Leave the date blank to send straight away, or set a date and time to schedule it. A blank first date on a recurring package means the first email goes out straight away. Dates and times are read in UTC, so convert from your own time zone.
 
 ### Package Status
 
@@ -72,11 +72,14 @@ Each package has a status reflecting its current state:
 
 | Status | Meaning |
 |---|---|
-| Scheduled | Package is queued for its first send at a specific time. |
+| Scheduled | A one-time package waiting for its send time. |
 | Active | Recurring package is running and will continue sending on its cadence. |
-| Paused | Recurring sends are temporarily suspended. The package can be resumed. |
+| Paused | Sending is on hold. You paused it, or Lodestone did (for example, an included artifact was archived); the reason shows under the package name and admins are emailed. The package can be resumed. |
 | Sent | One-time package has been delivered. No further sends will occur. |
 | Cancelled | Package has been cancelled and will not send again. |
+| Draft | Shown only if an immediate send failed. Cancel it and create the package again. |
+
+A **Missed** badge means a scheduled send was long overdue (for example, after an outage). Lodestone holds it rather than sending late: choose **Send now** or **Skip**.
 
 ![The Packages and schedules table with a paused weekly package and a sent one-time package.](https://docs-media.lodestone.pm/comms/comms-01-v1.png)
 
@@ -100,7 +103,7 @@ Artifacts must already exist before they can be added to a package. Comms Packag
 
 ## Who Can Use Comms Packages
 
-All workspace members (Admin and Builder roles) can view, create, and manage Comms Packages. There are no role restrictions on this module.
+All workspace members (Admin and Builder roles) can view, create, and manage Comms Packages. Admins can include any artifact; Builders can include all releases plus the artifacts they created. Any member can pause, resume or cancel any package.
 
 ---
 

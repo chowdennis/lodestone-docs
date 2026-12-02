@@ -9,6 +9,7 @@ The artifact picker only shows artifacts that already exist in Lodestone. A few 
 - **Roadmaps and releases** must be created in the Roadmaps or Releases module before they can be included.
 - **Documents** appear in the picker as individual document objects (PRDs, Opportunity Canvases, etc.) associated with Backlog items — they must be generated on a Feature before they appear here.
 - **Archived objects** do not appear in the picker. If a roadmap or release was recently archived, restore it first to include it.
+- **Builders** see all releases plus only the artifacts they created. **Empty documents** and **business cases** aren't listed.
 
 If the artifact exists but still doesn't appear, try refreshing the new package page. The artifact list is loaded when the page opens.
 
@@ -21,8 +22,8 @@ If the artifact exists but still doesn't appear, try refreshing the new package 
 A few possible causes:
 
 - **Check spam or promotions folders.** Automated email from Lodestone may be filtered by some email clients, especially on first receipt.
-- **Verify the email addresses.** Typos in the recipient list result in silent delivery failures — the package status shows as sent, but the address doesn't receive it. Review the recipient list on the package detail.
-- **Check whether the package was paused.** A paused package does not send. Resume it and wait for the next scheduled send.
+- **Verify the email addresses.** Typos in the recipient list result in silent delivery failures — the package status shows as sent, but the address doesn't receive it. Lodestone doesn't show a package's addresses after it's created, so if you suspect a typo, cancel the package and create it again.
+- **Check whether the package was paused.** A paused package does not send. Resume it; if its send time has already passed, it sends straight away. If Lodestone paused it, the reason shows under the package name.
 - **One-time package already sent.** A package with **Sent** status has delivered and will not send again. Create a new package for the next communication.
 
 ---
@@ -37,7 +38,7 @@ For a recurring package that hasn't sent yet, cancel or pause it, then create a 
 
 ## I want to see what was included in a previous send
 
-Packages in the **Sent** or **Active** state retain their send history. The Comms Package Center list shows the last sent date for each package. The artifact links in the delivered email connect to permanent snapshots that remain accessible after the send.
+The Comms Package Center list shows how many times each package has been sent, but not the dates or contents. The artifact links in the delivered email connect to permanent snapshots that remain accessible after the send.
 
 If you need to review the exact content a recipient received, use the snapshot link from the original email — it reflects the artifact at the time of that send, not its current state.
 
@@ -45,13 +46,13 @@ If you need to review the exact content a recipient received, use the snapshot l
 
 ## Can I edit a package after it's been created?
 
-Packages cannot be edited after creation. If you need to change the artifact list, recipients, subject line, or cadence, cancel the existing package and create a new one with the updated configuration. Cancellation does not delete the send history of the old package.
+Packages cannot be edited after creation. If you need to change the artifact list, recipients, subject line, or cadence, cancel the existing package and create a new one with the updated configuration. The cancelled package stays in the list.
 
 ---
 
 ## The package status shows Scheduled but it hasn't sent yet
 
-A Scheduled package is queued and waiting for its send time. This is expected behavior — no action is needed. If the scheduled time has passed and the package is still showing Scheduled rather than Sent or Active, refresh the page. If the status doesn't update after a refresh, contact support.
+A Scheduled package is waiting for its send time, which is read in UTC. Sends normally go out within a minute or two of that time. If a send fails, Lodestone pauses the package and shows the reason under its name. If the send was long overdue, it shows **Missed** with **Send now** and **Skip**. If none of these explains it, contact support.
 
 ---
 

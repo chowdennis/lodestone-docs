@@ -11,7 +11,7 @@
 
 ### Step 1: Select artifacts
 
-Browse or search your available artifacts. Artifacts are grouped by type — Roadmaps, Releases, Strategies, Bento Grids, and Documents. Select each artifact you want to include.
+Search by name or filter by category (Roadmaps, Releases, Strategies, Bento Grids, and each document type), then tick each artifact you want to include.
 
 You can include multiple artifacts of different types in a single package.
 
@@ -27,30 +27,30 @@ The selected artifacts are listed in the order they will appear in the email. Us
 
 Enter the email addresses of your recipients. Press Enter or comma after each address to add it to the list.
 
-If you have a saved Recipient Group you want to use, select it from the group picker. The group's addresses are loaded into the recipient list automatically. You can add or remove addresses after loading a group.
+To use a saved group, choose it under **Saved recipient group**. Its addresses replace the current list. You can then add or remove addresses.
 
-To save the current recipient list for future reuse, enter a name in the **Save as group** field before submitting.
+To save the current recipient list for future reuse, enter a name under **Save current list as a named group (optional)** before you send it.
 
 ![Step 3, with three recipient email addresses added as chips and an optional box for saving the list as a named group.](https://docs-media.lodestone.pm/comms/comms-04-v1.png)
 
 ### Step 4: Choose cadence and schedule
 
-- **One-time:** The package sends once. Choose **Send now** to deliver immediately, or pick a specific date and time to schedule it.
-- **Recurring:** Choose **Weekly**, **Biweekly**, or **Monthly**. Select the day or date for the first send — subsequent sends follow automatically from there.
+- **One-time:** The package sends once. Leave **Send at** blank to send as soon as you finish, or pick a date and time to schedule it.
+- **Recurring:** Choose **Weekly**, **Biweekly**, or **Monthly**. Pick the date and time for the first send under **First send at**, or leave it blank to start straight away. Later sends follow automatically.
 
-Optionally add a **Package name** (for your reference only, not visible to recipients), a **Subject line**, and an **Intro message** that appears at the top of the email before the artifact links.
+Optionally add a **Package name** (recipients see it as the email heading, and as the subject if you leave **Email subject** blank), an **Email subject**, and an **Intro message** that appears at the top of the email before the artifact links. Dates and times are read in UTC.
 
 ![Step 4, Schedule, with the package name, email subject, intro message, a Weekly cadence and a first send date.](https://docs-media.lodestone.pm/comms/comms-08-v1.png)
 
-### Step 5: Review and submit
+### Step 5: Check before you click Next
 
-5. Review the summary and submit. Lodestone creates the package and either sends immediately or queues it for the scheduled time.
+5. Check everything on the Schedule step before you click **Next**. Clicking **Next** on the Schedule step sends the package straight away (or schedules it, if you set a date). There's no separate review or confirmation step, so you can't change anything after this click.
 
 ---
 
-## Pausing a Recurring Package
+## Pausing a Package
 
-If you need to temporarily suspend a recurring package without cancelling it:
+If you need to hold a scheduled or recurring package without cancelling it:
 
 1. On the Comms Package Center main page, find the package in the list.
 2. Click **Pause**. The package status changes to **Paused** and no further sends occur until resumed.
@@ -64,7 +64,7 @@ Pausing is useful when the content is temporarily outdated or you're going throu
 ## Resuming a Paused Package
 
 1. Find the paused package in the Comms Package Center list.
-2. Click **Resume**. The package returns to **Active** status and resumes sending on its cadence from the next scheduled date.
+2. Click **Resume**. The package returns to **Scheduled** or **Active**. If its send time passed while it was paused, it sends straight away.
 
 ---
 
@@ -73,7 +73,7 @@ Pausing is useful when the content is temporarily outdated or you're going throu
 Cancelling permanently stops a package. It will not send again.
 
 1. Find the package in the Comms Package Center list.
-2. Click **Cancel**. The package status changes to **Cancelled**.
+2. Click **Cancel**. The package status changes to **Cancelled** at once; there's no confirmation step.
 
 Cancelled packages remain visible in the list for reference. They cannot be reactivated — create a new package if you want to restart the same communication.
 
@@ -85,11 +85,11 @@ Recipient Groups are saved distribution lists you can reuse across packages.
 
 ### Creating a group
 
-Groups are created during package creation. In the recipients step, after entering your addresses, type a name into the **Save as group** field. The group is saved when the package is submitted.
+Groups are created during package creation. In the recipients step, after entering your addresses, type a name under **Save current list as a named group (optional)**. The group is saved when the package is submitted.
 
 ### Using a saved group
 
-When creating a new package, open the group picker in the recipients step and select the group. Its addresses are loaded automatically. You can add or remove individual addresses without changing the saved group.
+When creating a new package, choose it under **Saved recipient group** in the recipients step and select the group. Its addresses are loaded automatically. You can add or remove individual addresses without changing the saved group.
 
 ### Deleting a group
 
