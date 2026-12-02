@@ -21,6 +21,8 @@ Integrations. Until then, its tab shows a lock. Synthesis brings together data
 from the other Discovery rooms, so generate trends in Extracts, run a Competitive
 Intel report, or connect PostHog and sync a funnel before you generate it.
 
+![Diagram of how conversations, support tickets and usage data feed Extracts, Trends, Usage Analytics and Synthesis.](https://docs-media.lodestone.pm/discovery/discovery-12-v1.png)
+
 ## Discovery Creates Features
 
 Discovery does not create new Goals or Themes. Selecting **Add to Backlog** creates a Feature that you can evaluate and organize through the normal backlog workflow.

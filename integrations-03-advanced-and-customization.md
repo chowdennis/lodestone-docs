@@ -23,6 +23,8 @@ Webhooks can occasionally miss events — network issues, JIRA downtime, or conf
 
 Status mapping is the most important configuration step in the JIRA integration, and the most commonly misconfigured one. A few things that matter:
 
+![Diagram of the JIRA two-way sync and the default mapping of JIRA statuses to Not Started, In Progress and Completed.](https://docs-media.lodestone.pm/integrations/integrations-04-v1.png)
+
 ### Map all JIRA statuses
 JIRA workflows often have more statuses than you'd expect — In Review, UAT, Blocked, Waiting, Ready for Dev, and so on. Any JIRA status that isn't mapped will not update Feature status in Lodestone. Check your JIRA workflow for every possible status and map each one.
 
@@ -99,6 +101,8 @@ Lodestone supports five transcript integrations, all of which bring meeting cont
 | **tl;dv** | Meeting recordings with transcript capture | Teams using tl;dv for call recording | No |
 
 All five integrations are discovery-only — they bring transcripts and notes in; they do not sync any data back to the source system.
+
+![Diagram of how conversations, support tickets and usage data feed Extracts, Trends, Usage Analytics and Synthesis.](https://docs-media.lodestone.pm/discovery/discovery-12-v1.png)
 
 ### Gong's additional value: CRM enrichment
 Gong is the only transcript integration that also enriches extracted features with CRM context. When Lodestone imports a Gong call, it automatically attaches company metadata from the associated Gong account to the extracted features. This means you can see not just what was said, but who said it — and whether that company represents high-value revenue. This makes Gong the strongest choice for teams where ARR/opportunity data should influence prioritization decisions.

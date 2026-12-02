@@ -91,6 +91,8 @@ Buyers only see their own activity — they cannot see other buyers' purchases o
 
 Buyers may also receive reminder emails before the auction closes: a day before the end for auctions longer than a day, a week before for auctions longer than a week, and reminders to buyers who still have a good part of their wallet left.
 
+<video src="https://docs-media.lodestone.pm/feature-auctions/feature-auctions-06-v1.mp4" poster="https://docs-media.lodestone.pm/feature-auctions/feature-auctions-06-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="A buyer types a quantity of 1 for two features, bringing Current Spend to 200 dollars, and moves to Submit Purchases."></video>
+
 ---
 
 ## Interpreting and Sharing Results
@@ -102,6 +104,8 @@ When the auction ends, results are available in the Auctioneer Dashboard. Result
 Lodestone doesn't email you the results when the auction ends on schedule — open the dashboard to see them.
 
 Buyers never see the results; in Lodestone, any Admin or Builder can open the dashboard. To share them with buyers or other stakeholders, click **Export CSV** and distribute the file yourself.
+
+<img src="https://docs-media.lodestone.pm/feature-auctions/feature-auctions-07-v1.png" alt="Auction results sorted by quantity: Policy rules engine bought twice for 160 dollars, then four features bought once and one not bought, with an Export CSV link." width="670" height="307">
 
 ### How to use the results
 

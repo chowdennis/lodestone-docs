@@ -15,9 +15,13 @@ Browse or search your available artifacts. Artifacts are grouped by type — Roa
 
 You can include multiple artifacts of different types in a single package.
 
+![Step 1 of Create Comms Package, with the Fernhill roadmap, the 5.2 release and the three-year strategy ticked in the artifact list.](https://docs-media.lodestone.pm/comms/comms-02-v1.png)
+
 ### Step 2: Order artifacts
 
 The selected artifacts are listed in the order they will appear in the email. Use the **Up** and **Down** controls next to each artifact to adjust the sequence. Place the most important or contextually first artifact at the top.
+
+<video src="https://docs-media.lodestone.pm/comms/comms-03-v1.mp4" poster="https://docs-media.lodestone.pm/comms/comms-03-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Moving the strategy to the top of the list with the Up button on the Order step."></video>
 
 ### Step 3: Add recipients
 
@@ -27,12 +31,16 @@ If you have a saved Recipient Group you want to use, select it from the group pi
 
 To save the current recipient list for future reuse, enter a name in the **Save as group** field before submitting.
 
+![Step 3, with three recipient email addresses added as chips and an optional box for saving the list as a named group.](https://docs-media.lodestone.pm/comms/comms-04-v1.png)
+
 ### Step 4: Choose cadence and schedule
 
 - **One-time:** The package sends once. Choose **Send now** to deliver immediately, or pick a specific date and time to schedule it.
 - **Recurring:** Choose **Weekly**, **Biweekly**, or **Monthly**. Select the day or date for the first send — subsequent sends follow automatically from there.
 
 Optionally add a **Package name** (for your reference only, not visible to recipients), a **Subject line**, and an **Intro message** that appears at the top of the email before the artifact links.
+
+![Step 4, Schedule, with the package name, email subject, intro message, a Weekly cadence and a first send date.](https://docs-media.lodestone.pm/comms/comms-08-v1.png)
 
 ### Step 5: Review and submit
 
@@ -48,6 +56,8 @@ If you need to temporarily suspend a recurring package without cancelling it:
 2. Click **Pause**. The package status changes to **Paused** and no further sends occur until resumed.
 
 Pausing is useful when the content is temporarily outdated or you're going through a communications blackout period. The cadence and recipient list are preserved.
+
+<img src="https://docs-media.lodestone.pm/comms/comms-05-v1.png" alt="A weekly package in the list with its Pause and Cancel buttons." width="690" height="80">
 
 ---
 

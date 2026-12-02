@@ -14,6 +14,8 @@ integration status but cannot change Settings.
 
 Live integrations include Fireflies, Gong, Fathom, Granola, tl;dv, Zendesk, Freshdesk, Salesforce, JIRA, Asana, Amplitude, PostHog, and the Lodestone API and MCP. Transcript integrations and Zendesk support configurable auto-sync. Freshdesk syncs on demand.
 
+![The Add Integration dialog listing JIRA and Asana, five transcript tools, PostHog and Amplitude, Salesforce, Zendesk and Freshdesk, and API and MCP.](https://docs-media.lodestone.pm/integrations/integrations-06-v1.png)
+
 ### Why is Usage Analytics still locked after connecting PostHog?
 
 Usage Analytics unlocks only while the PostHog card in Settings > Integrations

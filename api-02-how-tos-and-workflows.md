@@ -9,6 +9,8 @@
 
 Only the key's creator or an Admin of the organization can revoke a key; anyone else receives `403`. You can only select scopes your own role allows — a request for scopes above your role is refused. Keys an integration depends on should belong to someone who will stay in the organization with the right role, because a key follows its creator's current access.
 
+<img src="https://docs-media.lodestone.pm/api/api-02-v1.png" alt="The API Key and MCP Server dialog with the MCP server address and an empty Key Name box above Generate Key." width="400" height="485">
+
 ## Inspect the live API contract
 
 The OpenAPI document is available at `https://app.lodestone.pm/api/v1/openapi`. Import it into an API client or compatible action configuration. Check the live document for current operations, required scopes, parameters, and response envelopes before building an integration.
