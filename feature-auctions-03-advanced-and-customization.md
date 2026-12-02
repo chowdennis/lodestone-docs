@@ -7,6 +7,8 @@
 
 One of the most underused aspects of Feature Auctions is the ability to assign different wallet amounts to different buyers. Because this is fictitious currency, you have complete freedom to use wallet sizes as a design choice.
 
+![Step 4, Assign Buyers, with three buyers given wallets of 200, 150 and 150 dollars.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-05-v1.png)
+
 ### Weighting by stakeholder influence
 If you want certain stakeholders' input to carry more weight in the results, give them a larger wallet. An executive sponsor or a large enterprise customer could receive 2x or 3x the budget of other participants — their spend will naturally dominate the aggregate results.
 

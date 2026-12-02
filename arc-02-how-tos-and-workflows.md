@@ -13,6 +13,8 @@
 
 A persona created from a template starts with that template's attribute scores. A persona created from scratch starts at 4 (the balanced midpoint) on every attribute. To adjust them, see *Tuning Attributes by Hand* in Advanced & Customization.
 
+<video src="https://docs-media.lodestone.pm/arc/arc-03-v1.mp4" poster="https://docs-media.lodestone.pm/arc/arc-03-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Creating a persona from the VP Customer Success template: the name and profile are replaced and Create Persona is clicked."></video>
+
 ---
 
 ## Editing or Deleting a Persona
@@ -43,6 +45,8 @@ You need at least one persona before you can create a group.
 
 Each persona responds independently, so larger simulations take longer — a run with many personas may take a minute or two. When it finishes, the results page opens automatically.
 
+<video src="https://docs-media.lodestone.pm/arc/arc-04-v1.mp4" poster="https://docs-media.lodestone.pm/arc/arc-04-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="On the Simulate tab, Fernhill Product Roadmap and the Fernhill leadership group are selected and Run Simulation is clicked while ARC gathers the reactions."></video>
+
 ---
 
 ## Reading the Results
@@ -57,7 +61,11 @@ The results page shows the artifact name and type, and a status badge:
 
 Below that, each persona has its own card listing their reactions. Each reaction has a **Concern** — what they would push back on — and a **Suggested edit** that would address it. If a persona couldn't respond, its card shows the reason instead.
 
+![Simulation results for Fernhill Product Roadmap marked Complete, with Elena, VP Customer Success's first concerns and suggested edits.](https://docs-media.lodestone.pm/arc/arc-05-v1.png)
+
 When ARC finds themes raised by more than one persona, an **Overlapping Concerns** section follows. Each theme has a short description and lists the personas who raised it. These are the issues most likely to come up regardless of who attends the review — address them first.
+
+![The Overlapping Concerns section listing four themes, such as unclear roadmap status and timing, with the personas who raised each one.](https://docs-media.lodestone.pm/arc/arc-05b-v1.png)
 
 To run another simulation, click **New Simulation**.
 
@@ -73,6 +81,10 @@ To run another simulation, click **New Simulation**.
 ## Revisiting Past Simulations
 
 Open the **History** tab to see your organization's most recent simulations (up to 50), with the artifact, type, status, and date of each. Click a run to reopen its full results.
+
+<img src="https://docs-media.lodestone.pm/arc/arc-06b-v1.png" alt="The ARC History tab before any simulation, saying no simulations have been run yet." width="555" height="116">
+
+![The ARC History tab listing the Fernhill Product Roadmap simulation with 3 personas and a Complete status.](https://docs-media.lodestone.pm/arc/arc-06-v1.png)
 
 ---
 

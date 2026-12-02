@@ -14,6 +14,8 @@ Competitors can be added manually or suggested by AI.
 3. Enter the competitor's name (required) and website (optional).
 4. Save. The competitor appears in your competitor list.
 
+<video src="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-02-v1.mp4" poster="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-02-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="In the Add Competitor dialog, Roamledger is typed as the company name and Add Competitor adds it to the Competitors list."></video>
+
 ### Option B: Use AI suggestions
 
 If you're not sure who your main competitors are, or want to make sure you haven't missed anyone:
@@ -99,6 +101,8 @@ Extracts sourced from a competitive intelligence report carry an **Intel Report*
 4. Set the **Report day** when reports should be generated.
 5. Update your **Industry Description** (see below).
 6. Click **Save Settings**. Reports will now be generated automatically on your schedule.
+
+<img src="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-07-v1.png" alt="The Intelligence Settings dialog with an empty Industry / Product type box, Report frequency set to Weekly and Report day set to Monday." width="460" height="306">
 
 Automatic reports start only after you save these settings. Even if the default Weekly and Monday values look right, click **Save Settings** to turn on the schedule. The report day follows the time zone of the browser used to save the settings.
 

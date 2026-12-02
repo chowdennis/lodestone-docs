@@ -26,6 +26,8 @@ Beyond keeping you informed, there is a direct connection to product planning: c
 ### Competitors
 A competitor is a named company or product you want to track. You add competitors manually by name and optional website, or use AI-assisted suggestions based on your industry description. Competitors are the lens through which all reports are generated.
 
+<img src="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-01-v1.png" alt="Competitive Intelligence listing three competitors, Tollgrove, Brackwell and Roamledger, with the Generate Report button now available and no reports yet." width="658" height="370">
+
 ### Intelligence Reports
 A report is an AI-generated document that analyzes your competitors' public activity and positions it in the context of your market. Each report covers the competitors you have on record at the time it is generated. Reports have a status:
 

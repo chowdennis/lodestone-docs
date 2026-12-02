@@ -57,6 +57,8 @@ No. Results are only visible to the auctioneer. If you want to share results wit
 
 Yes. Completed auctions remain accessible after they end. You can return to any past auction to review results, re-export the CSV, or reference participation data.
 
+<img src="https://docs-media.lodestone.pm/feature-auctions/feature-auctions-09-v1.png" alt="The Buy-A-Feature page before any auctions, with a New Auction button and the message No auctions yet. Create one to get started." width="538" height="98">
+
 ### Do auction results update anything in Lodestone automatically?
 
 No. Auction results do not write back to Features, Roadmaps, or Strategies. Any changes to your plans based on auction results are made manually. This is intentional — the auction is an input to your judgment, not a replacement for it.

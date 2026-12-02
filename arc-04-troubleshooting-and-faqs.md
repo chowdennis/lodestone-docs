@@ -19,6 +19,8 @@ Some meeting tools export timestamps or speaker labels on a separate line. Edit 
 
 The simulation needs at least one persona or a group. In the **Who's in the room** step of the **Simulate** tab, select one or more personas, or choose a group. If you have no personas yet, click **Create new persona**.
 
+<img src="https://docs-media.lodestone.pm/arc/arc-09-v1.png" alt="The ARC Simulate tab with nothing selected: Who's in the room offers only Create new persona, and the Run Simulation button is greyed out." width="528" height="432">
+
 ### The artifact I want isn't in "Select an artifact"
 
 - **Features** only appear once at least one document (for example, a PRD or Opportunity Canvas) has been generated for them. Generate a document first, then return to ARC.
