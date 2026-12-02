@@ -24,9 +24,9 @@ The module is designed to be useful without requiring a finance background. You 
 ## Key Concepts
 
 ### Financial Model
-A financial model is the container for a Feature's forecast. It has a name, a discount rate (for NPV calculation), optional context notes, and a collection of assumptions. A Feature can have multiple models — for example, a conservative model and an optimistic model.
+A financial model is the container for a Feature's forecast. It has a name, a discount rate (for NPV calculation) and a collection of assumptions. A Feature can have multiple models — for example, a conservative model and an optimistic model.
 
-By convention, models are named `[Feature Name] Financial Forecast` by default, though they can be renamed.
+Models are named `[Feature Name] Financial Forecast`; the name can't be changed.
 
 ![A financial model for Corporate card transaction matching: NPV 163,339 dollars, ROI 181% and discounted payback in month 18.6, above its four assumptions: Upsell revenue, Support tickets, Engineering build cost and Infrastructure cost.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-01-v1.png)
 
@@ -36,15 +36,15 @@ Assumptions are the individual estimates that make up a model. Each assumption r
 | Field | What it captures |
 |---|---|
 | Name | What this assumption represents (e.g. "New subscription revenue") |
-| Category | The type of impact: Revenue Up, Revenue Down, Cost Up, or Cost Down |
+| Category | The type of impact: Rev up, Rev down, Cost up, or Cost down |
 | Baseline | The current state before this Feature ships (in the relevant unit) |
-| Delta | The change this Feature is expected to produce (as a number or percentage) |
+| Delta | The change this Feature is expected to produce: a percentage of the baseline, or an amount |
 | Start Month | Which month the impact begins (month 1 = launch) |
-| Ramp Type | How the impact builds over time: Immediate, Linear, or Exponential |
+| Ramp Type | How the impact builds over time: Linear, Step, S-curve, or Immediate |
 | Confidence | The reliability of this estimate: High, Medium, or Low |
 
 ### Scenarios
-Each assumption can have **Bull** and **Bear** scenario values — alternative estimates for optimistic and pessimistic cases. When scenarios are defined, Lodestone can calculate metrics across all three scenarios (Base, Bull, Bear) simultaneously.
+Each assumption can have **Bull** and **Bear** scenario values — alternative estimates for optimistic and pessimistic cases. Lodestone always shows Base, Bull and Bear results side by side. An assumption uses its Bull and Bear values only when both are filled in; otherwise its base value is used in all three.
 
 ### Financial Metrics
 Lodestone calculates the following metrics from the model's assumptions:
@@ -52,20 +52,20 @@ Lodestone calculates the following metrics from the model's assumptions:
 | Metric | What it measures |
 |---|---|
 | NPV | Net Present Value — the present-day value of all future cash flows, discounted by your rate |
-| ROI | Return on investment over the forecast period |
+| ROI | Return on investment over the forecast period, using discounted values |
 | IRR | Internal rate of return |
-| Payback Period | How many months until cumulative returns exceed cumulative costs |
+| Payback Period | How many months until cumulative returns exceed cumulative costs. The summary shows it discounted; the scenario cards and Compare show it undiscounted. |
 
 Metrics are recalculated automatically whenever assumptions are added or changed.
 
 ### Discount Rate
-The discount rate is used to calculate NPV. It represents the minimum acceptable return on investment (or cost of capital). The default rate is 12%. It can be set per-model or configured as an org-wide default in Settings > Modules > Financial Forecast.
+The discount rate is used to calculate NPV. It represents the minimum acceptable return on investment (or cost of capital). The default rate is 12%. Each model keeps the rate it was created with: the org-wide default from Settings > Modules > Financial Forecast.
 
 ---
 
 ## The Compare View
 
-Beyond individual Feature models, Lodestone provides an **organization-level Compare view** accessible from Financial Forecast. This view shows all Features that have financial models in a single ranked table, sorted by NPV by default. It lets you compare the financial cases for multiple Features side-by-side to inform prioritization decisions.
+Beyond individual Feature models, Lodestone provides an **organization-level Compare view** opened with the **Compare** button on any model. It lists every Feature in one table, sorted by NPV by default, with dashes for Features that have no model yet. It lets you compare the financial cases for multiple Features side-by-side to inform prioritization decisions.
 
 ![Compare Features: NetSuite two-way sync, Corporate card transaction matching and Policy rules engine listed by NPV, with ROI and payback; features without a model show dashes.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-02-v1.png)
 
@@ -73,13 +73,13 @@ Beyond individual Feature models, Lodestone provides an **organization-level Com
 
 ## Evidence Linking
 
-Assumptions can be linked to customer quotes already associated with a Feature. This allows you to ground financial estimates in real customer signal — for example, linking a revenue assumption to a quote from a customer who described their willingness to pay. Evidence links appear in the model and serve as an audit trail for how assumptions were justified.
+Linking customer quotes to assumptions as evidence isn't available yet. Each assumption's details panel has an **Evidence** tab, which will list linked quotes once linking arrives.
 
 ---
 
 ## Guided Intake
 
-When creating a new model, Lodestone offers a **Guided Intake** flow — a conversational step-by-step assistant that asks questions to help you populate assumptions. This is the recommended starting point for users who are new to financial modeling or building a model for the first time.
+New models are created with **Guided Intake**: click **New Financial Model** and answer a short series of questions, by clicking a suggested answer or typing your own. The assumptions build up as you go, and nothing is saved until you click **Generate model**.
 
 Guided Intake produces a pre-populated model that you can refine, rather than starting from a blank slate.
 
@@ -87,7 +87,7 @@ Guided Intake produces a pre-populated model that you can refine, rather than st
 
 ## Export
 
-Models can be exported as an **Excel (.xlsx) file**, which includes the full assumption set, scenario values, and calculated metrics. This is useful for sharing with finance teams, including in business cases, or maintaining records outside Lodestone.
+Models can be exported from the **Export** menu as an **Excel** workbook (assumptions, summary, monthly cash flows and yearly summary), a **PDF** summary, or **JSON** data. This is useful for sharing with finance teams, including in business cases, or maintaining records outside Lodestone.
 
 ---
 
@@ -95,8 +95,8 @@ Models can be exported as an **Excel (.xlsx) file**, which includes the full ass
 
 | Object | Relationship |
 |---|---|
-| Features | Each model belongs to one Feature. The Feature's name, description, and quotes are all accessible within the forecast context. |
-| Extracts / Quotes | Customer quotes linked to a Feature can be attached to individual assumptions as evidence. |
+| Features | Each model belongs to one Feature and is named after it. |
+| Extracts / Quotes | Linking a Feature's customer quotes to assumptions as evidence isn't available yet. |
 | Settings | Org-level defaults for discount rate, labor rate, fiscal year start, and launch date are set in Settings > Modules > Financial Forecast. |
 
 ---

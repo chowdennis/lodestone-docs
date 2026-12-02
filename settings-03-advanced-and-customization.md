@@ -100,16 +100,16 @@ Lodestone doesn't stop the last Admin from being removed or demoted, so make sur
 
 ## Financial Forecast Defaults
 
-The Financial Forecast module has a set of org-level defaults that apply to all new financial models created in the workspace. Set them in Settings > Modules, on the **Financial Forecast** sub-tab, then click **Save settings**.
+The Financial Forecast module has a set of org-level defaults for the workspace. Set them in Settings > Modules, on the **Financial Forecast** sub-tab, then click **Save settings**.
 
 | Setting | Default | What it does |
 |---|---|---|
 | Default discount rate | 12% | Rate used to calculate NPV in all new models |
-| Blended engineering labor rate | $15,000/month | Default cost per engineer for effort-based assumptions |
-| Fiscal year start | January (month 1) | Affects how metrics are reported relative to your fiscal year |
-| Default project launch | Current year, month 1 | Default launch date used when no per-assumption start month is set |
+| Blended engineering labor rate | $15,000/month | Monthly cost per engineer; Guided Intake multiplies it by the engineer-months you give |
+| Fiscal year start | January (month 1) | Used to label the yearly summaries |
+| Default project launch | Current year, month 1 | The month and year that month 1 stands for in the yearly summaries |
 
-Changing org-level defaults does not retroactively update existing models — they apply only to new models. Individual models can always override the org defaults at the model level.
+A new discount rate applies only to models created afterwards. The other three settings apply to every model straight away. Models can't override them.
 
 <img src="https://docs-media.lodestone.pm/settings/settings-10-v1.png" alt="Settings, Modules, Financial Forecast: Financial Forecast Defaults with a default discount rate of 12%, a blended engineering labor rate of 15000 dollars a month, fiscal year start January, default project launch January 2026, and the Save settings button." width="570" height="586">
 

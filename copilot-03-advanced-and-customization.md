@@ -7,7 +7,7 @@
 
 Copilot automatically decides whether to treat your message as a question (Chatbot mode) or an action request (Agentic mode). You never need to switch modes manually.
 
-The classification is based on the language of your message and the context of your recent conversation. Messages that describe actions — "create", "add", "update", "list", "generate" — route to Agentic mode. Messages that ask questions or seek explanations — "what", "how", "why", "explain" — route to Chatbot mode.
+An AI check reads your message and the last few messages before it, and decides whether answering needs your workspace data or an action (Agentic mode) or is a general question (Chatbot mode). A message that mentions goals together with a word like create, add, change, update, list or show is always treated as a goal action, even when it's phrased as a question.
 
 If a message is ambiguous, Copilot defaults to Chatbot mode and responds conversationally. You can always rephrase as an instruction if you wanted an action.
 
@@ -15,11 +15,11 @@ If a message is ambiguous, Copilot defaults to Chatbot mode and responds convers
 
 ## Using Context Within a Conversation
 
-Copilot maintains the context of your current conversation — up to the last several exchanges. This makes follow-up instructions natural:
+Copilot maintains the context of your current conversation — everything in the open chat. This makes follow-up instructions natural:
 
 - After searching for features, you can say "update the first one to In Progress" without re-specifying which feature
 - After creating a feature, you can say "now add it to my Q3 roadmap" and Copilot knows what "it" refers to
-- After generating a PRD, you can ask "what's missing from this?" and Copilot answers in the context of what it just created
+- After listing a roadmap's features, you can ask "which of those are in the Trip expenses theme?" and Copilot answers from its previous reply
 
 To keep Copilot on track during complex multi-step tasks, complete one logical sequence in one conversation before starting something entirely different.
 
@@ -29,10 +29,10 @@ To keep Copilot on track during complex multi-step tasks, complete one logical s
 
 ## Giving Copilot Enough Context
 
-Agentic mode is most reliable when your workspace objects have clear, descriptive names. If you have three features with similar names, Copilot may ask you to confirm which one you mean. Using the feature key (e.g. FEAT-12) is always unambiguous.
+Agentic mode is most reliable when your workspace objects have clear, descriptive names. If you have three features with similar names, Copilot may ask you to confirm which one you mean. Using the feature key (e.g. FEAT-012) is always unambiguous.
 
 **More reliable:**
-> "Update FEAT-12 to Completed"  
+> "Update FEAT-012 to Completed"  
 > "Generate a PRD for the feature called Single Sign-On"
 
 **Less reliable:**
@@ -42,19 +42,19 @@ Agentic mode is most reliable when your workspace objects have clear, descriptiv
 
 ## Rate Limits
 
-Copilot is subject to rate limiting per user to ensure platform stability for all users. If you hit a rate limit, Copilot will let you know. Wait a short time and then continue. There is no need to reload the page.
+Copilot shares a per-user rate limit with the other changes you make in Lodestone. If you hit it, Copilot replies that the rate limit was exceeded and how many seconds to wait. Wait a short time and then continue. There is no need to reload the page.
 
 ---
 
 ## What Copilot Knows About Your Workspace
 
 In Agentic mode, Copilot can access:
-- Your backlog items (features): name, key, status, description
+- Your backlog items: name, key, status, description and tags
 - Your configured object types (for example Feature, Epic, Bug)
 - Parent and child relationships between objects
 - Your goals: name, description, and the objects, roadmaps, releases, and strategies linked to them
-- Your roadmaps (projects): name, list of features
-- Your releases: name, status, feature count
+- Your active roadmaps: name and the items on them
+- Your releases: name and status
 - Your strategies: name
 
 It does not currently have access to:
@@ -76,7 +76,7 @@ Copilot works best as an accelerator for tasks you'd otherwise do manually. Comm
 
 **Rapid feature capture:** When you're in a meeting and ideas are coming fast, open Copilot and dictate features by name. "Create a feature called X, create a feature called Y..." — then organize and score them in the backlog afterward.
 
-**Post-extract action:** After reviewing Extracts, instead of navigating to each feature to generate a PRD, ask Copilot: "Generate PRDs for all features related to onboarding." (Note: this works best when features are named clearly.)
+**Post-extract action:** After reviewing Extracts, instead of navigating to each feature to generate a PRD, ask Copilot: "Generate PRDs for all features related to onboarding." (Copilot finds features by words in their name or description and may not reach all of them in one message; check the list it reports.)
 
 **Roadmap assembly:** Create a new Roadmap and add multiple features to it in a single conversation, then open the Roadmap to review and organize the hierarchy visually.
 
