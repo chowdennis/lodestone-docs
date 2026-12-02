@@ -11,6 +11,8 @@ A Comms Package is a curated collection of Lodestone artifacts — roadmaps, rel
 
 Each send delivers a clean, formatted email with named links to each included artifact. The artifacts are sent as **frozen snapshots** — recipients see exactly what you shared at the moment of delivery, not the live artifact as it appears after subsequent edits. The record of what was communicated stays intact.
 
+![The Comms Package Center with its New package button and the Our approach to comms panel open.](https://docs-media.lodestone.pm/comms/comms-00-v1.png)
+
 ---
 
 ## Why It Exists
@@ -75,6 +77,8 @@ Each package has a status reflecting its current state:
 | Paused | Recurring sends are temporarily suspended. The package can be resumed. |
 | Sent | One-time package has been delivered. No further sends will occur. |
 | Cancelled | Package has been cancelled and will not send again. |
+
+![The Packages and schedules table with a paused weekly package and a sent one-time package.](https://docs-media.lodestone.pm/comms/comms-01-v1.png)
 
 ---
 

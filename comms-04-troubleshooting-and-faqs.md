@@ -12,6 +12,8 @@ The artifact picker only shows artifacts that already exist in Lodestone. A few 
 
 If the artifact exists but still doesn't appear, try refreshing the new package page. The artifact list is loaded when the page opens.
 
+![Step 1 of Create Comms Package, with the Fernhill roadmap, the 5.2 release and the three-year strategy ticked in the artifact list.](https://docs-media.lodestone.pm/comms/comms-02-v1.png)
+
 ---
 
 ## Recipients aren't receiving the email

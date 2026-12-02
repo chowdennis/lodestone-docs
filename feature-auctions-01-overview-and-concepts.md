@@ -42,6 +42,8 @@ The auctioneer sets a price for each Feature in the auction. Prices reflect rela
 ### The Auction Dashboard
 The auctioneer's view of live and completed auction results. Shows spend per Feature, quantity purchased, and buyer participation. Results are visible only in Lodestone, where any Admin or Builder can open the dashboard — buyers cannot see each other's activity or the aggregate results.
 
+<img src="https://docs-media.lodestone.pm/feature-auctions/feature-auctions-01-v1.png" alt="The auctioneer dashboard for Fernhill H1 priorities after it ended, ranking six features by quantity purchased, with all three buyers marked Submitted." width="670" height="490">
+
 ---
 
 ## What Feature Auctions Are Not

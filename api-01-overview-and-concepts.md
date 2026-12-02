@@ -20,6 +20,8 @@ Connect an MCP-compatible client using the MCP URL shown under **Settings > API 
 
 MCP tools are internal services that call Lodestone APIs with the user's identity and organization context. MCP exposes a curated set of AI-oriented actions, while API keys provide a narrower, explicit integration contract. Tool and endpoint availability can differ by design. For example, MCP includes Discovery tools that are not available in the REST API or the in-app Copilot: `regenerate_discovery_trends` rebuilds Discovery trends from your ungrouped Extracts (it needs at least three Extracts), and `regenerate_synthesis` generates a new Discovery Synthesis, optionally focused on a topic you name.
 
+![Diagram of how a script with an API key, or an AI assistant after signing in, reaches workspace data through the Lodestone API.](https://docs-media.lodestone.pm/api/api-01-v1.png)
+
 ## Current Phase 1 API capability areas
 
 The live OpenAPI document is authoritative for exact schemas, scopes, and responses. Phase 1 adds:

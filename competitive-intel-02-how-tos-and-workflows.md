@@ -59,6 +59,8 @@ You can generate a report at any time, regardless of your automatic schedule.
 
 > **Note:** Report generation requires at least one competitor to be in your list. If the competitor list is empty, the Generate Report button is disabled.
 
+<video src="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-04-v1.mp4" poster="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-04-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Clicking Generate Report: a progress window shows while the AI writes, then the report appears in the list as Completed."></video>
+
 ---
 
 ## Reading a Report
@@ -98,6 +100,8 @@ Once a report is completed, you can send it to the Extracts module to surface pr
 4. Review the extracts as you would any other extract — add ideas to your backlog or delete them.
 
 Extracts sourced from a competitive intelligence report carry an **Intel Report** badge, distinguishing them from transcript-sourced ideas.
+
+<video src="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-06-v1.mp4" poster="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-06-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Picking the competitor report under From Competitor Reports and clicking Extract Features adds a new trend of five extracts."></video>
 
 ---
 

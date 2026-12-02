@@ -15,6 +15,8 @@ This has important practical implications:
 
 This design is intentional. It preserves the integrity of what was communicated and creates a traceable record of what stakeholders received and when.
 
+![What a recipient sees after opening a snapshot link: a fixed copy of the Opportunity Canvas for Corporate card transaction matching.](https://docs-media.lodestone.pm/comms/comms-06-v1.png)
+
 ---
 
 ## Artifact Ordering

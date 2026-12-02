@@ -35,6 +35,8 @@ Lodestone integrates with these systems but doesn't absorb them. Each tool remai
 
 Integrations move data in two directions:
 
+![Diagram of data moving between Lodestone and connected tools. JIRA and Asana sync both ways with the Backlog, transcript and support tools feed Extracts, PostHog and Amplitude feed Discovery, and Salesforce connects without importing data yet.](https://docs-media.lodestone.pm/integrations/integrations-01-v1.png)
+
 ### Into Lodestone
 - Meeting transcripts → Extracts module (Fireflies, Gong)
 - Feature status updates from delivery tools (JIRA)
@@ -72,6 +74,8 @@ Lodestone currently supports these live integrations:
 Fireflies, Gong, Fathom, Granola, tl;dv, Zendesk, and Freshdesk are discovery integrations — they bring signal in. Salesforce is a CRM integration — it connects your Salesforce org. JIRA and Asana are delivery integrations — they keep Backlog item and status data in sync with your engineering workflow. The Lodestone API & MCP enables external tools, automation, and AI assistants (including custom Claude and ChatGPT configurations) to read and write Lodestone data.
 
 All five transcript integrations support **automatic sync** — Lodestone can pull new transcripts and meeting notes on a configurable schedule (every 12 hours, 24 hours, or weekly) rather than requiring a manual import each time.
+
+![The Add Integration dialog listing JIRA and Asana, five transcript tools, PostHog and Amplitude, Salesforce, Zendesk and Freshdesk, and API and MCP.](https://docs-media.lodestone.pm/integrations/integrations-06-v1.png)
 
 ### Gong CRM Enrichment
 In addition to transcript ingestion, the Gong integration enriches extracted features with CRM context. When a Gong call is imported, Lodestone automatically attaches metadata from the associated Gong account — such as company name and revenue data — to the extracted features as context. This surfaces customer business context alongside the product signal, helping you distinguish high-value signals from noise.

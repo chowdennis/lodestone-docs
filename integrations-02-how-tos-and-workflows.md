@@ -27,6 +27,8 @@ the connection, select **Disconnect**.
 Only Admins can connect, reconnect, or disconnect PostHog. Builders can view
 the connection status.
 
+<img src="https://docs-media.lodestone.pm/integrations/integrations-03-v1.png" alt="The Connect PostHog dialog with boxes for a personal API key and the PostHog Cloud URL." width="458" height="400">
+
 ---
 
 ## Connecting Amplitude
@@ -70,6 +72,8 @@ The Fireflies integration allows meeting transcripts to be imported directly int
 4. Once connected, the Fireflies import option becomes available in the Extracts module.
 
 Once connected, any meeting in your Fireflies instance is available for import into Extracts. See the Extracts module guide for how to use this in practice.
+
+<img src="https://docs-media.lodestone.pm/integrations/integrations-07-v1.png" alt="The Connect Fireflies dialog with a box for the Fireflies API key." width="400" height="380">
 
 ### Configuring Fireflies auto-sync
 
@@ -158,6 +162,8 @@ The Gong integration works similarly to Fireflies — it brings call transcripts
 
 To change which accounts are included after initial setup, return to Settings > Integrations and update the Gong configuration.
 
+<img src="https://docs-media.lodestone.pm/integrations/integrations-08-v1.png" alt="The Connect Gong dialog asking for the Gong access key and access key secret." width="400" height="548">
+
 ### Configuring Gong auto-sync
 
 After connecting, you can configure Lodestone to pull new Gong transcripts automatically:
@@ -187,6 +193,8 @@ When you connect, Lodestone asks Zendesk for read-only access to tickets (the `t
 5. Select **Connect**, then sign in to Zendesk and approve read access to tickets.
 
 Lodestone returns you to Settings > Integrations, where the Zendesk card shows the connection.
+
+<img src="https://docs-media.lodestone.pm/integrations/integrations-10-v1.png" alt="The Connect Zendesk dialog asking for the Zendesk subdomain, client ID and client secret." width="400" height="428">
 
 ### Syncing Zendesk tickets
 
@@ -263,6 +271,8 @@ Then connect in Lodestone:
 
 Lodestone returns you to Settings > Integrations, where the Salesforce card shows **Connected** and the date you connected. Salesforce has no sync settings to configure.
 
+<img src="https://docs-media.lodestone.pm/integrations/integrations-11-v1.png" alt="The Connect Salesforce dialog asking for a client ID and client secret." width="400" height="522">
+
 ### Disconnecting Salesforce
 
 Select **Disconnect** on the Salesforce card. Lodestone removes the saved connection. Nothing in Salesforce changes.
@@ -283,6 +293,8 @@ The JIRA integration keeps Features and delivery status in sync between Lodeston
 4. Select which JIRA object level Lodestone Features should map to (Epic, Story, Task, or Subtask).
 
 > **Note:** The JIRA integration supports JIRA Cloud only. JIRA Server is not currently supported.
+
+<img src="https://docs-media.lodestone.pm/integrations/integrations-02-v1.png" alt="The Connect to JIRA dialog asking for the JIRA site URL, email address and API token." width="598" height="672">
 
 ### Step 2: Configure sync behavior
 
@@ -379,6 +391,8 @@ The Asana integration lets you push Backlog items to Asana as tasks and keeps st
 4. Lodestone validates the token and fetches your accessible Asana projects.
 5. Select the Asana project you want to sync Backlog items to.
 6. Save. The integration is now active.
+
+<img src="https://docs-media.lodestone.pm/integrations/integrations-09-v1.png" alt="The Connect to Asana dialog with a box for a personal access token." width="598" height="473">
 
 ### Step 3: Push a Backlog item to Asana
 

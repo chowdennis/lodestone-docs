@@ -43,6 +43,8 @@ When a buyer clicks on a Feature during an auction, they see a window with the F
 
 This is a significant advantage: buyers who understand what they're spending on make more meaningful choices. Before running an important auction, consider generating Opportunity Canvases for all included Features. The additional context leads to richer signal and more informed stakeholder conversations afterward.
 
+<img src="https://docs-media.lodestone.pm/feature-auctions/feature-auctions-08-v1.png" alt="The feature window on the buyer page showing the price and the Opportunity Canvas for Corporate card transaction matching." width="623" height="547">
+
 ---
 
 ## Running Auctions with External Participants
