@@ -104,7 +104,7 @@ Source context is preserved when an Extract is promoted to a Feature — the sou
 
 Extracts works with **meeting transcripts** (text, PDF, Word, CSV or JSON files), **Zendesk and Freshdesk support tickets**, and **Competitive Intelligence reports**. Audio and video files are out of scope — these are handled upstream by recording platforms like Fireflies or Gong, which produce transcripts that are then brought into Lodestone.
 
-Transcripts can be uploaded manually, imported from a connected transcript tool such as Fireflies, Gong, Fathom, Granola or tl;dv, or fed from a completed Competitive Intelligence report via the Extract Features from Report action in Competitive Intel, or with **From Competitor Reports** on the **All Extracts** tab. Support tickets arrive through the Zendesk and Freshdesk integrations.
+Transcripts can be uploaded manually, imported from a connected transcript tool such as Fireflies, Gong, Fathom, Granola or tl;dv, or fed from a completed Competitive Intelligence report with **From Competitor Reports** on the **All Extracts** tab. Support tickets arrive through the Zendesk and Freshdesk integrations.
 
 ---
 

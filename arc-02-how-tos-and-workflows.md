@@ -11,7 +11,7 @@
 4. Enter a **Name** and a **Profile / Role description**. If you picked a template, both are pre-filled — edit them to match the real person or role you're modeling.
 5. Click **Create Persona**.
 
-A persona created from a template starts with that template's attribute scores. A persona created from scratch starts at 4 (the balanced midpoint) on every attribute. To adjust them, see *Tuning Attributes by Hand* in Advanced & Customization.
+A persona created from a template starts with that template's attribute scores. A persona created from scratch starts at 4 (the balanced midpoint) on every attribute. To adjust them, see *Tuning Attributes by Hand* in Advanced & Customization. New personas appear at the top of the Personas list.
 
 <video src="https://docs-media.lodestone.pm/arc/arc-03-v1.mp4" poster="https://docs-media.lodestone.pm/arc/arc-03-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Creating a persona from the VP Customer Success template: the name and profile are replaced and Create Persona is clicked."></video>
 
@@ -32,7 +32,13 @@ To delete the persona, click **Delete Persona** on the same page and confirm. De
 2. Enter a group name and select the personas to include.
 3. Click **Create Group**.
 
-You need at least one persona before you can create a group.
+You need at least one persona before you can create a group, and at least one must be ticked: if none is, clicking **Create Group** does nothing. Groups can't be edited or deleted after they're created.
+
+---
+
+## Copying or Moving Personas and Groups
+
+To copy a persona or group to another workspace, or move it there, click **Copy or move** on its row in the **Personas** tab. You need the Admin or Builder role in both workspaces. Builders can move only the personas and groups they created; any can be copied.
 
 ---
 
@@ -43,7 +49,7 @@ You need at least one persona before you can create a group.
 3. **Who's in the room.** Choose either individual **Personas** (select as many as you like) or one of your **Groups**. You can also create a new persona or group from here.
 4. Click **Run Simulation**.
 
-Each persona responds independently, so larger simulations take longer — a run with many personas may take a minute or two. When it finishes, the results page opens automatically.
+Each persona responds independently, so larger simulations take longer — a run with many personas may take a minute or two. A simulation can't be cancelled once it starts; if you leave the page, it still finishes and appears in **History**. When it finishes, the results page opens automatically.
 
 <video src="https://docs-media.lodestone.pm/arc/arc-04-v1.mp4" poster="https://docs-media.lodestone.pm/arc/arc-04-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="On the Simulate tab, Fernhill Product Roadmap and the Fernhill leadership group are selected and Run Simulation is clicked while ARC gathers the reactions."></video>
 
@@ -92,7 +98,7 @@ Open the **History** tab to see your organization's most recent simulations (up 
 
 When you export an artifact — for example, a Feature document, a roadmap or strategy presentation, a release, or a bento grid — Lodestone may show a **Run an ARC Simulation?** prompt once the export finishes.
 
-- Click **Run Simulation** to open ARC with that artifact already selected. Choose your personas or group and run.
+- Click **Run Simulation** to open ARC with that artifact already selected (for a Feature, also choose which document to simulate). Choose your personas or group and run.
 - Click **Maybe later** to close the prompt. Your export is unaffected.
 
 The prompt appears at most once per export.

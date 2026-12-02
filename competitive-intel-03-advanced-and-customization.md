@@ -57,7 +57,7 @@ The most powerful use of Competitive Intelligence is connecting it to your plann
 
 1. **Weekly report generates** on your scheduled day
 2. **Review the report** — skim for significant moves by competitors
-3. **Extract Features from Report** — send the report to Extracts for AI analysis
+3. **Extract features** — in Discovery > Extracts, use **From Competitor Reports** to send the report to Extracts for AI analysis
 4. **Review Extracts** — evaluate the surfaced ideas. Add relevant ones to your backlog.
 5. **Tag or annotate** — use Feature tags to track which ideas came from competitive signals
 
@@ -67,11 +67,11 @@ This process turns competitive awareness from a passive activity into an active 
 
 ## Interpreting a Competitive Intelligence Report
 
-Reports are structured AI-generated documents that synthesize publicly available information about your competitors. A few things to keep in mind when reading them:
+Reports are structured AI-generated documents written from what the AI already knows about your competitors. A few things to keep in mind when reading them:
 
-- **Reports describe observable activity** — what competitors are shipping, announcing, and positioning publicly. They don't speculate about internal strategy.
+- **Reports aren't live research** — they can miss recent launches, pricing changes or news, and may flag claims for you to verify. Check anything you plan to act on.
 - **Reports are a starting point, not a conclusion** — use them to surface signals worth investigating, not as authoritative analysis.
-- **Recency matters** — a weekly report is more timely than a biweekly one. If a competitor moves fast, consider increasing your frequency.
+- **More reports don't mean fresher facts** — a weekly report draws on the same AI knowledge as a biweekly one. Choose the frequency that suits your review rhythm.
 - **Quality depends on industry description** — if a report feels off-target, revisit and sharpen your industry description before generating the next one.
 
 ---

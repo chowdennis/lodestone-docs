@@ -46,7 +46,7 @@ transition can then appear again after a future sync.
 
 1. Open **Discovery > Competitive Intel**.
 2. Add competitors manually or use AI suggestions.
-3. Add a specific industry description in Settings.
+3. Optionally, add a specific industry description in **Intelligence Settings**. Saving the settings also turns on automatic reports.
 4. Select **Generate Report**, or configure a Weekly or Every 2 weeks schedule
    and select **Save Settings**. Automatic reports start only after the settings
    are saved.

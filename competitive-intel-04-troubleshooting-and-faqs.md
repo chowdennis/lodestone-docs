@@ -11,7 +11,7 @@ Any workspace member can view reports, add and remove competitors, generate repo
 
 ### How long does report generation take?
 
-Typically a few minutes. A loading indicator is shown while a report is generating. You can navigate away and return — the report status will update to Completed when it is ready.
+It varies with the number of competitors. A **Generate Report** window shows while the report is being written, and generation can't be stopped once started. When it's done, the report appears in the list as **Completed**, and you get a "report ready" email.
 
 ### Can I generate more than one report at a time?
 
@@ -25,13 +25,13 @@ No. Removing a competitor removes them from future report generation but does no
 
 No. Report content is read-only. If a report doesn't reflect what you were looking for, improve the industry description and generate a fresh report.
 
-### What happens when I click "Extract Features from Report"?
+### How do I turn a report into Extracts?
 
-You are redirected to the Extracts module. The report content is analyzed by AI, and any feature ideas, problems, or opportunities found in the analysis appear as extract cards in your review queue. These extracts carry an **Intel Report** source badge. From there you review and decide which ideas to add to your backlog.
+In **Discovery > Extracts**, on the **All Extracts** tab, select **From Competitor Reports**, choose a completed report and click **Extract Features**. The AI analyzes the report and adds the feature opportunities it finds as Extracts, grouped as a trend. These extracts carry an **Intel Report** source badge. From there you review and decide which ideas to add to your backlog.
 
 ### Can I schedule reports less frequently than every two weeks?
 
-Not currently. The available scheduling options are Weekly and Every 2 weeks. For less frequent monitoring, you can turn off automatic scheduling and generate reports manually as needed.
+Not currently. The available scheduling options are Weekly and Every 2 weeks, and once the schedule is saved it can't be turned off. For less frequent monitoring, don't save the schedule; generate reports manually as needed.
 
 ### Is the industry description the same as the Organization Description in Settings?
 
@@ -43,7 +43,11 @@ Reports can be downloaded as PDFs, which can then be shared by any means (email,
 
 ### Will I be notified when a report is ready?
 
-Yes. Each time a report finishes — manual or scheduled — Lodestone sends a "Your Competitive Intelligence Report is ready" email with a link to the report. You can also check the reports list for new reports at any time.
+Yes. Each time a report finishes — manual or scheduled — Lodestone sends a "Your Competitive Intelligence Report is ready" email with a link to the report. It goes to whoever generated the report (for scheduled reports, whoever last changed the schedule) and to the members ticked under **Also send to** in **Intelligence Settings**. To stop getting them, click **Remove me from report emails** at the top of Competitive Intel. You can also check the reports list for new reports at any time.
+
+### Can I copy or move a competitor to another workspace?
+
+Yes, if you're an Admin or Builder in both workspaces. Click **Copy or move** on the competitor's row. Builders can move only the competitors they added.
 
 ### Where did Intel go in the navigation?
 
@@ -61,19 +65,19 @@ This means your competitor list is empty. Add at least one competitor before att
 
 ### A report shows "Failed" status
 
-Generation failure can happen if the AI encountered an error during analysis. Click into the failed report to see any error details. The recommended resolution is to go back to the reports list and generate a new report. If the issue persists, check that your industry description is filled in and that your competitor list is not empty.
+Generation failure can happen if the AI encountered an error during analysis. Failed reports can't be opened and don't show error details. Generate a new report from the reports list. If the issue persists, check that your industry description is filled in and that your competitor list is not empty.
 
 ### AI competitor suggestions feel irrelevant
 
-This is almost always caused by a vague or generic industry description. Update your industry description in the Competitive Intelligence settings to be more specific about your market category, customer type, and competitive context. Run the suggestion feature again after saving the updated description.
+This is almost always caused by a vague or generic industry description. Update your industry description in the Competitive Intelligence settings to be more specific about your market category, customer type, and competitive context. Click **Suggest** again after saving the updated description.
 
-### No features are appearing after "Extract Features from Report"
+### No Extracts appear after extracting from a report
 
 A few things to check:
 
 - Confirm the report has a **Completed** status before extracting — only completed reports can be analyzed
 - If extraction ran but produced no extracts, the report content may not contain enough clear product signals. This can happen with reports covering markets with limited public competitor activity.
-- If you were redirected to Extracts but the queue appears empty, allow a moment for AI processing to complete and refresh the page
+- If you've already extracted from this report, doing it again adds nothing new; look for its trend in the **Trends** view
 
 ### Automatic reports aren't being generated
 

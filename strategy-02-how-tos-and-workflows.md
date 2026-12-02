@@ -49,7 +49,7 @@ Each time interval has an optional Comment field. Comments appear in the Markdow
 1. Click the Comment field for a time interval.
 2. Enter a short note capturing the narrative context for that interval — what is the strategic focus, what is shifting, and why.
 
-![The first eight quarters of the strategy table, with comments beside Y1 Q1, Y1 Q4 ("Capture is solid. Investment shifts to closing the books.") and Y2 Q4 ("Automation has matured. Enterprise controls catch up.").](https://docs-media.lodestone.pm/strategy/strategy-05-v1.png)
+![The first eight quarters of the strategy table, with comments beside Y1 Q1, Y1 Q4 ('Capture is solid. Investment shifts to closing the books.') and Y2 Q4 ('Automation has matured. Enterprise controls catch up.').](https://docs-media.lodestone.pm/strategy/strategy-05-v1.png)
 
 Comments are particularly valuable in exported presentations, where they give each slide a narrative anchor beyond the growth cube visual.
 
