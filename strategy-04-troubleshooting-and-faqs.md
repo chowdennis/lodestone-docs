@@ -41,6 +41,14 @@ No. The value/effort toggle is only available in bottom-up strategies, where cel
 
 Strategy exports as PPT, Google Slides, Markdown (.md), or HTML (shareable link). The PPT export produces one slide per time interval with a growth cube snapshot; bottom-up strategies also list each interval's Features when Text Descriptions is off. The Markdown export produces a structured text version of the strategy, suitable for Notion, Confluence, GitHub, or any Markdown-friendly tool. The HTML export generates a responsive snapshot published to a `/share/...` URL that anyone can view in a browser without logging in.
 
+### Can I set a cell back to 0 or clear it?
+
+Yes. Delete the value to clear a cell (it counts as 0), or type 0. Interval names and comments can be cleared too.
+
+### Two of us are editing the same Strategy. Will we overwrite each other?
+
+Not cell by cell. Saving a cell writes only that cell, so changes someone else made to other cells in another tab are kept. Changing **Total Length** still rebuilds the whole table from what's on your screen, so refresh the page before you change it if someone else is editing.
+
 ### What happens to Features if I archive a Strategy?
 
 Strategies can't currently be archived or deleted. A Strategy never changes your Features.
@@ -87,6 +95,17 @@ Narrative text on slides comes from two sources:
 - **Comment fields** — used as slide text when Text Descriptions is off; fill them in for each time interval before exporting
 
 If both are empty, the slides will show the growth cube visual only. Add interval comments and/or enable AI generation in the export options to populate the narrative layer.
+
+### The export stopped with a message in the dialog
+
+The export dialog shows what went wrong instead of downloading an incomplete deck:
+- **The chart library didn't load** — check your connection, then click **Export** again.
+- **We couldn't draw the charts for this strategy** — click **Export** again.
+- **We couldn't write the text descriptions and speaker notes** — click **Export** again, or turn off **Text Descriptions** and **Speaker Notes** to export without them.
+
+### My comments are cut off in the table
+
+Comments wrap over two lines and the box can be resized. Hover over a comment to see all of it.
 
 ### My bottom-up strategy shows very different numbers when I toggle between value and effort
 

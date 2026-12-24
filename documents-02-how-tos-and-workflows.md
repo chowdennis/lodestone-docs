@@ -40,7 +40,7 @@ All Documents are editable at any time, regardless of how they were created.
 4. Use the formatting toolbar to apply bold, italic, headings, lists, and other formatting.
 5. Edit content directly in the editor.
 
-There is no publish or approval step — edits are saved as you work.
+There is no publish or approval step — edits are saved as you work. Opening a Document, or switching from one Document tab to another, doesn't save anything; a Document is saved only when you change it.
 
 > **Important:** Don't navigate away while a Document is still generating. Lodestone saves the Document as soon as generation completes, but if you leave the page mid-generation, you'll return to a blank document as if the generation never happened. Wait for generation to finish before navigating elsewhere.
 

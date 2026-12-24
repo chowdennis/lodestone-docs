@@ -39,11 +39,15 @@ Overlapping Concerns only appear when ARC finds a theme raised by more than one 
 
 ### My calibration results disappeared
 
-Calibration proposals are held on the page until you click **Save Calibration**. If you navigate away first, they're lost. Upload the transcript again, run calibration, and save before leaving the **Attributes** tab. Each upload keeps another copy of the transcript.
+Calibration proposals are held on the page until you click **Save Calibration**. If you navigate away first, they're lost, and the transcript isn't kept. Upload the transcript again, run calibration, and save before leaving the **Attributes** tab.
 
 ### A persona I mapped wasn't calibrated
 
-If ARC couldn't process a speaker's portion of the transcript, that persona won't show a **Review** badge. This usually happens when the speaker said very little. Try a transcript where they speak more, or skip that speaker.
+If ARC couldn't process a speaker's portion of the transcript, that persona won't show a **Review** badge, and ARC names it in a "Some personas couldn't be calibrated" message. This usually happens when the speaker said very little. Try again, use a transcript where they speak more, or skip that speaker.
+
+### A group won't save
+
+ARC shows the reason above the form. A group needs a name ("Name is required.") and at least one persona ("Select at least one persona.").
 
 ### Simulations take a long time
 
@@ -73,13 +77,25 @@ Yes. A template is only a starting point. Once created, the persona's name, prof
 
 Yes, if you're an Admin or Builder in both workspaces. Click **Copy or move** on its row in the **Personas** tab. Builders can move only the personas and groups they created.
 
+### Does Lodestone keep my calibration transcripts?
+
+Only the ones you save. A transcript is stored when you click **Save Calibration** for a persona, and nothing is kept if you click **Discard** or leave the page. Stored transcripts are listed under **Stored transcripts** on the persona's **Attributes** tab, where you can delete them. Deleting a transcript doesn't change the persona, or a copy of it in another workspace.
+
+### Can I edit or delete a group?
+
+Yes. Click **Edit** next to the group on the **Personas** tab to rename it, change its personas, or delete it. Deleting a group keeps its personas and past simulations.
+
+### Can I delete a simulation?
+
+Yes. Open it from **History** and click **Delete** on its results page. It's deleted for everyone in the workspace and can't be restored.
+
 ### Who can see my personas and simulations?
 
 Everyone in your organization. Personas, groups, and simulation history are shared across the workspace.
 
 ### What's the difference between Admin and Builder in ARC?
 
-There is none. Admins and Builders can both create, edit, and delete personas and groups, run calibration, and run simulations.
+There is none. Admins and Builders can both create, edit, and delete personas and groups, run calibration, delete stored transcripts, and run and delete simulations.
 
 ### How many past simulations can I see?
 

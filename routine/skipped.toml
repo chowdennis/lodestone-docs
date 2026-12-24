@@ -6,3 +6,8 @@
 # release_pr = 123
 # reason = "Nothing to announce: CI and infrastructure only."
 # recorded = "2026-11-22"
+
+[[skip]]
+release_pr = 842
+reason = "Nothing to announce: internal change to the link-repair script's database lookup."
+recorded = "2026-12-24"

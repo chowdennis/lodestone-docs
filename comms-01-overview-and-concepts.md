@@ -64,7 +64,7 @@ Cadence controls when and how often a package is sent:
 | Biweekly | Sends automatically every two weeks. |
 | Monthly | Sends automatically once per month. |
 
-Leave the date blank to send straight away, or set a date and time to schedule it. A blank first date on a recurring package means the first email goes out straight away. Dates and times are read in UTC, so convert from your own time zone.
+Leave the date blank to send straight away, or set a date and time to schedule it. A blank first date on a recurring package means the first email goes out straight away. Dates and times you type are read in your own time zone, and the package list shows send times in your time zone.
 
 ### Package Status
 
@@ -74,12 +74,14 @@ Each package has a status reflecting its current state:
 |---|---|
 | Scheduled | A one-time package waiting for its send time. |
 | Active | Recurring package is running and will continue sending on its cadence. |
-| Paused | Sending is on hold. You paused it, or Lodestone did (for example, an included artifact was archived); the reason shows under the package name and admins are emailed. The package can be resumed. |
+| Paused | Sending is on hold. You paused it, or Lodestone did (for example, an included artifact was archived, or an immediate send couldn't reach any recipient); the reason shows under the package name, such as "Send failed: …". The package can be resumed or cancelled. |
 | Sent | One-time package has been delivered. No further sends will occur. |
 | Cancelled | Package has been cancelled and will not send again. |
-| Draft | Shown only if an immediate send failed. Cancel it and create the package again. |
+| Draft | Rare. Shown only if an immediate send was interrupted before it finished, so some recipients may already have the email. Cancel it and create the package again if you need to. |
 
-A **Missed** badge means a scheduled send was long overdue (for example, after an outage). Lodestone holds it rather than sending late: choose **Send now** or **Skip**.
+A **Missed** badge means a scheduled send was long overdue (for example, after an outage). Lodestone holds it rather than sending late: choose **Send now** or **Skip**. Both ask you to confirm first. Skipping a missed send on a one-time package cancels the package; a recurring package carries on from its next scheduled send.
+
+If the email can't be sent to one recipient, Lodestone still sends it to everyone else on the list. A send counts as failed only if nobody could be reached.
 
 ![The Packages and schedules table with a paused weekly package and a sent one-time package.](https://docs-media.lodestone.pm/comms/comms-01-v1.png)
 
@@ -103,7 +105,15 @@ Artifacts must already exist before they can be added to a package. Comms Packag
 
 ## Who Can Use Comms Packages
 
-All workspace members (Admin and Builder roles) can view, create, and manage Comms Packages. Admins can include any artifact; Builders can include all releases plus the artifacts they created. Any member can pause, resume or cancel any package.
+All workspace members (Admin and Builder roles) can view and create Comms Packages. Admins can include any artifact; Builders can include all releases plus the artifacts they created.
+
+| Action | Who can do it |
+|---|---|
+| **Pause** | Any member, on any package |
+| **Resume**, **Send now**, **Skip**, **Cancel** | The person who created the package, or an Admin |
+| Delete a recipient group | Any member |
+
+On someone else's package, a Builder sees those buttons disabled, with a note such as "Only Pat (who created it) or an Admin can do this." If a person's Lodestone account is deleted, their packages and recipient groups pass to an Admin in the workspace instead of being deleted.
 
 ---
 

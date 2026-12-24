@@ -24,6 +24,8 @@ In a top-down strategy, you fill in the table manually with plain numbers repres
 
 As you fill in values, the growth cube updates to reflect the allocation across your three dimensions at each point in time.
 
+To clear a cell, delete its value: an empty cell counts as 0, and a 0 you type stays 0. Each cell saves on its own, so if someone else is editing the same Strategy in another tab, saving your cell doesn't overwrite their changes to other cells.
+
 > **Tip:** Consistency matters more than precision. If you use a scale of 1–10, stick to it throughout. The numbers only mean something relative to each other — a 7 next to a 3 tells a story; a 7 in isolation doesn't.
 
 ---
@@ -48,6 +50,9 @@ Each time interval has an optional Comment field. Comments appear in the Markdow
 
 1. Click the Comment field for a time interval.
 2. Enter a short note capturing the narrative context for that interval — what is the strategic focus, what is shifting, and why.
+3. Click away from the box to save it.
+
+The Comment box wraps long text over two lines and can be resized; hover over it to see the full comment. To remove a comment, clear the box. Interval names can be cleared the same way.
 
 ![The first eight quarters of the strategy table, with comments beside Y1 Q1, Y1 Q4 ('Capture is solid. Investment shifts to closing the books.') and Y2 Q4 ('Automation has matured. Enterprise controls catch up.').](https://docs-media.lodestone.pm/strategy/strategy-05-v1.png)
 
@@ -124,14 +129,25 @@ Strategies can be exported as PPT, Google Slides or Markdown, or shared as an HT
 
 1. Open the Strategy you want to export.
 2. Click **Export** and choose **PPT**.
-3. Choose your audience setting:
-   - Internal general
-   - Internal executive
-   - External
+3. Choose your **Audience**:
+   - **Leadership (internal)** — outcomes and the choices the strategy makes
+   - **Whole team (internal)** — how the pieces fit together
+   - **Customers and partners (external)** — what changes for them, with no internal language
 4. Choose whether to include **Text Descriptions** and **Speaker Notes** (both AI-written and on by default), and whether to use **Dark Slides**.
-5. Click **Export**.
+5. Optionally, fill in **What do you want this audience to believe or do?** (up to 200 characters). The deck builds toward it and ends on it; left empty, the deck ends on what the strategy sets out to do. The field appears only when Text Descriptions or Speaker Notes is on, and Lodestone remembers what you typed for this Strategy in this browser.
+6. Click **Export**. The dialog shows its progress while Lodestone draws the growth cube for each interval and writes the text, then the deck downloads.
 
 The resulting PPT includes a title slide, then one slide per interval with its growth cube. Bottom-up strategies list each interval's Features on the slide when Text Descriptions is off.
+
+With Text Descriptions or Speaker Notes on, the AI text tells the strategy as a story. The title slide carries a short overview of the strategy and its own speaker notes, interval slides in a bottom-up strategy name the Features behind each interval, and the deck ends on a closing **Where this takes us** slide that lands the whole arc. The text uses only what's in your Strategy and doesn't add placeholder notes such as "[Missing …]".
+
+If something goes wrong, the dialog says so and you can click **Export** to try again. For example, the charts may not have loaded (check your connection), or the text descriptions and speaker notes couldn't be written; in that case the export stops rather than download a deck without them, and you can try again or turn them off.
+
+#### After the download
+
+When the export includes AI content, the dialog stays open and shows **Your deck is ready**, with **The story your deck tells** (the storyline in one sentence) and **Make it stronger**: up to five suggestions on what the Strategy is missing for this story, such as interval comments or a believe-or-do statement. Click **Edit and export again** to change the settings and export again, or **Close** to finish. After you close it (or straight after the download, when the export has no AI content), Lodestone offers **Run an ARC Simulation?** to see how your personas would react. Choose **Run Simulation** or **Maybe later**.
+
+The dialog stays open while the deck is being made, even if you switch to another window.
 
 **Google Slides** works the same way and needs a connected Google account.
 

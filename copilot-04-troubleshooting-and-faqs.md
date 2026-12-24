@@ -21,7 +21,7 @@ For anything Copilot cannot undo (like a mistaken creation you want removed), de
 
 ## Copilot isn't finding the right feature when I ask it to act on one.
 
-If your workspace has multiple features with similar names, Copilot may ask for clarification or act on the wrong one. The most reliable way to reference a specific feature is to use its feature key (e.g. FEAT-007) instead of a partial name.
+Copilot searches by the words you use, in any order, and understands keys with or without leading zeros (FEAT-7 finds FEAT-007). If several features could match, it lists them with their keys and asks which one you mean. The most reliable way to reference a specific feature is to use its feature key (e.g. FEAT-007) instead of a partial name.
 
 You can ask Copilot to list features first: "List features with 'auth' in the name" — then use the key from the results in your next instruction.
 
@@ -29,11 +29,11 @@ You can ask Copilot to list features first: "List features with 'auth' in the na
 
 ## Copilot answered my question incorrectly or gave outdated information.
 
-Copilot's answers about Lodestone come from its own knowledge files, which are updated separately from this documentation and can lag behind it. If you receive incorrect information about Lodestone:
+Copilot's answers about Lodestone come from the help pages on docs.lodestone.pm, which Copilot rereads daily. When it answers from a help page, it ends with a link to that page. If you receive incorrect information about Lodestone:
 
 - Try rephrasing the question
-- Check the relevant help documentation directly
-- If the answer seems significantly wrong, it may indicate the knowledge base hasn't been updated yet for a recent feature
+- Open the linked help page and check the details there
+- If a feature changed very recently, Copilot may pick up the updated help page a day later
 
 For questions about your own workspace data (features, roadmaps, etc.), Copilot reads live from your workspace when it acts or looks things up, so that information is current.
 
@@ -41,7 +41,7 @@ For questions about your own workspace data (features, roadmaps, etc.), Copilot 
 
 ## I asked Copilot to do something but it just answered my question instead.
 
-Copilot classifies intent based on your message. If your request reads more like a question than an instruction, it defaults to Chatbot mode.
+Copilot classifies intent based on your message. If your request reads more like a question than an instruction, it defaults to Chatbot mode. A how-to question such as "How do I create a goal?" always gets an explanation rather than the action; Copilot may offer to do it for you.
 
 Try rephrasing as a clear instruction:
 
@@ -61,7 +61,7 @@ Copilot shares a per-user rate limit with the other changes you make in Lodeston
 
 ## I lost my conversation history. What happened?
 
-Conversations are stored in your browser, not on Lodestone's servers. Each one is kept for 24 hours after its last message, and you can keep up to three at a time (one per tab in the panel). Closing a chat's tab deletes it straight away, and logging out clears them all. Conversations aren't tied to a workspace, so switch to a new chat when you change workspace. Once a conversation expires, it is gone — it is not recoverable from the server. Starting a fresh conversation is the only option.
+Conversations are stored in your browser, not on Lodestone's servers, separately for each workspace. When you switch workspace, Copilot shows that workspace's chats; switch back to see the others again. Each one is kept for 24 hours after its last message, and you can keep up to three at a time in each workspace (one per tab in the panel). Closing a chat's tab deletes it straight away, and signing out clears the chats of every workspace. Chats saved before Copilot kept them per workspace were cleared once, because they couldn't be matched to a workspace. Once a conversation expires, it is gone — it is not recoverable from the server. Starting a fresh conversation is the only option.
 
 This is intentional: conversation history is session context, not a permanent record. Use Copilot for in-the-moment tasks, not as a log of past actions.
 
@@ -79,7 +79,32 @@ If you need to act on those objects, use the relevant module directly.
 
 ## Can Copilot take actions in JIRA or other external tools?
 
-No. Copilot operates only within Lodestone. It does not have access to external tools, even if you have integrations connected (JIRA, Gong, Fireflies, etc.). Features created or updated through Copilot are not sent to JIRA, even when the JIRA integration is active. Make those changes in the Backlog if they need to reach JIRA.
+Not directly. Copilot operates within Lodestone and does not use external tools, even if you have integrations connected (JIRA, Gong, Fireflies, etc.).
+
+With JIRA two-way sync (webhooks) turned on, though, Copilot's changes reach JIRA the same way Backlog changes do:
+
+- An item Copilot creates becomes a JIRA issue if its type has **Send new items to Jira** turned on in `Settings > Taxonomy`.
+- Copilot's edits to an item that's linked to a JIRA issue update that issue.
+
+Without webhooks, nothing Copilot does is sent to JIRA. See [Integrations — How-tos & Workflows](./integrations-02-how-tos-and-workflows) for setting up JIRA.
+
+---
+
+## Copilot said it couldn't complete an action.
+
+When an action fails, Copilot first tries another way, for example by looking the item up by name. If it still can't finish, it tells you what failed and gives a request ID. Check the item and your wording, then try again. If the problem continues, send the request ID to support.
+
+---
+
+## I asked Copilot to generate a document, but my existing document didn't change.
+
+Copilot only fills document types that are empty, and never replaces a document that already has content. To refresh an existing document, open it on the feature and regenerate it there (see [Regenerating a Document](./documents-02-how-tos-and-workflows#regenerating-a-document)).
+
+---
+
+## Copilot didn't archive, unlink or rewrite something straight away.
+
+Archiving an item, unlinking it from a parent, and replacing a name, description or notes that already have text are not done straight away, so that nothing you already have is changed by mistake. Everything else, including creating items, changing a status and filling in an empty field, happens immediately.
 
 ---
 

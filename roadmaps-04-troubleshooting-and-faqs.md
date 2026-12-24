@@ -35,7 +35,7 @@ Yes, if you're an Admin or Builder in both workspaces. Use **Copy or move…** i
 
 ### Can I rename a Roadmap after creating it?
 
-Yes. Roadmap names can be edited at any time.
+Yes. Roadmap names can be edited at any time. The new name saves when you pause typing or click away.
 
 ### What's the difference between the export options?
 
@@ -46,13 +46,21 @@ Yes. Roadmap names can be edited at any time.
 - **Markdown (.md)** — a text export of the full hierarchy, for pasting into Notion, Confluence, GitHub, or any Markdown-friendly tool
 - **Export as HTML (shareable link)** — a server-rendered, responsive snapshot published to a `/share/...` URL; no login required to view
 
+### What happened to Make Shareable?
+
+Roadmaps no longer have a **Make Shareable** button. Live share links created with it have stopped working. To share a Roadmap by link, use **Export** > **Export as HTML**; those links are unchanged.
+
 ### Does the PPT or Google Slides export include every level of the hierarchy?
 
 Yes. Every item at every level gets its own slide. The presentation walks through the sunburst step by step, deconstructing the plan from the center outward.
 
 ### Can I add AI-generated content to my export?
 
-Yes. When you export as **PPT** or **Google Slides**, you can optionally enable AI-generated text descriptions per slide and AI-generated speaker notes tuned for internal general, internal executive, or external audiences. All generated content is fully editable in PowerPoint or Google Slides after export.
+Yes. When you export as **PPT** or **Google Slides**, you can optionally enable AI-generated text descriptions per slide and AI-generated speaker notes tuned for **Leadership (internal)**, **Whole team (internal)** or **Customers and partners (external)**. You can also say what you want the audience to believe or do, and the deck builds toward it. All generated content is fully editable in PowerPoint or Google Slides after export.
+
+### Where does the "Make it stronger" list come from?
+
+After an export with AI content, Lodestone looks at what your Roadmap gave the story to work with and lists up to five gaps, such as items without descriptions or no believe-or-do statement. Links open the items it names. If nothing important is missing, it says so.
 
 ### Why aren't the contextual sizing and coloring controls active?
 
@@ -92,6 +100,14 @@ Lodestone shows one of these messages when a drag-and-drop would break the Roadm
 | "Roadmap items can only be nested under items in the same roadmap." | The item you dropped onto belongs to a different Roadmap. Refresh the page and try again. |
 | "This roadmap's hierarchy contains a loop, so items can't be moved until it is repaired." | Some items in this Roadmap were nested beneath their own descendants before Lodestone started blocking this. Contact Lodestone support to have the Roadmap repaired. |
 
+### Nesting or moving an item used to fail with an error
+
+In some workspaces, nesting or moving items near items that had been deleted in the past failed with an error. This is fixed, and you don't need to do anything. If you still see an error, refresh the page and try again, then contact Lodestone support.
+
+### I clicked Cancel when deleting an item
+
+Cancel keeps the item. Only **Confirm** deletes it.
+
 ### A parent item disappeared from my Feature backlog
 
 This is expected behavior, not a bug. When an item has something nested beneath it, it becomes a grouping label and is removed from the backlog. It's now a tag on its children. If you want it back in the backlog, unnest all items beneath it.
@@ -110,7 +126,19 @@ This is correct behavior. Contextual coloring only applies to the outermost ring
 
 ### My AI-generated speaker notes don't match the audience I selected
 
-Double-check the audience setting in the export options before generating. If the notes were generated with the wrong audience, re-export with the correct setting selected. All content is editable in PowerPoint, so you can also adjust the tone manually after export.
+Double-check the audience setting in the export options before generating. If the notes were generated with the wrong audience, click **Edit and export again** (or export again) with the correct setting selected. All content is editable in PowerPoint, so you can also adjust the tone manually after export.
+
+### The export stopped and said it couldn't write the text descriptions and speaker notes
+
+Lodestone stops the export rather than download a deck without the AI text. Click **Export** to try again. If it keeps failing, turn off **Text Descriptions** and **Speaker Notes** to export the deck without them.
+
+### The export dialog disappeared before my deck downloaded
+
+This no longer happens: the dialog stays open if you switch to another window or your browser asks about the download, and the **Run an ARC Simulation?** prompt appears after you close it. If an export still seems stuck, refresh the page and export again.
+
+### Some segments in the sunburst have no label
+
+A segment too narrow to fit its label shows none, so labels don't overlap their neighbours. The item is still in the list beside the sunburst and still gets its own slide in the PPT and Google Slides exports.
 
 ---
 

@@ -60,7 +60,7 @@ ARC includes 12 built-in templates you can start a persona from: CEO, CFO, COO, 
 
 ### Persona Groups
 
-A group is a named set of personas you often simulate together — for example, "Exec team" or "Go-to-market leads". Selecting a group in a simulation runs every persona in it.
+A group is a named set of personas you often simulate together — for example, "Exec team" or "Go-to-market leads". Selecting a group in a simulation runs every persona in it. You can rename a group, change its personas or delete it at any time.
 
 ### Simulations
 
@@ -73,7 +73,7 @@ When several personas raise the same theme, ARC also lists it under **Overlappin
 
 ### Calibration
 
-Calibration tunes a persona's attributes from a real meeting transcript. ARC reads what that person actually said, identifies behavioral signals, and proposes attribute changes with a justification for each. You decide which changes to accept. See *Advanced & Customization* for the full workflow.
+Calibration tunes a persona's attributes from a real meeting transcript. ARC reads what that person actually said, identifies behavioral signals, and proposes attribute changes with a justification for each. You decide which changes to accept. Lodestone keeps a copy of the transcript only when you save a calibration, and you can delete stored transcripts from the persona's **Attributes** tab. See *Advanced & Customization* for the full workflow.
 
 ---
 
@@ -81,8 +81,8 @@ Calibration tunes a persona's attributes from a real meeting transcript. ARC rea
 
 | Tab | What you do there |
 |---|---|
-| **Personas** | Add, edit, and delete personas; create groups; upload transcripts for calibration |
-| **Attributes** | Adjust a persona's eight attribute sliders and review calibration proposals |
+| **Personas** | Add, edit, and delete personas; create, edit, and delete groups; upload transcripts for calibration |
+| **Attributes** | Adjust a persona's eight attribute sliders, review calibration proposals, and delete stored transcripts |
 | **Simulate** | Pick an artifact and the personas or group to run against it |
 | **History** | Reopen past simulations |
 
@@ -100,7 +100,7 @@ Calibration tunes a persona's attributes from a real meeting transcript. ARC rea
 | Bento Grid | The grid's content |
 | Strategy | The strategy and its items |
 
-A Feature only appears in ARC once at least one document has been generated for it. ARC reads the artifact as it is; running a simulation never changes it.
+A Feature only appears in ARC once at least one document has been generated for it. ARC reads the artifact as it is; running a simulation never changes it. Item and release statuses are read as words, such as "Not started", so results quote them the way you see them in Lodestone.
 
 ---
 
@@ -116,7 +116,7 @@ A Feature only appears in ARC once at least one document has been generated for 
 
 ## Who Can Use ARC
 
-All workspace members (Admin and Builder roles) can create and edit personas and groups, run calibration, and run simulations. There are no role restrictions in this module. Personas, groups, and simulation history are shared across the organization.
+All workspace members (Admin and Builder roles) can create, edit and delete personas and groups, run calibration, delete stored transcripts, and run and delete simulations. There are no role restrictions in this module. Personas, groups, and simulation history are shared across the organization.
 
 ---
 

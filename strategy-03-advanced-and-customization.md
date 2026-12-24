@@ -91,6 +91,8 @@ The growth cube is designed to be presented, not just viewed. A few tips for liv
 
 The PPT export captures each interval as a static slide, which works well for async sharing. For live presentations, consider using the in-app view directly.
 
+With AI text on, the exported deck ends on a **Where this takes us** slide. Fill in **What do you want this audience to believe or do?** in the export settings so that closing slide lands on the decision or action you want from the room.
+
 ---
 
 ## Strategy vs Roadmap: When to Use Each

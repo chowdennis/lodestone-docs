@@ -38,7 +38,7 @@ This setting controls whether the export contains one image or multiple slides.
 
 The AI groups your release content into cells by identifying distinct topics and themes. The quality of the grouping depends on how the source content is structured.
 
-**If you're generating from Release Notes**, name each feature clearly and keep one feature to a sentence or short paragraph. The AI reads the note as one block of text, so headings and line breaks don't separate topics on their own.
+**If you're generating from Release Notes**, name each feature clearly and keep one feature to a sentence, a list item or a short paragraph. Line breaks and list items in the note are kept when the AI reads it, so a note with one feature per line or bullet groups well.
 
 **If you're uploading a file**, use a structured format — markdown with clear headings works best. Avoid content that mixes multiple features in one paragraph.
 

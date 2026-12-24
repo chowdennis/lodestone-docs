@@ -22,7 +22,9 @@ Use plain language. You don't need to use special commands.
 - "What's the difference between Actual and Forecast mode in a Release?"
 - "When should I use Top-Down vs Bottom-Up Strategy?"
 
-Copilot draws from the Lodestone knowledge base to answer accurately. If you get an incomplete answer, try rephrasing or asking a follow-up — Copilot maintains the context of your conversation within the session.
+Copilot answers from Lodestone's help pages, the same pages you're reading on docs.lodestone.pm, and ends a how-to answer with a link to the page it used (up to two pages). If you get an incomplete answer, try rephrasing or asking a follow-up — Copilot maintains the context of your conversation within the session.
+
+Asking how to do something doesn't make Copilot do it. "How do I create a goal?" gets an explanation of the steps, and Copilot may offer to do it for you. To have Copilot act, phrase it as an instruction (see below).
 
 ---
 
@@ -53,25 +55,37 @@ Copilot creates the feature in your backlog and confirms its name and key. It's 
 
 ### Finding Features
 > "Show me all In Progress features"  
-> "List features with 'auth' in the name"
+> "List features with 'auth' in the name"  
+> "List features tagged mobile"
+
+Copilot searches by the words you use, in any order, and lists the best matches first. Keys work with or without leading zeros: FEAT-3 finds FEAT-003. Tags match in any capitalization.
 
 ### Updating a Feature
 > "Set the SSO feature to Completed"  
 > "Update the description of FEAT-007 to say it handles OAuth 2.0 flows"
 
+Status changes, and filling in a description or notes that are empty, happen straight away. Replacing a name, description or notes that already have text is not done straight away (see [Agentic Mode](./copilot-01-overview-and-concepts#agentic-mode)).
+
 ### Adding a Feature to a Roadmap
 > "Add the SSO feature to the Q3 roadmap"
 
-If Copilot needs to find the right feature or roadmap, it will search your workspace automatically. If several items match (for example, two features with similar names), it may list them, ask which one you mean, or pick one. Use the full name or the key to be sure.
+If Copilot needs to find the right feature or roadmap, it will search your workspace automatically. If several items match (for example, two features with similar names), it lists them with their keys and asks which one you mean before changing anything.
 
-Asking twice adds the feature to the roadmap twice.
+If the feature is already on the roadmap, Copilot tells you so instead of adding it a second time.
+
+### Adding a Feature to a Release
+> "Add FEAT-012 to the v2.1 release"
+
+Copilot finds the feature and the release and adds the feature to the release plan. If the feature is already in that release, Copilot tells you so instead of adding it again. Open the release board to move it where you want it.
 
 ### Generating Documents for a Feature
 > "Generate a PRD for the SSO feature"  
 > "Create user stories for FEAT-012"  
 > "Write an Opportunity Canvas for the mobile app feature"
 
-Copilot finds the feature and writes the document, which then appears on the feature's detail page. The feature needs a description first, and generating replaces any existing document of the same type.
+Copilot finds the feature and writes the document, which then appears in the feature's Documents. The feature needs a description first.
+
+Copilot only fills document types that are empty. It never replaces a document that already has content: if you ask for one that exists, Copilot leaves it as it is. To refresh an existing document, regenerate it yourself (see [Regenerating a Document](./documents-02-how-tos-and-workflows#regenerating-a-document)).
 
 ### Creating Roadmaps, Releases, and Strategies
 > "Create a roadmap called 2027 Vision"  
@@ -95,7 +109,7 @@ Copilot can list, create, and update Goals. The downstream query ("What's connec
 > "Add EPIC-004 as a parent of FEAT-007"  
 > "Remove GOAL-001 as a parent of FEAT-005"
 
-Copilot can add and remove parent/child relationships between objects. It accepts keys exactly as they appear in Lodestone (like FEAT-012 or GOAL-002) and finds the object for you. It will confirm whether the relationship was added or removed and describe the resulting hierarchy.
+Copilot can add and remove parent/child relationships between objects. It accepts keys as they appear in Lodestone (like FEAT-012 or GOAL-002), or without the leading zeros (FEAT-12), and finds the object for you. Adding a parent happens straight away, and Copilot describes the resulting hierarchy. Removing a parent is not done straight away (see [Agentic Mode](./copilot-01-overview-and-concepts#agentic-mode)).
 
 ### Archiving and Restoring Objects
 
@@ -103,7 +117,7 @@ Copilot can add and remove parent/child relationships between objects. It accept
 > "Archive FEAT-033"  
 > "Restore FEAT-042"
 
-Archiving hides an object from the active Backlog without deleting it. The object is preserved and can be restored at any time. Copilot will confirm whether the operation changed the object's state.
+Archiving hides an object from the active Backlog, roadmaps and releases without deleting it. The object is preserved and can be restored at any time. Restoring happens straight away. Archiving is not done straight away (see [Agentic Mode](./copilot-01-overview-and-concepts#agentic-mode)).
 
 Copilot can't delete objects. If you ask it to delete something, it may offer to archive it instead; delete it yourself from the Backlog if you need to.
 
@@ -136,7 +150,7 @@ Each follow-up builds on the conversation so far, so you don't need to name the 
 
 ## What Happens When Copilot Isn't Sure
 
-If Copilot can't find the object you mean, it says so. If several objects match, it may list them, ask which one you mean, or pick one. If it can't complete an action due to a permission issue or missing data, it will tell you what's needed.
+If Copilot can't find the object you mean, it says so. If several objects match, it lists them with their keys and asks which one you mean. If an action fails, Copilot tries another way (for example, looking the item up by name) or tells you what failed, with a request ID you can give support. If it can't complete an action due to a permission issue or missing data, it will tell you what's needed.
 
 If the response doesn't seem right, try being more specific — including a feature key (like FEAT-007) or a full name is more reliable than a partial name when multiple similar items exist.
 

@@ -17,11 +17,13 @@ Any workspace member can create a Feature Auction. The creation flow has five st
    - **Start Date and Time** (required)
    - **End Date and Time** (required)
 
+   Start and end default to now and 24 hours from now. The times you pick are read in your own time zone.
+
 ![Step 1 of the Create Feature Auction wizard with the auction name Fernhill H1 priorities, a description, start and end times and a duration of 1 day.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-02-v1.png)
 
 ### Step 2: Select Features
 
-4. Tick the items you want to include. The list shows every backlog item that isn't Completed or Archived — including themes and goals — so tick only the Features you want buyers to spend on.
+4. Tick the Features you want to include. The list shows open Feature-type items from the Backlog (anything that isn't Completed or Archived). Goals, themes and other item types aren't listed. Only the Features you tick go into the auction.
 
 ![Step 2, Select Features for Auction, with Policy rules engine, Mileage tracking with GPS and Corporate card transaction matching ticked.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-03-v1.png)
 
@@ -29,7 +31,9 @@ Any workspace member can create a Feature Auction. The creation flow has five st
 
 ### Step 3: Set Pricing
 
-5. Type a price for each Feature. Prices represent relative weight — a higher-priced Feature costs buyers more of their budget to prioritize. To help you decide, the **Value/Effort** and **RICE** switch shows those scores next to each price; prices aren't set for you.
+5. Type a price for each Feature. Prices represent relative weight — a higher-priced Feature costs buyers more of their budget to prioritize. To help you decide, the **Value/Effort** and **RICE** switch shows those scores next to each price; prices aren't set for you. A score that hasn't been set yet shows as "—", with a line above the table saying you can add Value, Effort and RICE scores in the Backlog. A score of 0 shows as 0.
+
+If you untick a Feature on the Features step after pricing it, it's left out of the auction, the totals and the Review step. Tick it again and its price comes back.
 
 ![Step 3, setting a price for each of six features beside its value and effort, with a total of 450 dollars.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-04-v1.png)
 
@@ -46,8 +50,8 @@ There are no fixed rules for pricing. A common approach is to price Features pro
 
 ### Step 5: Review and Create
 
-8. Review all details — Features, prices, buyers, and wallet amounts.
-9. Click **Create Auction**. Invitation emails go to all buyers straight away.
+8. Review all details — Features, prices, buyers, and wallet amounts. A line above the button says how many buyers will be emailed an invitation, and when.
+9. Click **Create Auction**. Each buyer gets one invitation: straight away if the auction starts now, or at the start time if it starts later.
 
 ![Step 5, Review Auction, listing the name, dates, six priced features and three buyers before the auction is created.](https://docs-media.lodestone.pm/feature-auctions/feature-auctions-11-v1.png)
 
@@ -57,17 +61,31 @@ There are no fixed rules for pricing. A common approach is to price Features pro
 
 Once an auction is running, you manage it from the Auctioneer Dashboard.
 
+You can also manage a running auction from the Buy-A-Feature list: open the ⋮ menu on its row and choose **Manage Auction**. That window has the same **Update End Time**, **End Now** and **Cancel Auction** actions.
+
+Each of these actions, and **Add Buyer(s)**, asks you to confirm first. The confirmation says who will be emailed.
+
 ### Monitoring participation
 
 The dashboard shows live results per Feature — **# Purchased** and **Total $** — and a **Buyer Participation** list showing who has submitted purchases and who hasn't responded. Use **Refresh Data** to pull the latest numbers, and **Sort by Quantity** or **Sort by $ Spent** to rank the Features.
 
 ### Extending or shortening the auction
 
-Click **Update Auction End Time** on the dashboard. Choose a new end date and time and click **Update End Time**, or click **End Now** to close the auction straight away. Both email every buyer, and neither asks for confirmation.
+Click **Update Auction End Time** on the dashboard. Choose a new end date and time (read in your own time zone) and click **Update End Time**. The confirmation shows the new time and says how many buyers will be emailed it. Click **Update and email buyers**.
 
-### Stopping an auction early
+### Ending an auction now
 
-There's no cancel option. To stop an auction early, use **End Now** (see above), then create a new auction if you need different settings.
+In the same window, click **End Now**, then **End and email buyers**. Buyers can't change their purchases after this. Each buyer is emailed that the auction has ended, with a list of their own purchases, and the results are emailed to you and to the auction's creator. Reminders that hadn't gone out yet are skipped.
+
+### Cancelling an auction
+
+Click **Cancel Auction** on the dashboard (or in **Manage Auction**), then **Cancel auction** to confirm, or **Keep auction** to leave it running. Cancelling ends the auction at once, and it can't be restarted. Buyers are emailed that it was cancelled, no results email is sent, and no further reminders go out. The auction shows as **Cancelled** in the list, and buyers who open their link see that it was cancelled.
+
+Use Cancel when the auction shouldn't count, for example if you picked the wrong Features. Use End Now when you want to keep the results so far.
+
+### Adding buyers
+
+Click **Add Buyer** on the dashboard, enter each new buyer's email and wallet, and click **Add Buyer(s)**. The confirmation says when they'll be invited: straight away if the auction is running, or when it starts if it hasn't started yet. Click **Add and invite**. An address that's already a buyer in the auction is refused. **Add Buyer** and **Update Auction End Time** are hidden once an auction has ended or been cancelled.
 
 ### If a buyer can't find their invitation
 
@@ -91,6 +109,8 @@ Buyers only see their own activity — they cannot see other buyers' purchases o
 
 Buyers may also receive reminder emails before the auction closes: a day before the end for auctions longer than a day, a week before for auctions longer than a week, and reminders to buyers who still have a good part of their wallet left.
 
+When the auction ends, on schedule or with **End Now**, each buyer is emailed that it has ended, with a list of their own purchases. Times in auction emails include the time zone. They use your workspace time zone. That's set the first time someone saves **Intelligence Settings** in Competitive Intel (it takes the time zone of their browser); until then, emails use UTC.
+
 <video src="https://docs-media.lodestone.pm/feature-auctions/feature-auctions-06-v1.mp4" poster="https://docs-media.lodestone.pm/feature-auctions/feature-auctions-06-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="A buyer types a quantity of 1 for two features, bringing Current Spend to 200 dollars, and moves to Submit Purchases."></video>
 
 ---
@@ -101,7 +121,7 @@ When the auction ends, results are available in the Auctioneer Dashboard. Result
 - **Total dollars spent** — reflects how much overall budget was directed toward each Feature
 - **Quantity purchased** — the total number bought across all buyers (a buyer can buy more than one of the same Feature)
 
-Lodestone doesn't email you the results when the auction ends on schedule — open the dashboard to see them.
+When the auction ends, on schedule or with **End Now**, the auction's creator is emailed the results, with a link to the Auctioneer Dashboard. If you click **End Now** on someone else's auction, you get the results email too. A cancelled auction sends no results email.
 
 Buyers never see the results; in Lodestone, any Admin or Builder can open the dashboard. To share them with buyers or other stakeholders, click **Export CSV** and distribute the file yourself.
 

@@ -25,6 +25,7 @@ A few possible causes:
 - **Verify the email addresses.** Typos in the recipient list result in silent delivery failures — the package status shows as sent, but the address doesn't receive it. Lodestone doesn't show a package's addresses after it's created, so if you suspect a typo, cancel the package and create it again.
 - **Check whether the package was paused.** A paused package does not send. Resume it; if its send time has already passed, it sends straight away. If Lodestone paused it, the reason shows under the package name.
 - **One-time package already sent.** A package with **Sent** status has delivered and will not send again. Create a new package for the next communication.
+- **Only some recipients got it.** If the email can't be sent to one address, Lodestone still sends it to the others. The Comms Package Center doesn't show which addresses failed, so check the address with the person who's missing it.
 
 ---
 
@@ -52,7 +53,21 @@ Packages cannot be edited after creation. If you need to change the artifact lis
 
 ## The package status shows Scheduled but it hasn't sent yet
 
-A Scheduled package is waiting for its send time, which is read in UTC. Sends normally go out within a minute or two of that time. If a send fails, Lodestone pauses the package and shows the reason under its name. If the send was long overdue, it shows **Missed** with **Send now** and **Skip**. If none of these explains it, contact support.
+A Scheduled package is waiting for its send time. The time you typed is read in your own time zone, and the **Next run** column shows it in yours. Sends normally go out within a minute or two of that time. If a send fails, Lodestone pauses the package and shows the reason under its name. If the send was long overdue, it shows **Missed** with **Send now** and **Skip**. If none of these explains it, contact support.
+
+---
+
+## The Resume, Send now, Skip or Cancel button is greyed out
+
+Only the person who created a package, or an Admin, can resume, send, skip or cancel it. On anyone else's package these buttons are disabled, and a note under them names the creator, for example "Only Pat (who created it) or an Admin can do this." Ask the creator or an Admin. Anyone can still **Pause** the package.
+
+If the creator has left your workspace, an Admin can act on their packages.
+
+---
+
+## My immediate send failed and the package shows Paused
+
+If a package set to send straight away couldn't reach any recipient, Lodestone keeps it as **Paused** with the reason under its name, starting "Send failed:". Click **Resume** to try the send again, or **Cancel** to stop it. Resuming asks you to confirm and says it will send straight away.
 
 ---
 

@@ -23,8 +23,9 @@ Every row in the Dashboard is a link. Clicking an item takes you to it, or to it
 - A Roadmap row → that Roadmap
 - A Document row (PRD, User Stories, and so on) → that Document's tab on its Feature
 - A Release Board or Release Notes row → the Release board
-- An Export row → the source Roadmap, or the Strategies list for a Strategy
-- A Strategy row → the Strategies list
+- An Export row → the source Roadmap or Strategy
+- A Strategy row → that Strategy
+- A Bento Grid row → that Bento Grid
 - An Extract or Competitive Intelligence row → that module's list
 
 <video src="https://docs-media.lodestone.pm/dashboard/dashboard-05-v1.mp4" poster="https://docs-media.lodestone.pm/dashboard/dashboard-05-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="The Fernhill 5.2 item in the Executing Plans column is clicked and its release board opens."></video>

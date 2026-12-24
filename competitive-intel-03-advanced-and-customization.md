@@ -5,7 +5,7 @@
 
 ## Choosing Your Report Frequency
 
-Lodestone supports two automatic report frequencies: **Weekly** and **Every 2 weeks** (biweekly).
+Lodestone supports two automatic report frequencies: **Weekly** and **Every 2 weeks** (biweekly). Choose **Off (no scheduled reports)** if you'd rather generate reports only when you need them.
 
 | Frequency | Best for |
 |---|---|

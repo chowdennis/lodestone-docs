@@ -53,11 +53,19 @@ Yes. Release Notes can be regenerated at any time. However, regenerating overwri
 
 ### Can a single Release have Release Notes for different audiences?
 
-Yes. Create a separate set for each audience with **+ New Release** in the Release Notes section. Regenerating overwrites only the set you're generating.
+Yes. Create a separate note for each audience with **+ New release note** in the Release notes section, and set each note's **Internal / External** switch. Each note remembers its audience. Regenerating overwrites only the note you're generating.
 
 ### What happens to Features when I archive a Release?
 
 Nothing. Features are unaffected by archiving — they remain in the backlog and any other Releases they belong to. Archiving only removes the Release from your active list.
+
+### Can I unarchive a Release?
+
+Yes. Click **Show Archived** on the Release Boards list, open the ⋮ menu on the Release's row and choose **Unarchive**.
+
+### How do I remove a release note?
+
+Open the ⋮ menu next to the note's name and choose **Remove**, then confirm. Removing deletes the note's text and item selections, and can't be undone.
 
 ### Can I copy or move a Release to another workspace?
 
@@ -81,15 +89,15 @@ This is expected. Forecast moves aren't saved: they reset when you switch back t
 
 ### The Release Notes don't reflect the audience I selected
 
-Regenerating with the correct audience setting selected should fix this. Double-check the audience toggle before generating — Internal and External produce meaningfully different language and framing.
+Each release note has its own **Internal / External** switch, next to the note's name. Check the switch for the note you're generating, then regenerate. Internal and External produce meaningfully different language and framing. Notes created before each note had its own audience start as Internal, so check older notes you meant for customers.
 
 ### I can't find a Release I previously created
 
-Check whether the Release has been archived: click **Show Archived** at the top of the Release Boards list. It may also have been moved to another workspace with **Copy or move…**.
+Check whether the Release has been archived: click **Show Archived** at the top of the Release Boards list, and use **Unarchive** in its ⋮ menu to bring it back. It may also have been moved to another workspace with **Copy or move…**.
 
 ### The Release board is showing outdated status for Features synced from JIRA
 
-Check your JIRA setup in Settings > Integrations. If webhooks are on, check that they're still active. Otherwise select **Sync** on the JIRA card (the **Automatic Sync** setting doesn't currently run on a schedule).
+Check your JIRA setup in Settings > Integrations. If webhooks are on, check that they're still active. If you use **Automatic Sync**, check that it's turned on and saved, and look at when the last sync ran: it pulls changes from JIRA every 1 to 24 hours or every 7 days, depending on the interval you chose, so recent JIRA changes appear after the next run. Select **Sync** on the JIRA card to bring changes in straight away.
 
 ---
 

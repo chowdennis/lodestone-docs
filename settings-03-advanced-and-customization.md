@@ -94,13 +94,15 @@ Unless someone specifically needs to change org-level settings or connect and co
 Admins can change the Organization Description, reassign roles, and archive the organization. Limit Admin access to people who actively manage the workspace — typically the PM lead, product ops, or whoever owns the Lodestone setup.
 
 ### Always maintain a backup Admin
-Lodestone doesn't stop the last Admin from being removed or demoted, so make sure more than one person holds the Admin role. If the sole Admin leaves the company or loses access, you'll want a backup who can manage the workspace.
+Lodestone won't let the only Admin be removed or changed to Builder, but that doesn't help if the sole Admin leaves the company or loses access to their account. Make sure more than one person holds the Admin role, so there's always a backup who can manage the workspace.
 
 ---
 
 ## Financial Forecast Defaults
 
-The Financial Forecast module has a set of org-level defaults for the workspace. Set them in Settings > Modules, on the **Financial Forecast** sub-tab, then click **Save settings**.
+*Admin only.*
+
+The Financial Forecast module has a set of org-level defaults for the workspace. Set them in Settings > Modules, on the **Financial Forecast** sub-tab, then click **Save settings**. Builders can see the defaults, but the form is read-only for them and shows "Only Admin users may change these settings".
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -110,6 +112,8 @@ The Financial Forecast module has a set of org-level defaults for the workspace.
 | Default project launch | Current year, month 1 | The month and year that month 1 stands for in the yearly summaries |
 
 A new discount rate applies only to models created afterwards. The other three settings apply to every model straight away. Models can't override them.
+
+Lodestone checks the values before saving: the discount rate must be from 0 to 100, the labor rate 0 or more, and the months and years valid. If a value is out of range, nothing is saved and a message says what to fix.
 
 <img src="https://docs-media.lodestone.pm/settings/settings-10-v1.png" alt="Settings, Modules, Financial Forecast: Financial Forecast Defaults with a default discount rate of 12%, a blended engineering labor rate of 15000 dollars a month, fiscal year start January, default project launch January 2026, and the Save settings button." width="570" height="586">
 
@@ -128,6 +132,7 @@ A quick reference for understanding the ripple effects of Settings changes:
 | Evaluation Framework changed | Feature backlog display, Feature Detail pages |
 | Strategy Default changed | The approach every new Strategy uses |
 | Integration connected / disconnected | Extracts (transcript integrations, Zendesk, Freshdesk), Feature sync (JIRA, Asana), Discovery (Amplitude, PostHog) |
+| **Send new items to Jira** switched on or off for a type (Taxonomy) | Whether new items of that type become JIRA issues while JIRA two-way sync is on |
 
 ---
 

@@ -7,7 +7,7 @@
 
 Copilot automatically decides whether to treat your message as a question (Chatbot mode) or an action request (Agentic mode). You never need to switch modes manually.
 
-An AI check reads your message and the last few messages before it, and decides whether answering needs your workspace data or an action (Agentic mode) or is a general question (Chatbot mode). A message that mentions goals together with a word like create, add, change, update, list or show is always treated as a goal action, even when it's phrased as a question.
+An AI check reads your message and the last few messages before it, and decides whether answering needs your workspace data or an action (Agentic mode) or is a general question (Chatbot mode). A question about how to do something ("How do I create a goal?") is treated as a question even when it names an action, so Copilot explains rather than acts.
 
 If a message is ambiguous, Copilot defaults to Chatbot mode and responds conversationally. You can always rephrase as an instruction if you wanted an action.
 
@@ -29,7 +29,7 @@ To keep Copilot on track during complex multi-step tasks, complete one logical s
 
 ## Giving Copilot Enough Context
 
-Agentic mode is most reliable when your workspace objects have clear, descriptive names. If you have three features with similar names, Copilot may ask you to confirm which one you mean. Using the feature key (e.g. FEAT-012) is always unambiguous.
+Agentic mode is most reliable when your workspace objects have clear, descriptive names. If you have three features with similar names, Copilot may ask you to confirm which one you mean. Using the feature key (e.g. FEAT-012, or FEAT-12 without the leading zero) is always unambiguous.
 
 **More reliable:**
 > "Update FEAT-012 to Completed"  
@@ -80,7 +80,9 @@ Copilot works best as an accelerator for tasks you'd otherwise do manually. Comm
 
 **Roadmap assembly:** Create a new Roadmap and add multiple features to it in a single conversation, then open the Roadmap to review and organize the hierarchy visually.
 
-**Document generation in bulk:** Rather than opening each feature detail page to generate documents, ask Copilot to generate them for specific features by name or key.
+**Document generation in bulk:** Rather than opening each feature detail page to generate documents, ask Copilot to generate them for specific features by name or key. Copilot fills only the document types that are still empty, so it's safe to ask for a set of documents on features that already have some of them.
+
+**Release planning:** Ask Copilot to add features to a release ("Add FEAT-012 and FEAT-015 to v2.1"), then open the release board to arrange them.
 
 ---
 

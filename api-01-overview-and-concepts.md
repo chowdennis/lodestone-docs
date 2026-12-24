@@ -10,15 +10,17 @@ The versioned API base is `https://app.lodestone.pm/api/v1/`. Its live OpenAPI d
 Authorization: Bearer lsk_…
 ```
 
-The API organization is determined by the key; do not supply an `organizationId` query parameter or body field. Keys created in the app get every scope your role allows, so treat them as powerful. Keys are shown once when created and can be revoked from the **API Key** card in **Settings > Integrations**.
+The API organization is determined by the key; do not supply an `organizationId` query parameter or body field. Only Admins can create API keys. Keys created in the app get every scope your role allows, so treat them as powerful. Keys are shown once when created. Each active key has its own **API Key** card in **Settings > Integrations**, where you can revoke it after confirming. You can create a new key while the old one still works, so rotating a key needs no downtime.
 
-A key can never do more than the person who created it. Lodestone checks the creator's current role in the organization on every request: a key created by a Builder cannot hold scopes Builders lack (such as `settings:write`), a key loses those scopes if its creator is changed from Admin to Builder, and a key stops working entirely if its creator is removed from the organization. The same rule applies to MCP access.
+A key can never do more than the person who created it. Lodestone checks the creator's current role in the organization on every request: a key that belongs to a Builder (such as the **MCP (OAuth)** key added when a Builder connects an MCP client) cannot hold scopes Builders lack (such as `settings:write`), a key loses those scopes if its creator is changed from Admin to Builder, and a key stops working entirely if its creator is removed from the organization. The same rule applies to MCP access.
 
 ## MCP
 
 Connect an MCP-compatible client using the MCP Server URL shown in **Settings > Integrations > API & MCP** (currently `https://app.lodestone.pm/mcp`). MCP uses the Lodestone OAuth sign-in flow and acts in the authenticated user's selected organization. It does not use a copied API key as its client credential. Connecting an MCP client adds a key named **MCP (OAuth)** in Settings > Integrations. Revoking that key disconnects the client. In your first MCP session, call `list_organizations` and then `set_active_organization` before organization-specific work. Lodestone remembers the active organization across sessions, so later sessions continue in the same organization until you choose another one.
 
 MCP tools are internal services that call Lodestone APIs with the user's identity and organization context. MCP exposes a curated set of AI-oriented actions, while API keys provide a narrower, explicit integration contract. Tool and endpoint availability can differ by design. For example, MCP includes Discovery tools that the REST API and the in-app Copilot don't offer (in the app, use **Regenerate Trends** and **Regenerate Synthesis** in Discovery): `regenerate_discovery_trends` rebuilds Discovery trends from your ungrouped Extracts (it needs at least three Extracts), and `regenerate_synthesis` generates a new Discovery Synthesis, optionally focused on a topic you name.
+
+MCP also has tools for working with Extracts and Quotes, Comms packages, release boards and roadmaps, documents and release notes, ARC, Financial Forecasts and Discovery opportunities. See [Work with modules from an MCP client](./api-02-how-tos-and-workflows#work-with-modules-from-an-mcp-client). MCP can't permanently delete Extracts or Quotes, and PowerPoint exports aren't available to external AI clients; use the Lodestone app for both.
 
 ![Diagram of how a script with an API key, or an AI assistant after signing in, reaches workspace data through the Lodestone API.](https://docs-media.lodestone.pm/api/api-01-v1.png)
 

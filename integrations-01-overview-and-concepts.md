@@ -44,7 +44,7 @@ Integrations move data in two directions:
 
 ### Out of Lodestone
 - Backlog items → JIRA issues or Asana tasks, when you select **Push to JIRA** or **Push to Asana** (or **Sync to JIRA** for every item)
-- With JIRA webhooks turned on, new and edited Backlog items go to JIRA automatically
+- With JIRA webhooks turned on, new items go to JIRA automatically if their type has **Send new items to Jira** on in Settings > Taxonomy, and edits to linked items update their JIRA issues. This applies whether the item is created or edited in the Backlog, by Copilot, or through the API or MCP
 - In the future: User Stories exported to JIRA
 
 The goal is to remove double-entry while keeping product intent and context centralized in Lodestone.
@@ -73,7 +73,7 @@ Lodestone currently supports these live integrations:
 
 Fireflies, Gong, Fathom, Granola, tl;dv, Zendesk, and Freshdesk are discovery integrations — they bring signal in. Salesforce is a CRM integration — it connects your Salesforce org. JIRA and Asana are delivery integrations — they keep Backlog item and status data in sync with your engineering workflow. The Lodestone API & MCP enables external tools, automation, and AI assistants (including custom Claude and ChatGPT configurations) to read and write Lodestone data.
 
-All five transcript integrations support **automatic sync**. It's off until you turn on **Auto Sync** in the integration's settings. Lodestone then pulls new transcripts and meeting notes on a schedule (every 12 hours, 24 hours, or 7 days). Without it, import transcripts from the Extracts page.
+All five transcript integrations support **automatic sync**. It's off until you turn on **Auto Sync** in the integration's settings. Lodestone then pulls new transcripts and meeting notes on a schedule (every 12 hours, 24 hours, or 7 days). Without it, select **Sync** on the integration's card in Settings > Integrations, or import transcripts from the Extracts page.
 
 ![The Add Integration dialog listing JIRA and Asana, five transcript tools, PostHog and Amplitude, Salesforce, Zendesk and Freshdesk, and API and MCP.](https://docs-media.lodestone.pm/integrations/integrations-06-v1.png)
 
@@ -84,7 +84,9 @@ In addition to transcript ingestion, the Gong integration enriches extracted fea
 
 ## Who Can Manage Integrations
 
-Only Admins can connect, configure, and disconnect integrations. Builders can see which integrations are connected and their status, but integration settings appear greyed out with an Admin-required notice. Integration settings are found in Settings > Integrations.
+Only Admins can connect, configure, and disconnect integrations. Builders can open the Integrations tab and see which integrations are connected and their status, but integration settings appear greyed out with an Admin-required notice. Integration settings are found in Settings > Integrations.
+
+Lodestone asks you to confirm before it disconnects any integration. Data already imported into Lodestone stays.
 
 ---
 

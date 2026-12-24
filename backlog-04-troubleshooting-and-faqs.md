@@ -21,7 +21,7 @@ Yes. Status is a single value on the Feature itself. When you move a Feature car
 
 Features represent product intent — the idea, the context, and the narrative around something your team might build. JIRA tickets represent delivery tasks — the implementation work that developers pick up and execute.
 
-The two can be synced via the JIRA integration, so a Feature in Lodestone is linked to one JIRA issue, created with the default issue type you choose (for example Epic, Story or Task). But they serve different purposes. Lodestone is for planning and communication; JIRA is for execution.
+The two can be synced via the JIRA integration, so a Feature in Lodestone is linked to one JIRA issue, created with the default issue type you choose (for example Epic, Story or Task). With JIRA two-way sync on, new items become JIRA issues only if their type is set to **Send new items to Jira** in Settings > Taxonomy (Admins can change this; Builders can see it). But they serve different purposes. Lodestone is for planning and communication; JIRA is for execution.
 
 ### Why did my Feature disappear from the Backlog after I added it to a Roadmap?
 
@@ -51,6 +51,18 @@ Yes. Deleting a Feature is permanent — it is removed from any Roadmaps, Releas
 ### What's the difference between archiving a Feature and deleting it?
 
 Archive is reversible: the Feature is hidden from the active Backlog but preserved with all its data. You can restore it at any time. Delete is permanent: the Feature and all its associated Documents are removed from the platform with no recovery path. Archive is the safer choice whenever you're uncertain.
+
+### How do I delete several items at once?
+
+Tick the checkbox on each item, click **Delete** in the toolbar, then confirm. The items, their documents and their links to other items are deleted permanently.
+
+### How do I compare the forecasts of several items?
+
+Select two or more items that have a Financial Forecast and click **Compare forecasts**. Items without a forecast are left out. See [Financial Forecast: How-tos & Workflows](./financial-forecast-02-how-tos-and-workflows).
+
+### What's the difference between a blank quote revenue and $0?
+
+Blank means the revenue isn't known. $0 means the customer's revenue is zero, and it's shown as **$0**.
 
 ### Can I create a custom evaluation framework?
 
@@ -97,10 +109,14 @@ A few things to check:
 
 - Make sure you're in the Backlog (not a specific Roadmap or Release view).
 - Check if a filter is active — an active status, tag, or type filter might be hiding the Feature.
-- Check whether it's Completed. The Backlog hides Completed and Archived items by default. To see them, click **Filter**, choose **Status**, and pick **Completed** (or **Archived**). While a status filter is on, the Backlog shows only the statuses you've picked, so pick the others too if you want everything. If your team has renamed or added status stages, the hidden one is the last stage in your list.
+- Check whether it's Completed. The Backlog hides Completed and Archived items by default. To see them, click **Filter**, choose **Status**, and pick **Completed** (or **Archived**). While a status filter is on, the Backlog shows only the statuses you've picked, so pick the others too if you want everything. If your team has renamed or added status stages, the hidden one is the last stage in your list. The **Showing X of Y features** count below the table counts only the items your filter shows, and changing the status filter takes you back to the first page.
 - If you created the Feature from a Roadmap and it's already been made a parent item, it won't appear in the Backlog. Check the Roadmap to find it.
 
 <video src="https://docs-media.lodestone.pm/backlog/backlog-23-v1.mp4" poster="https://docs-media.lodestone.pm/backlog/backlog-23-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="'receipt' is typed into the Backlog's search box and the list narrows to the ten features that match."></video>
+
+### I don't see a Compare forecasts button
+
+It appears only when at least two of the items you've selected have a Financial Forecast. Open an item's **Financial Forecast** tab to check whether it has one.
 
 ### A Feature's status isn't updating when I change it in a Release
 

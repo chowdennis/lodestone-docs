@@ -21,7 +21,7 @@ Competitors can be added manually or suggested by AI.
 If you're not sure who your main competitors are, or want to make sure you haven't missed anyone:
 
 1. Open **Discovery > Competitive Intel**.
-2. Click **Suggest**. The button is available once an industry description has been saved in **Intelligence Settings**. Saving the settings also turns on automatic reports (see *Configuring the Report Schedule*).
+2. Click **Suggest**. The button is available once an industry description has been saved in **Intelligence Settings**. Saving the settings also turns on automatic reports, unless you set **Report frequency** to **Off** (see *Configuring the Report Schedule*).
 3. Lodestone uses your industry description to generate a list of likely competitors.
 4. Review the suggestions. Select the ones you want to track.
 5. Click **Add Selected**. The selected competitors are added to your list.
@@ -34,11 +34,11 @@ If you're not sure who your main competitors are, or want to make sure you haven
 
 1. Open **Discovery > Competitive Intel**.
 2. Find the competitor you want to remove in the competitor list.
-3. Click the delete icon next to their name. The competitor is removed at once, with no confirmation.
+3. Click the delete icon next to their name. A confirmation says the competitor will no longer be tracked or included in new reports. Click **Remove competitor**.
 
 Removing a competitor does not delete any previously generated reports. Existing reports remain accessible; future reports will simply not include the removed competitor.
 
-To delete a report, click the delete icon on its row in the reports list. It's deleted at once, with no confirmation, and can't be restored.
+To delete a report, click the delete icon on its row in the reports list, then **Delete report** to confirm. The report is deleted for everyone in the workspace and can't be restored.
 
 ---
 
@@ -53,9 +53,10 @@ Click **Copy or move** on the competitor's row. You need the Admin or Builder ro
 You can generate a report at any time, regardless of your automatic schedule.
 
 1. Open **Discovery > Competitive Intel**.
-2. Click **Generate Report**.
-3. A **Generate Report** window shows while the AI writes the report. Once started, generation can't be stopped.
-4. When it's done, the report appears at the top of your reports list with a **Completed** status and can be opened.
+2. Next to **Generate Report**, leave **Email me when it's ready** ticked to get an email when the report is done, or untick it to skip the email. It's ticked by default.
+3. Click **Generate Report**.
+4. A **Generate Report** window shows while the AI writes the report. Once started, generation can't be stopped.
+5. When it's done, the report appears at the top of your reports list with a **Completed** status and can be opened.
 
 > **Note:** Report generation requires at least one competitor to be in your list. If the competitor list is empty, the Generate Report button is disabled.
 
@@ -76,7 +77,16 @@ Above the reports list, a row of filter chips shows **All** plus the name of eve
 
 ### Getting notified when a report is ready
 
-When a report finishes, Lodestone sends a "report ready" email titled "Your Competitive Intelligence Report is ready" with a **View Report** link. This happens for both manual and scheduled reports. The email goes to whoever clicked **Generate Report** (for scheduled reports, whoever last changed the schedule), plus any members ticked under **Also send to** in **Intelligence Settings**. If you're on that list, a **Remove me from report emails** button appears at the top of Competitive Intel. New reports also appear at the top of the reports list.
+When a report finishes, Lodestone sends a "report ready" email titled "Your Competitive Intelligence Report is ready" with a **View Report** link. This happens for both manual and scheduled reports. The email goes to whoever clicked **Generate Report**, unless they unticked **Email me when it's ready**, plus any members ticked under **Also send to** in **Intelligence Settings**. Scheduled reports go to whoever last changed the schedule, plus the **Also send to** list; if nobody else is set to receive them, they go to the workspace's Admins. New reports also appear at the top of the reports list.
+
+Each email ends with why you received it and how to stop:
+
+| Why you got it | How to stop |
+|---|---|
+| You generated the report | Untick **Email me when it's ready** next time |
+| You're on the **Also send to** list | Click **Remove me from report emails** at the top of Competitive Intel |
+| You last changed the report schedule | Scheduled reports follow whoever changes the schedule next; set **Report frequency** to **Off** to stop them for everyone |
+| You're an Admin and nobody else is set to receive scheduled reports | Add members under **Also send to**, or set **Report frequency** to **Off** |
 
 ---
 
@@ -109,16 +119,16 @@ Extracts sourced from a competitive intelligence report carry an **Intel Report*
 
 1. Open **Discovery > Competitive Intel**.
 2. Click **Settings** (the gear icon) to open **Intelligence Settings**.
-3. Set your preferred **Report frequency**: Weekly or Every 2 weeks.
+3. Set your preferred **Report frequency**: Weekly, Every 2 weeks, or **Off (no scheduled reports)**.
 4. Set the **Report day** when reports should be generated.
 5. Update your **Industry Description** (see below).
 6. Click **Save Settings**. Reports will now be generated automatically on your schedule.
 
 <img src="https://docs-media.lodestone.pm/competitive-intel/competitive-intel-07-v1.png" alt="The Intelligence Settings dialog with an empty Industry / Product type box, Report frequency set to Weekly and Report day set to Monday." width="460" height="306">
 
-Automatic reports start only after you save these settings. Even if the default Weekly and Monday values look right, click **Save Settings** to turn on the schedule. Once saved, the schedule can't be turned off; you can only change the frequency and day. Each automatic report sends a "report ready" email. The report day follows the time zone of the browser used to save the settings.
+Automatic reports start only after you save these settings. Even if the default Weekly and Monday values look right, click **Save Settings** to turn on the schedule. To stop automatic reports, set **Report frequency** to **Off (no scheduled reports)** and click **Save Settings**; manual reports still work. Each automatic report sends a "report ready" email. The report day follows your workspace time zone, which is taken from the browser of whoever first saves these settings.
 
-Once a schedule is set, the reports list shows a **Next scheduled:** date so you know when the next automatic report will arrive.
+The reports list shows a **Next scheduled:** date only when an automatic report will actually run: the settings have been saved, there's at least one competitor, and the frequency isn't Off.
 
 ---
 

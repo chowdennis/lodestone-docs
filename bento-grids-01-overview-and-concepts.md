@@ -37,10 +37,10 @@ The process has four steps:
 ## Key Concepts
 
 ### Release Note-linked Bento Grids
-When you create a Bento Grid from an existing Release Note, it is linked to that note. These grids appear in the Bento Grids list alongside the name of the Release they came from. If you already have a saved grid for a given Release Note, returning to it opens the saved version.
+When you create a Bento Grid from an existing Release Note, it is linked to that note and named after the Release and the note, for example "Fernhill 5.2 — New Release Note". These grids appear in the Bento Grids list alongside the name of the Release they came from, including Releases that have since been archived. If you already have a saved grid for a given Release Note, returning to it opens the saved version. A grid keeps its name when you save it again.
 
 ### Standalone Bento Grids
-If you upload a file (rather than selecting a Release Note), the resulting grid is standalone — it is not linked to any Release. Standalone grids still appear in the Bento Grids list but are labeled **Uploaded file**.
+If you upload a file (rather than selecting a Release Note), the resulting grid is standalone — it is not linked to any Release. It's named after the file, without the extension: "q4-release-notes.md" becomes "Q4 Release Notes", and words that already have capitals, such as "iOS" or "SSO", keep their case. Standalone grids still appear in the Bento Grids list but are labeled **Uploaded file**.
 
 ### Appearance Configuration
 When you create a Bento Grid, you choose:
@@ -63,14 +63,15 @@ The AI reads the source content and groups related items into distinct cells. Yo
 | Object | Relationship |
 |---|---|
 | Releases | The most common source for Bento Grids. A Release Note generated from a Release becomes the content input for the grid. |
-| Release Notes | Each Bento Grid is either linked to a Release Note or standalone. The Bento Grids list shows every Release Note on an active Release, with or without a grid, plus grids made from uploaded files. |
+| Release Notes | Each Bento Grid is either linked to a Release Note or standalone. The Bento Grids list shows every Release Note on an active Release, with or without a grid, plus grids from archived Releases and grids made from uploaded files. On a Release, **Create Bento Grid** opens the Bento Grids page for that Release Note. |
 | Exports | Bento Grids export as PNG or PowerPoint, can be sent to Google Slides, or shared as an HTML link. |
+| Home | Recently updated Bento Grids appear in the **Executing Plans** section of Home. Clicking one opens that grid. |
 
 ---
 
 ## Who Can Use Bento Grids
 
-Any workspace member — both Admins and Builders — can create and export Bento Grids. Access requires the same permission as the Releases module.
+Any workspace member — both Admins and Builders — can create and export Bento Grids. Access requires the same permission as the Releases module, and deleting a grid requires permission to delete in Releases.
 
 ---
 

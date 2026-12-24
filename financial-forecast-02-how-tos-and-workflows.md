@@ -7,22 +7,30 @@
 
 1. Open the Feature Detail page by clicking a Feature name in the backlog.
 2. Click the **Financial Forecast** tab (the second tab on the Feature Detail page).
-3. If no model exists yet, you'll see **No Financial Model Yet** with **New Financial Model** and **How To**.
+3. If no model exists yet, you'll see **No Financial Model Yet** with **New Financial Model**, **Blank model** and **How To**.
 
 <img src="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-03-v1.png" alt="The empty Financial Forecast tab: No Financial Model Yet, with the New Financial Model and How To buttons." width="470" height="235">
 
 ---
 
-## Creating a Model: Guided Intake (Recommended)
+## Creating a Model: Forecast Guide (Recommended)
 
-Guided Intake is the recommended starting point for new models. It asks a short series of questions and builds the assumptions from your answers.
+The **Forecast Guide** is the recommended starting point for new models. It asks a short series of questions and builds the assumptions from your answers.
 
 1. From the Financial Forecast tab, click **New Financial Model**.
 2. Answer each question by clicking a suggested answer or typing your own. It asks how the Feature creates value, the amounts and timing, the Bull and Bear range, any cost changes, the engineering effort, infrastructure costs and churn. The assumptions appear on the right as you go.
-3. Click **Generate model**. Lodestone saves the model and opens it. Until then nothing is saved; click **Back** to leave without a model.
+3. Click **Generate model**. Lodestone saves the model and opens it, with every assumption's NPV impact already calculated. Until then nothing is saved; click **Back** to leave without a model.
 4. Review and refine the generated assumptions as needed.
 
-> **Tip:** Guided Intake is designed to lower the barrier to getting started. You don't need precise numbers — provide your best estimates and adjust them later as you learn more.
+How the Forecast Guide reads your answers:
+
+- You can type amounts as dollars ("$2,500", "-$2,500", "+$5k/mo"), and the replies repeat them as exact amounts ("$1,150,000").
+- A negative revenue change ("-10%") lowers revenue.
+- Less churn counts as revenue kept. If you give churn as a rate ("5.2%"), the Forecast Guide asks for the monthly recurring revenue it applies to, and values the drop against that.
+- For costs, the Bull case is the lower cost (and for savings, the larger saving).
+- The build cost is booked in the month you give.
+
+> **Tip:** The Forecast Guide is designed to lower the barrier to getting started. You don't need precise numbers — provide your best estimates and adjust them later as you learn more.
 
 <video src="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-04-v1.mp4" poster="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-04-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Building a model with Guided Intake: answering each question with a button or a typed value, then Generate model opens the finished model with its NPV, ROI and payback."></video>
 
@@ -30,7 +38,9 @@ Guided Intake is the recommended starting point for new models. It asks a short 
 
 ## Building a Model by Hand
 
-There's no separate blank-model button. Start with Guided Intake, giving rough answers, then click **Generate model** and adjust, add or delete assumptions in the table.
+1. On the Financial Forecast tab, click **Blank model** (or, if the Feature already has a model, open the model dropdown and click **Blank model**).
+2. Lodestone creates an empty model named `[Feature Name] Financial Forecast`, using the org's default discount rate, and opens it.
+3. Add your assumptions in the table (see below).
 
 ---
 
@@ -47,7 +57,7 @@ There's no separate blank-model button. Start with Guided Intake, giving rough a
    - **Confidence** — High, Medium, or Low
 3. Optionally fill in **Bull** and **Bear** (see below).
 
-Each change saves as soon as you press Enter, click away, or pick from a dropdown, and the metrics update.
+Each change saves as soon as you press Enter, click away, or pick from a dropdown, and the metrics update. If a value can't be saved, the cell keeps its previous value and a **Not saved** message says why (see Editing an Assumption).
 
 ![The Assumptions table header with Sort and the Add button, the Bull, Base and Bear columns, and the first assumption.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-05-v1.png)
 
@@ -56,6 +66,13 @@ Each change saves as soon as you press Enter, click away, or pick from a dropdow
 ## Editing an Assumption
 
 Click a cell to edit it, then press Enter or click away; Category, Ramp and Confidence save as soon as you choose. Metrics recalculate immediately.
+
+Name, Baseline, Base (the change) and Start are required. If you clear one of them, or type text where a number goes, the value stays as it was and a **Not saved** message says why, for example "Baseline can't be empty." or "Start month must be a whole number from 1 to 36." Bull, Bear and the notes can be cleared.
+
+Two warnings can appear on an assumption's row:
+
+- **Possible double-count with …** — this assumption and the one named change the same dollar baseline, in the same category, over overlapping months. Check you aren't counting the same money twice.
+- **… needs a dollar baseline …** — a percentage or percentage-point change on a baseline that isn't in dollars (for example a churn rate or a user count) can't be valued, so the assumption adds $0. Give the change in dollars, or use a dollar baseline.
 
 ---
 
@@ -79,15 +96,25 @@ This is particularly useful when you're uncertain about a key assumption and wan
 
 ---
 
-## The Discount Rate
+## Changing a Model's Settings
 
-Each model uses the discount rate it was created with, taken from the org default. It can't be changed on an existing model. To change the default for new models, click **Settings** on the model (or go to Settings > Modules > Financial Forecast) and click **Save settings**.
+Each model has its own status and discount rate. A new model starts with the org's default discount rate.
+
+1. On the model, click **Settings**. The **Forecast settings** dialog opens.
+2. Set **Status** to **Draft** or **Final**, and enter the **Discount Rate (% / year)**, from 0 to 100.
+3. Click **Save Settings**. The dialog closes, and every assumption's impact and the metrics update straight away.
+
+To change the defaults for new models instead, click **Change organization defaults** in the dialog. This opens Settings > Modules > Financial Forecast, where only Admins can save changes.
 
 ---
 
 ## Linking Evidence to an Assumption
 
-Linking customer quotes to assumptions isn't available yet. Each assumption's details panel (the speech-bubble icon next to its name) has an **Evidence** tab that will show linked quotes once this arrives.
+1. Click the speech-bubble icon at the end of the assumption's row to open its details panel.
+2. Open the **Evidence** tab. **Attached quotes** lists the quotes already backing this assumption; **Quotes on this feature** lists the Feature's other customer quotes.
+3. Click **+** next to a quote to attach it, or **×** next to an attached quote to remove it.
+
+Only quotes on this Feature are offered. If the Feature has none yet, add quotes from Extracts first.
 
 ---
 
@@ -100,9 +127,17 @@ A Feature can have multiple models. To switch between them:
 
 ---
 
+## Renaming a Model
+
+1. Open the model dropdown at the top of the tab.
+2. Click the pencil icon next to the model.
+3. Type the new name (up to 120 characters) and press Enter or click away to save. Press Escape to cancel.
+
+---
+
 ## Recording Your Reasoning
 
-Models don't have a notes field. To record why an assumption has its values, click the speech-bubble icon at the end of its row and type in **Rationale & Notes**; it saves when you click away. To keep a record of the whole model at a point in time, click **Versions**, then **Save current snapshot**.
+Models don't have a notes field. To record why an assumption has its values, click the speech-bubble icon at the end of its row and type in **Rationale & Notes**; it saves when you click away. To keep a record of the whole model at a point in time, click **Versions**, then **Save current snapshot**. **Version history** lists each saved version with its date, NPV and ROI.
 
 ---
 
@@ -110,6 +145,8 @@ Models don't have a notes field. To record why an assumption has its values, cli
 
 1. On the model, click **Export**, then **Excel — Full Model (.xlsx)**.
 2. The workbook downloads, with sheets for the assumptions, summary, monthly cash flows (with live formulas) and yearly summary. The same menu offers **PDF — Financial Summary** and **JSON data**.
+
+The PDF and JSON exports use the scenario you have selected: click the **Bull**, **Base** or **Bear** card under **Scenario Comparison** before exporting. The PDF names the scenario in its header and each section ("Bull case", "Base case" or "Bear case"), and its Scenario Comparison table still shows all three. The JSON data says which scenario it holds.
 
 <img src="https://docs-media.lodestone.pm/financial-forecast/financial-forecast-08-v1.png" alt="The Export menu of a financial model: PDF — Financial Summary, Excel — Full Model (.xlsx) and JSON data." width="320" height="144">
 
@@ -125,11 +162,14 @@ Models don't have a notes field. To record why an assumption has its values, cli
 
 ## Comparing Financial Forecasts Across Features
 
-To see every Feature's financial case ranked by NPV in a single view:
+To compare the financial cases of the items you choose:
 
-1. Open any Feature that has a model and click **Compare**.
-2. The table lists every Feature with its NPV, ROI, payback, IRR, project cost and average margin; Features without a model show dashes.
-3. Click a metric's column heading to sort by it. Tick up to six Features to compare them side by side below the table.
+1. In the Backlog, select two or more items that have a forecast.
+2. Click **Compare forecasts (N)**, where N is the number of selected items with a forecast. Selected items without a forecast are left out; hover over the button to see how many.
+3. **Compare Forecasts** lists those items with their NPV, ROI, payback, IRR, project cost and average margin, sorted by NPV.
+4. Click a metric's column heading to sort by it. Tick up to six items to compare them side by side.
+
+To see every unarchived item that has a forecast, click **Compare** on any model instead.
 
 ![Compare Features: NetSuite two-way sync, Corporate card transaction matching and Policy rules engine listed by NPV, with ROI and payback; features without a model show dashes.](https://docs-media.lodestone.pm/financial-forecast/financial-forecast-02-v1.png)
 

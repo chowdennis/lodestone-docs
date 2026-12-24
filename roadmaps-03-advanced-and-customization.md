@@ -88,13 +88,19 @@ Because every item at every level gets its own slide, the names you give to your
 ### Generate Opportunity Canvases before exporting
 Opportunity Canvases for Features in the Roadmap are automatically appended as an appendix in the PPT and Google Slides exports. If you want a richer appendix, generate canvases for your key Features before running the export.
 
+### Say what you want the audience to believe or do
+The **What do you want this audience to believe or do?** field gives the deck a point to land on. Be specific: "Approve two more engineers for self-serve in Q2" gives the deck something to build toward; "Support the roadmap" doesn't. Without it, the deck ends on what the plan delivers and doesn't make up an ask.
+
+### Write descriptions for the items that matter
+The AI text uses only what's in your Roadmap: names, descriptions, opportunities and the hierarchy. Items without a description get less said about them. After each export, **Make it stronger** lists the gaps that held the story back, with links to the items to fix. Fill them in and use **Edit and export again**.
+
 ### Use AI speaker notes as a starting point
 The AI-generated speaker notes give you a draft narrative for each slide, tuned to your chosen audience. They're designed as inspiration, not a script — edit them to reflect your specific context, priorities, and communication style.
 
 ![An exported slide for the Field Capture goal open in PowerPoint, with AI-generated speaker notes in the notes pane below the slide.](https://docs-media.lodestone.pm/roadmaps/roadmaps-21-v1.png)
 
 ### Tune audience settings to the room
-The three audience options (Internal general, Internal executive, External) meaningfully change the tone and framing of the AI-generated content. Choosing the right one saves editing time.
+The three audience options (**Leadership (internal)**, **Whole team (internal)** and **Customers and partners (external)**) meaningfully change the tone and framing of the AI-generated content. Leadership decks focus on outcomes and choices, team decks on how the pieces fit, and customer decks on what changes for them, with no internal language. Choosing the right one saves editing time.
 
 ---
 

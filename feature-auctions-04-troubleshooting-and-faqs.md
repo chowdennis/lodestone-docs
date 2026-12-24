@@ -7,7 +7,7 @@
 
 ### Who can create a Feature Auction?
 
-Any workspace member can create a Feature Auction — it's not restricted to admins.
+Any workspace member can create a Feature Auction — it's not restricted to admins. Admins and Builders can also open any auction's dashboard and end, cancel or add buyers to it; there's no difference between the two roles here.
 
 ### Do buyers need a Lodestone account?
 
@@ -27,7 +27,7 @@ No. The auction is purchases only — there is no commentary or note field for b
 
 ### Can I add buyers or Features after the auction has been created?
 
-You can add buyers: click **Add Buyer** on the Auctioneer Dashboard, and each new buyer is emailed an invitation. You can't add or remove Features, or remove buyers, after the auction is created.
+You can add buyers while the auction hasn't ended: click **Add Buyer** on the Auctioneer Dashboard, enter them, click **Add Buyer(s)** and confirm. If the auction is running, each new buyer is emailed an invitation straight away; if it hasn't started, they're invited when it starts. An email address that's already a buyer is refused. You can't add or remove Features, or remove buyers, after the auction is created.
 
 ### Can I change a buyer's wallet amount after the auction has started?
 
@@ -45,13 +45,27 @@ Usually. Buyers get a reminder a day before the end of auctions longer than a da
 
 There's no way to resend an invitation from the app. Ask the buyer to check their spam folder for an email about the auction.
 
+### When do buyers get emails?
+
+| Email | When |
+|---|---|
+| Invitation | Once, when the auction starts (straight away if it starts now) |
+| Reminders | Before the end, as described above |
+| New end time | When you change the end time |
+| Auction ended | When the auction ends, on schedule or with **End Now**. Lists only that buyer's own purchases. |
+| Cancelled | When you cancel the auction. No reminders or ended email follow. |
+
+Every action that emails buyers asks you to confirm first and says who will be emailed.
+
 ### Can I cancel an auction that's already running?
 
-Not as such. To stop an auction early, click **Update Auction End Time** on the Auctioneer Dashboard, then **End Now**. Every buyer is emailed that it has ended. You can then create a new auction with different settings. If you only forgot a buyer, add them with **Add Buyer** instead.
+Yes. Click **Cancel Auction** on the Auctioneer Dashboard, or open the ⋮ menu on the auction in the Buy-A-Feature list and choose **Manage Auction**. Confirm with **Cancel auction**. The auction ends at once and can't be restarted, buyers are emailed that it was cancelled, and no results email is sent. You can then create a new auction with different settings. If you only forgot a buyer, add them with **Add Buyer** instead.
+
+To close the auction early but keep its results, use **End Now** instead (under **Update Auction End Time**).
 
 ### Are results visible to buyers?
 
-No. Buyers never see the results; in Lodestone, any Admin or Builder can open the dashboard. If you want to share results with buyers or other stakeholders, export the CSV from the dashboard and distribute it manually.
+No. Buyers never see the results; in Lodestone, any Admin or Builder can open the dashboard. The auction's creator is emailed the results when it ends, with a link to the dashboard. Buyers' ended emails list only their own purchases. If you want to share results with buyers or other stakeholders, export the CSV from the dashboard and distribute it manually.
 
 ### Are past auctions saved?
 
@@ -69,7 +83,7 @@ No. Auction results do not write back to Features, Roadmaps, or Strategies. Any 
 
 ### A buyer says they didn't receive their invitation
 
-Ask them to check their spam folder. There's no resend option in the app.
+Ask them to check their spam folder. There's no resend option in the app. If the auction starts later, invitations aren't sent until the start time.
 
 ### A buyer wants to change their purchases but the auction has ended
 
@@ -77,7 +91,15 @@ Once the auction end time has passed, buyers can no longer make changes. If part
 
 ### I created the auction with the wrong Features or buyers
 
-If a buyer is missing, add them with **Add Buyer** on the Auctioneer Dashboard. Features can't be changed after creation, so if the Features are wrong, end the auction early with **End Now** (this emails every buyer) and create a new one with the correct Features.
+If a buyer is missing, add them with **Add Buyer** on the Auctioneer Dashboard. Features can't be changed after creation, so if the Features are wrong, click **Cancel Auction** (buyers are emailed that it was cancelled) and create a new one with the correct Features.
+
+### I didn't get a results email
+
+The results email goes to the auction's creator (shown as **Created by** in the Buy-A-Feature list) and to whoever clicked **End Now**. Some older auctions show **Created by —**; they have no creator on record, so nobody is emailed the results when they end on schedule. Open the dashboard to see them. Cancelled auctions never send results.
+
+### The times in auction emails look wrong
+
+Auction emails show times with their time zone, using your workspace time zone. If nobody has saved **Intelligence Settings** in Competitive Intel yet, that's UTC. Times you type in the app (start, end and **Update End Time**) are read in your own time zone.
 
 ### Results look skewed toward one or two buyers
 

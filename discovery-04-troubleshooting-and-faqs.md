@@ -36,9 +36,11 @@ funnel again.
 ## Why Does Synthesis Say "Nothing to synthesize yet"?
 
 Synthesis needs data from at least one other Discovery room. Until it has some,
-it shows "Nothing to synthesize yet." with links to the other rooms. Generate
-trends in Extracts (Extracts that aren't in a trend don't count yet), run a
-Competitive Intel report, or connect PostHog and sync a funnel. If only one room
+it shows "Nothing to synthesize yet." with links to **Generate trends from your
+extracts** (which opens the Trends tab in Extracts), **run a Competitive Intel
+report**, or **connect a product analytics tool**. Synthesis uses trends, not
+individual Extracts, so Extracts that aren't in a trend don't count yet. Trends
+need at least three Extracts that aren't in a trend yet. If only one room
 has data, Synthesis still works and says its results use only one room.
 
 ![The Synthesis room with nothing to synthesize yet, and links to add an extract, run a Competitive Intel report, or connect a product analytics tool.](https://docs-media.lodestone.pm/discovery/discovery-11-v1.png)

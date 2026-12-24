@@ -7,7 +7,8 @@
 
 1. Open **Discovery > Extracts**.
 2. Import or upload customer conversations.
-3. Generate Extracts from the source material.
+3. Wait for the analysis to finish. It runs in the background, so you can leave
+   the page; follow its progress in **Recent analyses** on the **All Extracts** tab.
 4. When at least three ungrouped Extracts exist, select **Generate Trends**.
 5. Review each trend and expand it to inspect its Features and quotes.
 
@@ -75,7 +76,7 @@ Use **View source room** beside an evidence section to inspect the underlying Di
 
 1. Expand a trend in Extracts.
 2. Select **+ Backlog** on an Extract in the trend.
-3. In the **Add to Backlog** dialog, confirm its type and select **Add to Backlog**.
+3. In the **Add to Backlog** dialog, confirm its type, optionally choose a **Parent goal**, and select **Add to Backlog**.
 4. Open the new backlog Feature.
 
 The parent trend name appears automatically in the Feature's tags.

@@ -36,7 +36,7 @@ Not every Feature in a Release needs to appear in Release Notes. Focus on Featur
 - **Internal** notes use product and team language — appropriate for CS, sales, marketing, and leadership
 - **External** notes use customer-facing language — suitable for changelogs, customer emails, or partner updates
 
-Choosing the wrong audience setting produces notes that need significant editing. Get this right upfront.
+Each release note has its own audience switch, and Lodestone remembers it. Choosing the wrong audience setting produces notes that need significant editing. Get this right upfront.
 
 ### Regenerate deliberately
 Regenerating Release Notes overwrites the previous version. If you've edited the AI output and want to keep those edits, copy or export the notes before regenerating. Treat regeneration as a fresh start, not a refinement.

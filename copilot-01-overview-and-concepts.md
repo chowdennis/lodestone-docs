@@ -35,7 +35,9 @@ Used when you ask a question or want to learn something.
 - "How do I connect Gong to Lodestone?"
 - "What should I include in a PRD?"
 
-In Chatbot mode, Copilot draws from Lodestone's knowledge base (platform guides, tutorials, FAQs) and product management best practices (RICE, user stories, frameworks, templates) plus a few matching items from your workspace, to give you contextual answers.
+In Chatbot mode, Copilot draws from Lodestone's help pages (the pages on this site, docs.lodestone.pm) and product management best practices (RICE, user stories, frameworks, templates) plus a few matching items from your workspace, to give you contextual answers. When an answer comes from a help page, Copilot ends it with a link to that page.
+
+A question about how to do something is answered in Chatbot mode, even when it names an action. "How do I create a goal?" gets an explanation, not a new goal.
 
 <video src="https://docs-media.lodestone.pm/copilot/copilot-02-v1.mp4" poster="https://docs-media.lodestone.pm/copilot/copilot-02-poster-v1.jpg" width="410" height="508" autoplay muted loop playsinline controls preload="metadata" aria-label="Asking Copilot what the difference is between Actual and Forecast on a release board; after a short wait it explains that Actual shows real progress and Forecast lets you try out moves that are not saved."></video>
 
@@ -48,9 +50,11 @@ Used when you ask Copilot to do something.
 - "Show me all features that are In Progress"
 - "Create a release called v2.1"
 
-In Agentic mode, Copilot uses tools connected to your workspace to carry out the requested action. It replies with a summary of what it did. All actions respect your current role and permissions — Copilot cannot do things you couldn't do yourself.
+In Agentic mode, Copilot uses tools connected to your workspace to carry out the requested action. It replies with a summary of what it did, formatted with bold text, lists and links. All actions respect your current role and permissions — Copilot cannot do things you couldn't do yourself.
 
-Copilot carries out actions straight away; there's no separate confirmation step, so check your wording before you send an instruction that changes things.
+Copilot carries out most actions straight away, including creating items, changing a status and filling in an empty field, so check your wording before you send an instruction that changes things. Three actions are not carried out straight away: archiving an item, unlinking an item from a parent, and replacing a name, description or notes that already have text.
+
+If something goes wrong while Copilot is acting, it tries another way (for example, looking the item up by name) or tells you what failed. It doesn't reply "Done" when nothing was done.
 
 <video src="https://docs-media.lodestone.pm/copilot/copilot-03-v1.mp4" poster="https://docs-media.lodestone.pm/copilot/copilot-03-poster-v1.jpg" width="410" height="508" autoplay muted loop playsinline controls preload="metadata" aria-label="Asking Copilot which features are on the Fernhill Next-Phase Roadmap; Copilot lists the eight features with their IDs, grouped by theme."></video>
 
@@ -71,6 +75,8 @@ Copilot carries out actions straight away; there's no separate confirmation step
 | Update a feature | "Set the SSO feature to In Progress" |
 | Create a Roadmap | "Create a roadmap called Q4 2026" |
 | Add a feature to a Roadmap | "Add SSO to the Q4 roadmap" |
+| Add a feature to a Release | "Add FEAT-12 to the v2.1 release" |
+| Find backlog items by tag | "List features tagged mobile" |
 | List Roadmaps | "What roadmaps do I have?" |
 | Create a Release | "Create a release called v2.1" |
 | List Releases | "What releases do I have?" |
@@ -92,15 +98,15 @@ Copilot works within the same permissions you have. It cannot:
 
 - Access data in other organizations you are not a member of
 - **Permanently delete** features, roadmaps, or other objects — it can **archive** them (reversible), but not delete them outright
-- Take actions outside of Lodestone (it is not connected to JIRA, Gong, or other external tools)
+- Act directly in JIRA, Gong, or other external tools (when JIRA two-way sync is on, items it creates or edits reach JIRA the same way Backlog items do; see the Troubleshooting page)
 - Access or reference quotes, evaluation scores, or financial models in responses (it reads backlog items and planning objects, not all sub-objects)
-- Add features to a Release, or find features by tag (use the Release board and the Backlog's filters)
+- Replace a document that already has content (regenerate it yourself on the Documents page)
 
 ---
 
 ## Conversation Persistence
 
-Copilot remembers the context of your current conversation as you chat — you can refer back to things earlier in the exchange ("do that again", "now add it to the roadmap we just created") and Copilot will understand. Conversations are kept in this browser, so they're still there after a page reload. See the Troubleshooting page for how long they last.
+Copilot remembers the context of your current conversation as you chat — you can refer back to things earlier in the exchange ("do that again", "now add it to the roadmap we just created") and Copilot will understand. Conversations are kept in this browser, separately for each workspace, so they're still there after a page reload. When you switch workspace, Copilot shows that workspace's chats. See the Troubleshooting page for how long they last.
 
 ---
 

@@ -19,7 +19,11 @@ Yes. Admins can change any member's role at any time from Settings > Team. Chang
 
 ### Is there always at least one Admin required?
 
-Lodestone doesn't enforce it: the last Admin can be removed or demoted. Keep at least two Admins so someone can always manage roles and Settings.
+Yes. Lodestone won't let the only Admin be changed to Builder or removed, including by themselves. Make another member an Admin first. Keeping at least two Admins also means someone can still manage the workspace if one of them leaves the company.
+
+### Does removing a member ask for confirmation?
+
+Yes. After you click **Remove Member**, Lodestone asks you to confirm. If you're removing yourself, it asks **Leave this workspace?** instead, and after you confirm it takes you to the home page.
 
 ### What happens when an organization is archived?
 
@@ -40,6 +44,10 @@ No. Only one evaluation framework is active at a time. Switching frameworks chan
 ### Is the Strategy Default setting a hard constraint or just a preference?
 
 It decides the approach for every new Strategy and can't be overridden when you create one. Each Strategy keeps the approach it was created with, even if the setting changes later.
+
+### Can Builders change the Financial Forecast defaults?
+
+No. Builders can view them in Settings > Modules > Financial Forecast, but the form is read-only for them. Only Admins can save changes.
 
 ### Can Builders invite new team members?
 
@@ -75,7 +83,7 @@ The most common cause is a missing or vague Organization Description. Go to Sett
 
 ### A team member can't access certain Settings options
 
-Check their role. In Settings, Builder restrictions are visually enforced — unavailable fields and sections appear greyed out and non-interactive, and an Admin-required notice is displayed. Builders can view Settings but can't change anything there, including the organization details, roles and integrations. The Features sub-tab under Settings > Modules is hidden entirely for Builders.
+Check their role. In Settings, Builder restrictions are visually enforced — unavailable fields and sections appear greyed out and non-interactive, and an Admin-required notice is displayed. Builders can view Settings but can't change anything there, including the organization details, roles, Financial Forecast defaults and integrations. The Features sub-tab under Settings > Modules is hidden entirely for Builders.
 
 If the team member needs these capabilities, an Admin can promote them to Admin from Settings > Team.
 
@@ -89,9 +97,9 @@ This happens when a status stage is removed — Features in that stage move to t
 
 You've likely switched evaluation frameworks. Previously entered scores aren't deleted — they're preserved for the inactive framework. Switch back to the previous framework in Settings > Modules > Features, under **Feature Evaluation Criteria**, to restore visibility of those scores.
 
-### Nobody in the workspace is an Admin
+### I can't change an Admin to Builder, or the Remove Member button is disabled
 
-This can happen if the last Admin was removed or demoted; Lodestone doesn't prevent it. Without an Admin, nobody can change roles or Settings, and there's currently no way to restore Admin access. That's why it's important to keep at least two Admins.
+That member is the workspace's only Admin. The edit page explains this under the role and under **Remove from Organization**. Make another member an Admin first, then change or remove the original Admin.
 
 ### A Builder is trying to create or delete an object type in Taxonomy but can't
 

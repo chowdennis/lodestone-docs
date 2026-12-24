@@ -33,8 +33,8 @@ Each item in the Dashboard shows:
 
 - **Title** — the name of the object
 - **Key** — for backlog items, their unique key (e.g. FEAT-007); for Documents, the Document's ID (e.g. PRD-001)
-- **Detail line** — a brief description (source, count, status, or metadata depending on type)
-- **Type badge** — a color-coded label showing what kind of object it is (ROADMAP, PRD, FEATURE, RELEASE BOARD, etc.)
+- **Detail line** — a brief description (source, count, status, or metadata depending on type); a Strategy shows its number of intervals, for example "12 intervals"
+- **Type badge** — a color-coded label showing what kind of object it is (ROADMAP, PRD, FEATURE, RELEASE BOARD, etc.), readable in both light and dark mode
 - **Time since update** — how long ago the item was last changed ("5m ago", "2h ago", "yesterday")
 
 <img src="https://docs-media.lodestone.pm/dashboard/dashboard-02-v1.png" alt="A Command Deck item: NetSuite two-way sync, Status: In Progress, the key FEAT-014, a FEATURE badge and the date Nov 21." width="325" height="105">

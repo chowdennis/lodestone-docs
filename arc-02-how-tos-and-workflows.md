@@ -32,7 +32,16 @@ To delete the persona, click **Delete Persona** on the same page and confirm. De
 2. Enter a group name and select the personas to include.
 3. Click **Create Group**.
 
-You need at least one persona before you can create a group, and at least one must be ticked: if none is, clicking **Create Group** does nothing. Groups can't be edited or deleted after they're created.
+You need at least one persona before you can create a group. If you leave the name empty or tick no personas, ARC says why ("Name is required." or "Select at least one persona.") and doesn't save the group.
+
+---
+
+## Editing or Deleting a Persona Group
+
+1. On the **Personas** tab, click **Edit** next to the group in the Groups section.
+2. On the **Edit Group** page, change the name or tick and untick personas, then click **Save Group**.
+
+To delete the group, click **Delete group** on the same page and confirm. The group's personas and past simulations are kept; past simulations record the personas that took part, not the group.
 
 ---
 
@@ -88,6 +97,8 @@ To run another simulation, click **New Simulation**.
 
 Open the **History** tab to see your organization's most recent simulations (up to 50), with the artifact, type, status, and date of each. Click a run to reopen its full results.
 
+To delete a simulation, open it and click **Delete** at the top of the results page, then confirm. The simulation and its results are deleted for everyone, and you return to **History**. This can't be undone.
+
 <img src="https://docs-media.lodestone.pm/arc/arc-06b-v1.png" alt="The ARC History tab before any simulation, saying no simulations have been run yet." width="555" height="116">
 
 ![The ARC History tab listing the Fernhill Product Roadmap simulation with 3 personas and a Complete status.](https://docs-media.lodestone.pm/arc/arc-06-v1.png)
@@ -101,7 +112,7 @@ When you export an artifact — for example, a Feature document, a roadmap or st
 - Click **Run Simulation** to open ARC with that artifact already selected (for a Feature, also choose which document to simulate). Choose your personas or group and run.
 - Click **Maybe later** to close the prompt. Your export is unaffected.
 
-The prompt appears at most once per export.
+The prompt appears at most once per export. For roadmap and strategy presentations, it appears after you close the **Your deck is ready** screen. The export menu stays open while a presentation is being made, so the prompt still appears if you switch to another app or your browser asks about the download.
 
 ---
 

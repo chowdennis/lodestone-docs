@@ -7,8 +7,8 @@
 
 ### Who can connect and manage integrations?
 
-Only Admins can connect and configure integrations. Builders can view
-integration status but cannot change Settings.
+Only Admins can connect and configure integrations. Builders can open the
+Integrations tab and view integration status, but cannot change anything there.
 
 ### Which integrations are currently live?
 
@@ -83,7 +83,19 @@ Salesforce has no sync settings. Once connected, the Salesforce card shows **Con
 
 ### Should I use Automatic Sync, Webhooks, or both for JIRA?
 
-Use webhooks for live updates, and select **Sync** on the JIRA card when you need to catch up. The card's **Automatic Sync** setting doesn't currently run on a schedule.
+Use webhooks for live updates in both directions. Turn on **Automatic Sync** as well to catch anything a webhook missed: it brings in the issues changed in JIRA since the last sync, every 1, 4, 8, 12 or 24 hours or every 7 days. If an item changed in both places, JIRA's version wins. Select **Sync** on the JIRA card when you need to catch up straight away.
+
+### Why does JIRA Automatic Sync show Disabled?
+
+Automatic Sync runs only after an Admin turns it on. If your workspace had never saved the setting, it shows **Disabled**. Select **Settings** on the JIRA card and tick **Enable automatic sync**.
+
+### Where did the 15-minute and 30-minute JIRA sync options go?
+
+The shortest interval is now 1 hour. A saved 15-minute, 30-minute or 2-hour setting is now 1 hour. For changes to appear straight away, turn on webhooks.
+
+### Which new items become JIRA issues?
+
+With webhooks (two-way sync) on, a new item becomes a JIRA issue only if its type has **Send new items to Jira** on in Settings > Taxonomy. This applies however the item is created: in the Backlog, by CSV import, by Copilot, or through the API or MCP. Workspaces that already existed have every type on; new workspaces start with only Feature on. Only Admins can change the switches.
 
 ### What default issue type should I choose?
 
@@ -102,7 +114,7 @@ The next **Sync** re-reads every issue in the project and applies the new mappin
 Check the following in order:
 
 1. Confirm the JIRA integration is connected in Settings > Integrations
-2. Select **Sync** on the JIRA card, or turn on webhooks (**Automatic Sync** doesn't currently run on a schedule)
+2. Select **Sync** on the JIRA card, or check that **Automatic Sync** shows **Enabled** or webhooks are on
 3. Review the status mapping — a JIRA status Lodestone doesn't recognise sets the item to Not Started
 4. If webhooks are configured, verify they're still active in your JIRA webhook settings
 5. Confirm the Feature is linked to a JIRA issue — unlinked Features don't receive sync updates
@@ -114,6 +126,10 @@ This is almost always a status mapping issue. Check Settings > Integrations > JI
 ### I'm seeing duplicate Features after connecting JIRA
 
 This happens when a sync, or the issue-created webhook, imports JIRA issues that already exist as items in Lodestone: every issue in the connected project is imported. Remove the duplicates, and avoid creating the same item in both places. To send an existing Lodestone item to JIRA, use **Push to JIRA** rather than creating the issue in JIRA first.
+
+### New items aren't being created in JIRA, or too many are
+
+Check the **Send new items to Jira** switch for the item's type in Settings > Taxonomy: only types with it on are sent. Items without a type follow the default type. New items go to JIRA only while webhooks (two-way sync) are on; Automatic Sync only brings changes in from JIRA.
 
 ### Fireflies or Gong meetings aren't appearing in the Extracts import list
 
@@ -141,7 +157,7 @@ JIRA webhooks can become inactive if the JIRA project configuration changes — 
 
 ### Zendesk didn't connect after I signed in
 
-If the Zendesk card doesn't appear after you approve access, check that the subdomain, Client ID, and Client Secret match your Zendesk OAuth client, and that the client's redirect URL is registered in Zendesk. Then select **Add Integration** and connect Zendesk again.
+After the sign-in, Settings > Integrations shows "Zendesk wasn't connected:" followed by the reason. Check that the subdomain, Client ID, and Client Secret match your Zendesk OAuth client, and that the client's redirect URL is registered in Zendesk. Then select **Add Integration** and connect Zendesk again. If you were updating a working connection, it keeps working until a new sign-in succeeds.
 
 ### Freshdesk won't connect
 
@@ -161,7 +177,7 @@ If the sync is interrupted — for example, because you left the page — Lodest
 
 ### Salesforce didn't connect after I signed in
 
-Settings > Integrations shows "Failed to connect Salesforce:" followed by a reason. Check that the Client ID and Client Secret match the Consumer Key and Consumer Secret of your Connected App, and that the Connected App has the required OAuth scopes and callback URL. Then select **Add Integration** and connect Salesforce again. If you see "Client ID and Client Secret are required", fill in both fields before selecting **Connect**.
+Settings > Integrations shows "Salesforce wasn't connected:" followed by the reason, for example that the sign-in was cancelled or that Salesforce didn't accept the client ID and secret. Check that the Client ID and Client Secret match the Consumer Key and Consumer Secret of your Connected App, and that the Connected App has the required OAuth scopes and callback URL. Then select **Add Integration** and connect Salesforce again. If you see "Client ID and Client Secret are required", fill in both fields before selecting **Connect**.
 
 ### Some Zendesk tickets failed during sync
 
@@ -169,7 +185,7 @@ Lodestone lists the failed tickets after the sync. Select **Sync** on the Zendes
 
 ### Status updates are appearing in Lodestone with a delay
 
-If webhooks are configured, updates should be near-instant. A delay usually means the webhook isn't firing correctly — check JIRA's webhook delivery log for errors. If you rely on manual syncs, changes arrive the next time you select **Sync**. To reduce delay, turn on webhooks.
+If webhooks are configured, updates should be near-instant. A delay usually means the webhook isn't firing correctly — check JIRA's webhook delivery log for errors. With **Automatic Sync**, changes arrive at the next scheduled sync; with manual syncs, the next time you select **Sync**. To reduce delay, turn on webhooks.
 
 ---
 

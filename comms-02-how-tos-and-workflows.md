@@ -38,13 +38,14 @@ To save the current recipient list for future reuse, enter a name under **Save c
 - **One-time:** The package sends once. Leave **Send at** blank to send as soon as you finish, or pick a date and time to schedule it.
 - **Recurring:** Choose **Weekly**, **Biweekly**, or **Monthly**. Pick the date and time for the first send under **First send at**, or leave it blank to start straight away. Later sends follow automatically.
 
-Optionally add a **Package name** (recipients see it as the email heading, and as the subject if you leave **Email subject** blank), an **Email subject**, and an **Intro message** that appears at the top of the email before the artifact links. Dates and times are read in UTC.
+Optionally add a **Package name** (recipients see it as the email heading, and as the subject if you leave **Email subject** blank), an **Email subject**, and an **Intro message** that appears at the top of the email before the artifact links. Dates and times are read in your own time zone.
 
 ![Step 4, Schedule, with the package name, email subject, intro message, a Weekly cadence and a first send date.](https://docs-media.lodestone.pm/comms/comms-08-v1.png)
 
-### Step 5: Check before you click Next
+### Step 5: Review and confirm
 
-5. Check everything on the Schedule step before you click **Next**. Clicking **Next** on the Schedule step sends the package straight away (or schedules it, if you set a date). There's no separate review or confirmation step, so you can't change anything after this click.
+5. Click **Next** on the Schedule step to open the **Review** step. Nothing is sent yet. The Review step lists the package name, the artifacts in order, the recipients, the cadence and the send time (with your time zone), or "immediate" if you left the date blank.
+6. Use **Back** to change anything, then click **Confirm & ship**. The package sends straight away, or is scheduled if you set a date. Packages can't be edited after this.
 
 ---
 
@@ -53,7 +54,7 @@ Optionally add a **Package name** (recipients see it as the email heading, and a
 If you need to hold a scheduled or recurring package without cancelling it:
 
 1. On the Comms Package Center main page, find the package in the list.
-2. Click **Pause**. The package status changes to **Paused** and no further sends occur until resumed.
+2. Click **Pause**. The package status changes to **Paused** and no further sends occur until resumed. Pause takes effect in one click, and any member can pause any package.
 
 Pausing is useful when the content is temporarily outdated or you're going through a communications blackout period. The cadence and recipient list are preserved.
 
@@ -64,7 +65,10 @@ Pausing is useful when the content is temporarily outdated or you're going throu
 ## Resuming a Paused Package
 
 1. Find the paused package in the Comms Package Center list.
-2. Click **Resume**. The package returns to **Scheduled** or **Active**. If its send time passed while it was paused, it sends straight away.
+2. Click **Resume**. A confirmation says what will happen: that the package will be emailed to its recipients at its next scheduled time, or, if its send time passed while it was paused, straight away (the button then reads **Resume and send now**).
+3. Confirm. The package returns to **Scheduled** or **Active**.
+
+Only the person who created the package, or an Admin, can resume it. A package that Lodestone paused because an immediate send failed sends when you resume it.
 
 ---
 
@@ -73,7 +77,10 @@ Pausing is useful when the content is temporarily outdated or you're going throu
 Cancelling permanently stops a package. It will not send again.
 
 1. Find the package in the Comms Package Center list.
-2. Click **Cancel**. The package status changes to **Cancelled** at once; there's no confirmation step.
+2. Click **Cancel**. A confirmation says no more emails will be sent and that this can't be undone.
+3. Click **Cancel package** to confirm, or **Keep it** to leave the package as it is. The status changes to **Cancelled**.
+
+Only the person who created the package, or an Admin, can cancel it.
 
 Cancelled packages remain visible in the list for reference. They cannot be reactivated — create a new package if you want to restart the same communication.
 
@@ -93,7 +100,7 @@ When creating a new package, choose it under **Saved recipient group** in the re
 
 ### Deleting a group
 
-On the Comms Package Center main page, find the group in the Recipient Groups section and use the delete action. Deleting a group does not affect packages that were already created using it — their recipient lists are independent copies.
+On the Comms Package Center main page, find the group in the Recipient Groups section and click **Delete**, then **Delete group** to confirm. Deleting a group does not affect packages that were already created using it — their recipient lists are independent copies.
 
 ---
 

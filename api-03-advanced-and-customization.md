@@ -25,9 +25,11 @@ Prefer giving read-only integrations a key from an account whose role only needs
 
 ## Managing Keys
 
-The app shows one key at a time on the **API Key** card in Settings > Integrations, with its name, when it was created and when it was last used. The **API & MCP** tile appears again only after that key is revoked.
+Settings > Integrations shows every active key on its own **API Key** card, with its name, the start of the key, when it was created and when it was last used. The **API & MCP** tile stays available, so you can create more keys. Only Admins can create keys, in the app or through the API.
 
-**Key rotation:** revoke the current key, generate a new one straight away, and update the integration. Plan a short gap: the old key stops working as soon as you revoke it.
+**Key rotation:** generate the new key while the old one still works, update the integration to use it, then revoke the old key. There's no gap. Revoking asks you to confirm, and the revoked key stops working at once.
+
+Giving each integration its own key also means you can revoke one without affecting the others.
 
 ---
 
@@ -84,7 +86,9 @@ Write operations (endpoints that create or update data) follow the same rules as
 - Updating a Feature's status follows the same rules as dragging a card in a Release — the status propagates everywhere. Status accepts the platform statuses or any custom status stage your organization has configured; an invalid value returns `400` with the list of valid values
 - Regenerating Discovery trends (`regenerate_discovery_trends`) and Discovery Synthesis (`regenerate_synthesis`) is available through MCP and in the Discovery screens — not through the REST API or the in-app Copilot
 - Creating a Feature does not automatically add it to any Roadmap or Release — you must do that as a separate operation
+- With JIRA two-way sync (webhooks) on, items you create through the API or MCP become JIRA issues if their type has **Send new items to Jira** on in Settings > Taxonomy, and changes to a linked item's name, description, status, due date or tags update its JIRA issue, just as Backlog edits do
 - Deleting a backlog object through `DELETE /api/v1/objects/{objectId}` is deprecated as of September 22, 2026. It remains available during the compatibility period, and no removal date has been announced. Its responses include a `Deprecation` header and a `Link` to the archive operation. Use `POST /api/v1/objects/{objectId}/archive` instead; archive is reversible and preserves the previous status. MCP's `delete_object` tool is also deprecated and returns a migration warning; use `archive_object`.
+- Extracts and Quotes can't be permanently deleted through MCP: `DELETE /api/v1/extracts/{extractId}` and `DELETE /api/v1/quotes/{quoteId}` refuse MCP sign-ins, and MCP has no tools for it. With an API key they work as before. From an MCP client, dilute an Extract you don't want instead (`dilute_extract`), which keeps its Quotes.
 
 Delete requests are logged by organization, credential, operating mode, endpoint, and result. Lodestone will review API and MCP usage before announcing any sunset date. Until then, existing delete integrations continue to work.
 

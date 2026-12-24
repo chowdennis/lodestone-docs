@@ -18,7 +18,7 @@ Any workspace member can create a Release. There are two starting points.
 
 1. On the Releases list, click **New Release**.
 2. Under **Import features from a roadmap**, open **Choose a Roadmap** and pick an active Roadmap.
-3. The Release is created straight away, named after the Roadmap, with every item on the Roadmap added as a card in the column that matches its current status.
+3. The Release is created straight away, named after the Roadmap, with every item on the Roadmap added as a card in the column that matches its current status. Cards follow the Roadmap's order.
 4. Rename the Release on its board if you need to.
 
 Creating from a Roadmap is the most common pattern for quarterly or milestone-based tracking — it ensures your Release reflects your planned work without having to add Features one by one.
@@ -64,15 +64,24 @@ Forecast moves aren't saved. Switching back to Actual or reloading the page rese
 Release Notes are generated from within the Release and can be tailored to different audiences.
 
 1. Open the Release.
-2. In the Release Notes section, click **+ New Release** to start a set of notes, or select an existing set.
+2. In the **Release notes** section, click **+ New release note** to start a note, or select an existing one from the list.
 3. Tick the checkbox on each Feature card you want to include.
-4. Set the **Internal / External** switch next to Release Notes:
+4. Set the **Internal / External** switch next to the note's name:
    - **Internal** — suitable for team members, leadership, and CS
    - **External** — suitable for customers and partners
-5. Click **Generate Draft**. Lodestone produces a text-based set of notes tailored to the chosen audience.
+5. Click **Generate draft**. Lodestone produces a text-based set of notes tailored to the note's audience. Until you tick at least one card, the button reads **Select at least one item**; while a draft is being written, click **Stop generating** to stop it.
+
+The audience belongs to each note and is saved as soon as you change it, so a note you set to External stays External the next time you open the Release. New notes start as Internal.
+
+The note's title includes the date it was written, in your own timezone.
 
 Release Notes can be:
 - **Copied** with the **Copy** button for use in email, Slack, or other channels
+- Turned into a Bento Grid with **Create Bento Grid**, which opens the Bento Grids page for that release note
+
+### Removing a release note
+
+Open the ⋮ menu next to the note's name in the list and choose **Remove**. Lodestone asks you to confirm first, because removing a note deletes its text and its item selections. This can't be undone.
 
 > **Note:** Regenerating Release Notes overwrites the previous version. If you need to preserve a previous version, copy or export it before regenerating.
 
@@ -82,7 +91,7 @@ Release Notes can be:
 
 A single Release can have multiple sets of Release Notes — for example, one for an internal audience and one for customers.
 
-Create one set per audience: click **+ New Release** again for each set, then generate it with the matching Internal or External setting. Each set keeps its own text.
+Create one note per audience: click **+ New release note** again for each one, set its **Internal / External** switch, then generate it. Each note keeps its own text and its own audience.
 
 ---
 
@@ -117,7 +126,7 @@ PNG, PPT and Google Slides export the view on screen, so switch to Actual or For
 
 ## Renaming a Release
 
-Release names can be edited at any time. Click the Release name to edit it directly.
+Release names can be edited at any time. Click the Release name to edit it directly. The new name saves when you pause typing or click away.
 
 ---
 
@@ -126,11 +135,19 @@ Release names can be edited at any time. Click the Release name to edit it direc
 When a Release is complete or no longer active:
 
 1. On the Release Boards list, open the ⋮ menu on the Release's row.
-2. Choose **Archive**. It happens straight away, with no confirmation.
+2. Choose **Archive…**.
+3. Lodestone asks you to confirm. Click **Archive**.
 
 Archiving removes the Release from your active list but preserves it for reference. All Features in the Release are unaffected — they remain in the backlog and any other Releases they belong to.
 
-To see archived Releases, click **Show Archived** at the top of the list. Archived Releases can't currently be restored.
+To see archived Releases, click **Show Archived** at the top of the list (**Show Active** takes you back).
+
+### Unarchiving a Release
+
+1. On the Release Boards list, click **Show Archived**.
+2. Open the ⋮ menu on the Release's row and choose **Unarchive**.
+
+The Release goes back to your active list, as it was.
 
 ---
 

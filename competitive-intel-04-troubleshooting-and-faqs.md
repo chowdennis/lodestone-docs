@@ -7,11 +7,11 @@
 
 ### Who can use Competitive Intelligence?
 
-Any workspace member can view reports, add and remove competitors, generate reports on demand, and configure settings. There are no admin-only restrictions in this module.
+Any workspace member can view reports, add and remove competitors, generate reports on demand, and configure settings. There are no admin-only restrictions in this module. The one role difference is in report emails: if a scheduled report has nobody else to go to, it's emailed to the workspace's Admins.
 
 ### How long does report generation take?
 
-It varies with the number of competitors. A **Generate Report** window shows while the report is being written, and generation can't be stopped once started. When it's done, the report appears in the list as **Completed**, and you get a "report ready" email.
+It varies with the number of competitors. A **Generate Report** window shows while the report is being written, and generation can't be stopped once started. When it's done, the report appears in the list as **Completed**, and you get a "report ready" email unless you unticked **Email me when it's ready**.
 
 ### Can I generate more than one report at a time?
 
@@ -31,7 +31,11 @@ In **Discovery > Extracts**, on the **All Extracts** tab, select **From Competit
 
 ### Can I schedule reports less frequently than every two weeks?
 
-Not currently. The available scheduling options are Weekly and Every 2 weeks, and once the schedule is saved it can't be turned off. For less frequent monitoring, don't save the schedule; generate reports manually as needed.
+Not currently. The available scheduling options are Weekly and Every 2 weeks. For less frequent monitoring, set **Report frequency** to **Off (no scheduled reports)** in **Intelligence Settings** and generate reports manually as needed.
+
+### How do I stop scheduled reports?
+
+Open **Intelligence Settings**, set **Report frequency** to **Off (no scheduled reports)** and click **Save Settings**. No more automatic reports are generated, the **Next scheduled:** date disappears, and you can still click **Generate Report** at any time.
 
 ### Is the industry description the same as the Organization Description in Settings?
 
@@ -43,7 +47,20 @@ Reports can be downloaded as PDFs, which can then be shared by any means (email,
 
 ### Will I be notified when a report is ready?
 
-Yes. Each time a report finishes — manual or scheduled — Lodestone sends a "Your Competitive Intelligence Report is ready" email with a link to the report. It goes to whoever generated the report (for scheduled reports, whoever last changed the schedule) and to the members ticked under **Also send to** in **Intelligence Settings**. To stop getting them, click **Remove me from report emails** at the top of Competitive Intel. You can also check the reports list for new reports at any time.
+Yes. Each time a report finishes — manual or scheduled — Lodestone sends a "Your Competitive Intelligence Report is ready" email with a link to the report. It goes to whoever generated the report (unless they unticked **Email me when it's ready**) and to the members ticked under **Also send to** in **Intelligence Settings**. Scheduled reports go to whoever last changed the schedule and the **Also send to** list, or to the workspace's Admins if there's nobody else. You can also check the reports list for new reports at any time.
+
+### How do I stop getting report emails?
+
+The end of each email says why you got it and what stops it:
+
+- **You generated the report:** untick **Email me when it's ready** next to **Generate Report** next time.
+- **You're on the Also send to list:** click **Remove me from report emails** at the top of Competitive Intel.
+- **You last changed the schedule:** scheduled reports go to whoever changes the schedule next. To stop them for everyone, set **Report frequency** to **Off**.
+- **You're an Admin and nobody else receives scheduled reports:** add members under **Also send to**, or set **Report frequency** to **Off**.
+
+### I dismissed the "Feature extraction has moved" banner, but a colleague still sees it
+
+That's expected. Dismissing the banner hides it only for you, in that browser. Each person dismisses it for themselves, and it can reappear if you use another browser or clear your browser data.
 
 ### Can I copy or move a competitor to another workspace?
 
@@ -82,8 +99,8 @@ A few things to check:
 ### Automatic reports aren't being generated
 
 Check that:
-- Someone has clicked **Save Settings** in **Intelligence Settings**. Automatic reports start only after the settings are saved, even if the default Weekly and Monday values are what you want. The **Next scheduled:** date can appear before the settings are saved, so save them once to be sure.
-- A report schedule has been configured in the Competitive Intelligence settings (frequency and day are set)
+- Someone has clicked **Save Settings** in **Intelligence Settings**. Automatic reports start only after the settings are saved, even if the default Weekly and Monday values are what you want. If there's no **Next scheduled:** date above the reports list, no automatic report is set to run.
+- **Report frequency** isn't set to **Off (no scheduled reports)**, and a report day is set
 - Your competitor list is not empty
 - The report day you selected has actually passed since the schedule was set — if you set a Wednesday schedule on a Thursday, the first automatic report won't generate until next Wednesday
 

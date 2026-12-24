@@ -18,7 +18,7 @@ The most straightforward way to add a Feature is directly from the Backlog.
 
 ### Option B: From a Roadmap
 
-If you're building out a Roadmap and a new idea comes to mind, you can type it directly into the Roadmap entry field. When you do, Lodestone automatically adds it to the Backlog as well. No extra step required.
+If you're building out a Roadmap and a new idea comes to mind, you can type it directly into the Roadmap entry field. When you do, Lodestone automatically adds it to the Backlog as well. No extra step required. If your organization uses several object types, the **New items are** picker under the Roadmap's entry field sets the type; it starts on your organization's default type.
 
 <img src="https://docs-media.lodestone.pm/backlog/backlog-05-v1.png" alt="A roadmap's Select feature dropdown open, listing existing backlog features such as FEAT-009 Mileage tracking with GPS and FEAT-014 NetSuite two-way sync." width="515" height="374">
 
@@ -185,6 +185,8 @@ Each quote displays:
 ### Editing a quote
 Click directly on any quote field to edit the text, company name, or speaker in place.
 
+To set a quote's revenue, click **Click to add revenue** (or the current amount) and type it. You can type the amount the way you'd write it, such as `$12,000.50`; currency signs, commas and spaces are ignored. If what you type isn't an amount, Lodestone tells you and doesn't save it. Leave the box blank when you don't know the revenue: blank means unknown, while a revenue of $0 is shown as **$0**.
+
 ### Deleting a quote
 Click the delete icon on a quote to remove it from the Feature. Deletion is permanent — the quote is removed from this Feature's quote library and cannot be recovered.
 
@@ -220,7 +222,23 @@ The Feature reappears in the default Backlog view and is fully active again.
 
 Deleting a Feature is permanent. When a Feature is deleted, it is removed from any Roadmaps, Releases, or Strategies it belonged to. Associated Documents are deleted along with it.
 
+**To delete one or more items:**
+1. In the Backlog, tick the checkbox on each item you want to delete.
+2. Click **Delete** in the toolbar that appears.
+3. Lodestone asks you to confirm, saying how many items will be deleted. Click **Delete** to confirm.
+
 > **Warning:** There is no undo. If you want to remove a Feature from your active view without losing it permanently, use Archive instead (see above).
+
+---
+
+## Comparing Forecasts for Selected Items
+
+If several items have a Financial Forecast, you can compare them side by side.
+
+1. In the Backlog, tick the checkbox on two or more items that have a forecast.
+2. Click **Compare forecasts** in the toolbar. The number in brackets is how many of the selected items have a forecast.
+
+Compare Forecasts opens with just those items. Selected items without a forecast are left out; hover over the button to see how many. The button appears only when at least two of the selected items have a forecast. See [Financial Forecast: How-tos & Workflows](./financial-forecast-02-how-tos-and-workflows) for reading the comparison.
 
 ---
 

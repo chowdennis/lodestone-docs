@@ -76,7 +76,7 @@ Lodestone emails them. Someone who already has a Lodestone account is added stra
 3. Click **Edit** next to them.
 4. Under **Change Role**, choose Admin or Builder and click **Save Role**.
 
-Role changes take effect immediately. Make sure the workspace keeps at least one Admin: Lodestone doesn't stop you from demoting the last one.
+Role changes take effect immediately. If the member is the workspace's only Admin, the Builder option is disabled, with a note to make another member an Admin first. This applies to your own role too.
 
 ---
 
@@ -86,9 +86,14 @@ Role changes take effect immediately. Make sure the workspace keeps at least one
 
 1. Go to Settings > Team.
 2. Click **Edit** next to the member.
-3. Under **Remove from Organization**, click **Remove Member**. There's no confirmation step.
+3. Under **Remove from Organization**, click **Remove Member**.
+4. Lodestone asks you to confirm. Click **Remove member**, or **Cancel** to keep them.
 
-Removed members immediately lose access to the workspace. Their previously created content (Features, Documents, Roadmaps, etc.) remains in the workspace.
+Removed members immediately lose access to the workspace. To give them access again, add them again. Their previously created content (Features, Documents, Roadmaps, etc.) remains in the workspace.
+
+The only Admin can't be removed: **Remove Member** is disabled for them until you make another member an Admin.
+
+To leave a workspace yourself, open **Edit** next to your own name and click **Remove Member**. Lodestone asks **Leave this workspace?**; click **Leave workspace** to confirm. You lose access straight away, only an Admin can add you back, and Lodestone takes you to the home page.
 
 ---
 
@@ -182,6 +187,16 @@ Every item of that type gets a new typed ID (for example, EPIC-004 becomes INIT-
 ### Deleting an object type
 
 To delete a type, click **Delete** next to it. If items use the type, choose where they go under **Reassign to**, then click **Reassign and Delete**. The moved items get new IDs from their new type, and their old IDs keep working. Default types can't be deleted, only renamed.
+
+### Choosing which types are sent to JIRA
+
+When JIRA is connected, Settings > Taxonomy has a **Send new items to Jira** switch for each type. With JIRA two-way sync (webhooks) on, a new item becomes a JIRA issue only if its type's switch is on, whether it's created in the Backlog, by CSV import, by Copilot, or through the API or MCP. Items without a type follow the default type's switch.
+
+- Workspaces that already existed keep every type on.
+- New workspaces start with only Feature on.
+- A type you create later starts off.
+
+Only Admins can change the switches; Builders see them disabled. Copying settings to another workspace copies the switches too.
 
 ### Setting the top-tier type
 

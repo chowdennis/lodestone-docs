@@ -26,7 +26,7 @@ The sunburst is Lodestone's signature visualization. It's best understood as a t
 
 The result is a single image that makes it immediately clear how tactical work connects to strategic intent — something a swim lane or spreadsheet can't do at a glance.
 
-The sunburst updates in real time as you add or rearrange items, so you always see your plan taking shape as you build it.
+The sunburst updates in real time as you add or rearrange items, so you always see your plan taking shape as you build it. Labels stay inside their segments and use dark or white text, whichever is easier to read on the segment's color; a segment too narrow for a label shows none.
 
 ---
 
@@ -38,7 +38,7 @@ Two things set Lodestone Roadmaps apart from most roadmap tools:
 Most roadmap tools organize by time — quarters, swimlanes, milestones. Lodestone organizes by meaning. The hierarchy in the sunburst shows how your work rolls up, not when it ships.
 
 ### 2. Built to be presented
-When you export a Roadmap as a full PowerPoint presentation, Lodestone generates a slide for every item at every level of the hierarchy — walking through the plan section by section, telling a coherent story. The roadmap isn't just visualized; it's packaged for an audience.
+When you export a Roadmap as a full PowerPoint presentation, Lodestone generates a slide for every item at every level of the hierarchy — walking through the plan section by section, telling a coherent story. With AI text turned on, the deck builds toward what you want your audience to believe or do, and afterwards Lodestone suggests what would make the story stronger. The roadmap isn't just visualized; it's packaged for an audience.
 
 ---
 

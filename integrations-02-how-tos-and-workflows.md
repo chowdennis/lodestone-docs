@@ -86,6 +86,8 @@ After connecting, you can configure Lodestone to pull new Fireflies transcripts 
 
 > **Tip:** A 24-hour interval is a good default for most teams.
 
+To import straight away, select **Sync** on the Fireflies card. It runs the same import as the schedule and creates Extracts, even when Auto Sync is off, then shows how many meetings it imported and how many Extracts it created.
+
 ---
 
 ## Connecting Fathom
@@ -105,6 +107,8 @@ After connecting, you can configure Lodestone to pull new Fathom transcripts aut
 2. Turn on **Auto Sync**.
 3. Choose how often under **Sync every**: 12 hours, 24 hours, or 7 days. Changes save straight away.
 4. Lodestone then pulls transcripts from about the past week on that schedule and queues them for analysis in Extracts.
+
+To import straight away, select **Sync** on the Fathom card. It runs the same import as the schedule and creates Extracts, even when Auto Sync is off, then shows how many meetings it imported and how many Extracts it created.
 
 ---
 
@@ -126,6 +130,8 @@ After connecting:
 3. Choose how often under **Sync every**: 12 hours, 24 hours, or 7 days. Changes save straight away.
 4. Lodestone then pulls transcripts from about the past week on that schedule and queues them for analysis in Extracts.
 
+To import straight away, select **Sync** on the Granola card. It runs the same import as the schedule and creates Extracts, even when Auto Sync is off, then shows how many meetings it imported and how many Extracts it created.
+
 ---
 
 ## Connecting tl;dv
@@ -145,6 +151,8 @@ After connecting:
 2. Turn on **Auto Sync**.
 3. Choose how often under **Sync every**: 12 hours, 24 hours, or 7 days. Changes save straight away.
 4. Lodestone then pulls transcripts from about the past week on that schedule and queues them for analysis in Extracts.
+
+To import straight away, select **Sync** on the tl;dv card. It runs the same import as the schedule and creates Extracts, even when Auto Sync is off, then shows how many meetings it imported and how many Extracts it created.
 
 ---
 
@@ -187,7 +195,7 @@ When you connect, Lodestone asks Zendesk for read-only access to tickets (the `t
 4. Enter the **Zendesk Client ID** and **Zendesk Client Secret** from your OAuth client.
 5. Select **Connect**, then sign in to Zendesk and approve read access to tickets.
 
-After you approve access, Lodestone brings you back to its settings. Open **Settings > Integrations** to see the Zendesk card and its connection. If you cancel the sign-in, the card shows **Inactive**; select **Disconnect** or connect again.
+After you approve access, Lodestone brings you back to Settings > Integrations, with a message saying whether Zendesk connected. If you cancel the sign-in or it fails, the message gives the reason (for example, "Zendesk wasn't connected: the sign-in was cancelled.") and no card is left behind; select **Add Integration** to try again.
 
 <img src="https://docs-media.lodestone.pm/integrations/integrations-10-v1.png" alt="The Connect Zendesk dialog asking for the Zendesk subdomain, client ID and client secret." width="400" height="428">
 
@@ -203,7 +211,7 @@ If some tickets fail, Lodestone lists the errors. Select **Sync** again to retry
 2. Turn on **Auto Sync**.
 3. Choose how often to sync under **Sync every**: 1 hour, 4 hours, 8 hours, 12 hours, 24 hours, or 7 days. The default is 24 hours.
 
-The card shows when Zendesk last synced and when the next sync is due. To change the subdomain or OAuth client, select **Update connection** in the card's settings.
+The card shows when Zendesk last synced and when the next sync is due. To change the subdomain or OAuth client, select **Update connection** in the card's settings. Your existing connection keeps working until the new sign-in succeeds; if you cancel it, nothing changes.
 
 Disconnecting Zendesk does not delete tickets in Zendesk or suggestions already in Extract.
 
@@ -264,13 +272,15 @@ Then connect in Lodestone:
 3. Enter the Consumer Key as the **Salesforce Client ID** and the Consumer Secret as the **Salesforce Client Secret**.
 4. Select **Connect**, then sign in to Salesforce and approve access.
 
-After you approve access, open **Settings > Integrations** to see the Salesforce card with **Connected** and the date you connected. Salesforce has no sync settings to configure.
+After you approve access, Lodestone brings you back to Settings > Integrations, with a message saying whether Salesforce connected. The Salesforce card shows **Connected** and the date you connected. Salesforce has no sync settings to configure, and importing Accounts and Contacts isn't available yet.
+
+If you cancel the sign-in or it fails, the message gives the reason and no card is left behind. If Salesforce was already connected and you connect again with new details, the existing connection keeps working until the new sign-in succeeds.
 
 <img src="https://docs-media.lodestone.pm/integrations/integrations-11-v1.png" alt="The Connect Salesforce dialog asking for a client ID and client secret." width="400" height="522">
 
 ### Disconnecting Salesforce
 
-Select **Disconnect** on the Salesforce card. Lodestone removes the saved connection. Nothing in Salesforce changes.
+Select **Disconnect** on the Salesforce card, then confirm. Lodestone removes the saved connection. Nothing in Salesforce changes.
 
 Only Admins can connect or disconnect Salesforce.
 
@@ -296,10 +306,14 @@ The JIRA integration keeps Features and delivery status in sync between Lodeston
 After activating, configure how data flows between systems using three controls:
 
 **Automatic Sync**
-The card has an **Automatic Sync** setting, but it doesn't currently pull changes on a schedule. To bring JIRA changes in, select **Sync** on the JIRA card, or turn on webhooks.
+Pulls changes from JIRA into your Backlog on a schedule. Select **Settings** on the JIRA card, tick **Enable automatic sync**, then choose how often under **Sync every**: 1 hour (recommended), 4 hours, 8 hours, 12 hours, 24 hours, or 7 days. Changes save straight away.
+
+Each scheduled sync brings in the issues that changed in JIRA since the last sync. The first one reads every issue in the project, as **Sync** does. If an item changed in both places, JIRA's version wins. The card shows **Auto Sync: Enabled** or **Disabled** and the last sync time.
+
+Automatic Sync is off until an Admin turns it on. If your workspace had never saved the setting, the card shows **Disabled**; turn it on to start syncing. The 15-minute and 30-minute options are gone, and a saved 15-minute, 30-minute or 2-hour setting is now 1 hour.
 
 **Webhooks**
-Enables real-time updates in both directions. Edits to linked items in Lodestone update JIRA, and changes in JIRA update Lodestone. While webhooks are on, every new Backlog item (including imported ones) is also created as a JIRA issue. Recommended for teams that need immediate status accuracy. See *Setting up JIRA webhooks* below.
+Enables real-time updates in both directions. Edits to linked items in Lodestone update JIRA, and changes in JIRA update Lodestone. While webhooks are on, a new item is also created as a JIRA issue if its type has **Send new items to Jira** on in Settings > Taxonomy (see [Choosing which types are sent to JIRA](./settings-02-how-tos-and-workflows#choosing-which-types-are-sent-to-jira)). This applies to items created in the Backlog, by CSV import, by Copilot, and through the API or MCP, and edits from any of these update the linked JIRA issue. Recommended for teams that need immediate status accuracy. See *Setting up JIRA webhooks* below.
 
 **Status Mapping**
 Defines how JIRA issue statuses correspond to Lodestone Feature status stages. Lodestone applies a default mapping (below), and any JIRA status it doesn't recognise sets the item to Not Started, so add mappings for the other statuses your workflow uses. Defaults:
@@ -391,7 +405,7 @@ To disconnect any integration:
 1. Go to Settings > Integrations.
 2. Find the integration and select Disconnect.
 
-Only JIRA and Zendesk ask you to confirm; the other integrations disconnect at once. Disconnecting JIRA or Asana also removes their sync settings and status mapping, so set those up again after reconnecting.
+Lodestone asks you to confirm before disconnecting any integration. Disconnecting removes the saved credentials, so reconnecting means entering them again. Disconnecting JIRA or Asana also removes their sync settings and status mapping, so set those up again after reconnecting.
 
 Disconnecting stops all future syncing but preserves existing data in Lodestone. Features, status updates, and any other data already in Lodestone are not removed.
 

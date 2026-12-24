@@ -42,9 +42,9 @@ Reports are generated on demand or on a recurring schedule. When you generate a 
 Your industry description is the context the AI uses to frame competitive analysis. A specific, accurate description produces more relevant output. It is set in the Competitive Intelligence settings and is separate from the Organization Description used by Documents.
 
 ### Report Schedule
-Reports can be generated automatically on a weekly or every-two-weeks basis, on a day of the week you choose. This keeps your competitive picture current without requiring manual triggering.
+Reports can be generated automatically on a weekly or every-two-weeks basis, on a day of the week you choose. This keeps your competitive picture current without requiring manual triggering. Set the frequency to **Off (no scheduled reports)** to stop automatic reports; you can still generate reports manually.
 
-Automatic reports start only after someone saves the Competitive Intelligence settings. Until then, you can still generate reports manually at any time. When a report finishes, whether you ran it manually or it ran on schedule, Lodestone sends a "report ready" email with a link to it.
+Automatic reports start only after someone saves the Competitive Intelligence settings. Until then, you can still generate reports manually at any time. When a report finishes, whether you ran it manually or it ran on schedule, Lodestone sends a "report ready" email with a link to it. Each email says why you received it and how to stop receiving them. When you generate a report yourself, you can untick **Email me when it's ready** to skip your copy.
 
 ---
 
@@ -58,7 +58,7 @@ This closes the loop between market intelligence and product planning:
 
 Extracts surfaced from competitive intelligence reports carry an **Intel Report** source badge, distinguishing them from transcript-sourced ideas.
 
-A banner at the top of Competitive Intel points you to the **Extracts module** for extracting customer insights from transcripts. Select the × to dismiss it. Once dismissed, it stays hidden for everyone in your organization.
+A "Feature extraction has moved" banner at the top of Competitive Intel points you to the **Extracts module** for extracting customer insights from transcripts. Select the × to dismiss it. Dismissing it hides it only for you, in that browser; anyone can dismiss it. If it was dismissed for the whole workspace earlier, it stays hidden.
 
 ---
 

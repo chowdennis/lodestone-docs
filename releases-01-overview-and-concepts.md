@@ -48,7 +48,7 @@ Forecast mode lets you communicate expected timelines and upcoming milestones wi
 <img src="https://docs-media.lodestone.pm/releases/releases-02-v1.png" alt="The release board's switch between Actual and Forecast, set to Actual." width="186" height="44">
 
 ### Release Notes
-Each Release includes a built-in Release Notes generator. Select the Features you want to include, choose an audience (internal or external), and Lodestone generates a tailored set of notes. Release Notes can be copied directly for use elsewhere. A single Release can hold multiple sets of notes, for example one internal and one external; regenerating a set overwrites that set.
+Each Release includes a built-in Release Notes generator. Select the Features you want to include, set the note's audience (Internal or External), and Lodestone generates a tailored set of notes. Release Notes can be copied directly for use elsewhere. A single Release can hold multiple release notes, for example one internal and one external. Each note keeps its own audience, and regenerating a note overwrites only that note.
 
 ![An AI-written release note for an External audience, with highlights such as pre-filling expense details from a receipt photo, and the Generate Draft, Copy and Create Bento Grid buttons below it.](https://docs-media.lodestone.pm/releases/releases-03-v1.png)
 
@@ -76,7 +76,7 @@ Any workspace member can create a Release — it is not restricted to admins. A 
 
 ## Archiving Releases
 
-Releases can be archived when they're no longer active. Archiving has no effect on the Features within it — they remain in the backlog and any other Releases they belong to. Archived Releases are removed from the active list but preserved for reference.
+Releases can be archived when they're no longer active. Archiving has no effect on the Features within it — they remain in the backlog and any other Releases they belong to. Archived Releases are removed from the active list but preserved for reference, and you can unarchive them at any time.
 
 ---
 

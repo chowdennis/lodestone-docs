@@ -5,16 +5,19 @@
 
 ## Choosing the Right JIRA Sync Configuration
 
-There are two ways to keep JIRA changes flowing into Lodestone: select **Sync** on the JIRA card (or **Sync from JIRA** in the Backlog), or turn on webhooks. The **Automatic Sync** setting on the card doesn't currently run on a schedule.
+There are three ways to keep JIRA changes flowing into Lodestone: select **Sync** on the JIRA card (or **Sync from JIRA** in the Backlog), turn on **Automatic Sync** to pull changes on a schedule (every 1, 4, 8, 12 or 24 hours, or every 7 days), or turn on webhooks. Whichever you use, if an item changed in both places, JIRA's version wins.
 
 | Configuration | Best for |
 |---|---|
 | Sync on demand only | Teams that want explicit control and rarely need real-time accuracy |
+| Automatic Sync | Teams that want JIRA changes brought in regularly without setting up webhooks |
 | Webhooks | Teams that need changes to appear straight away |
-| Webhooks plus an occasional Sync | Most teams — webhooks keep things current, and a manual Sync catches anything a webhook missed |
+| Webhooks plus Automatic Sync or an occasional Sync | Most teams — webhooks keep things current, and a scheduled or manual sync catches anything a webhook missed |
+
+Automatic Sync only brings changes in from JIRA. To send new Lodestone items to JIRA automatically, you need webhooks (two-way sync) on.
 
 ### Why sync now and then even with webhooks?
-Webhooks can occasionally miss events — network issues, JIRA downtime, or configuration gaps. Selecting **Sync** on the JIRA card re-reads every issue in the project and catches anything that was missed.
+Webhooks can occasionally miss events — network issues, JIRA downtime, or configuration gaps. Automatic Sync picks up issues changed since the last sync, and selecting **Sync** on the JIRA card re-reads every issue in the project, so either catches anything that was missed.
 
 ---
 
@@ -74,7 +77,7 @@ Both integrations keep Backlog item status in sync with a delivery tool, but the
 |---|---|---|
 | Sync scope | One project: push items, and sync imports every task | One project: push items, and sync or webhooks import every issue |
 | Setup complexity | Low — Personal Access Token and project | Higher — site URL, email, API token, project, default issue type, status mapping, optional webhooks |
-| Real-time sync | Scheduled (Auto Sync) or on demand | Webhooks, or on demand |
+| Real-time sync | Scheduled (Auto Sync) or on demand | Webhooks, scheduled (Automatic Sync), or on demand |
 | Best for | Teams using Asana for task management | Teams using JIRA for engineering workflows |
 
 You can run both integrations simultaneously if your team uses both tools.

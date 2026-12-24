@@ -36,7 +36,7 @@ This separation is intentional — it keeps your backlog clean and ensures that 
 Every Extract requires one of two actions:
 
 - **Add to Backlog** — promotes the Extract to a Feature, carrying over the Feature Name and Description
-- **Delete** — permanently deletes the Extract, straight away and without a confirmation
+- **Delete** — permanently deletes the Extract once you confirm
 
 There is no intermediate state, no "maybe later" pile, and no way to recover a deleted Extract. The module is designed to be decisive.
 
@@ -56,6 +56,8 @@ When you upload a transcript, the AI scans it for:
 - **Sentiment** — emotional signals around existing features or experiences
 
 Each surfaced idea becomes an Extract with a generated Feature Name and Description, ready for your review.
+
+Only what customers and other outside participants say counts as evidence. Lodestone tells the AI who the members of your workspace are, so when a member such as the interviewer asks a leading question or pitches an idea, those words aren't turned into customer quotes or requests. This works best when speakers are labeled by name in the transcript. It applies to uploaded transcripts and to transcripts imported from connected tools.
 
 ---
 

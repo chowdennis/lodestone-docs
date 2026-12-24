@@ -20,7 +20,20 @@ The item entry field works in two ways:
 - **Type a new item** — creates a new entry and simultaneously adds it to your Feature backlog
 - **Select an existing Feature** — the entry field doubles as a dropdown showing Features from your backlog; selecting one links it to the Roadmap without creating a duplicate
 
+### Choosing the type of new items
+
+If your workspace has more than one item type, a **New items are** picker appears under the entry field. It starts on your workspace's default type. Pick a different type before you type a new item, and the item is created as that type in the backlog, with that type's key prefix.
+
 > **Tip:** You don't need to set up your backlog before building a Roadmap. You can type new items directly into the Roadmap and they'll be added to your backlog automatically.
+
+---
+
+## Deleting an Item from a Roadmap
+
+1. Click the item's delete button in the list.
+2. Click **Confirm** to delete it, or **Cancel** to keep it.
+
+Deleting an item also removes everything nested beneath it from the Roadmap. The Features themselves stay in your backlog.
 
 ---
 
@@ -83,7 +96,7 @@ You can activate both at the same time — for example, sizing by Value and colo
 
 ## Renaming a Roadmap
 
-Roadmap names can be changed at any time. Click the Roadmap name to edit it directly.
+Roadmap names can be changed at any time. Click the Roadmap name to edit it directly. The new name saves when you pause typing or click away.
 
 ---
 
@@ -127,6 +140,8 @@ A single PowerPoint slide with the sunburst on the right, empty Title and Descri
 ### PPT
 A complete PowerPoint deck that walks through the entire plan. Lodestone generates a slide for every item at every level of the hierarchy, deconstructing the sunburst step by step. Opportunity Canvases for Features in the Roadmap are collected automatically and appended as an appendix.
 
+The deck opens with an **Agenda** slide that lists the real slide numbers for each section, for example "Slides 3–6 and 14". The Appendix column appears only when the Roadmap has opportunities to include. As the sunburst builds ring by ring, each summary slide is named for the ring it adds ("Summary: Level 2", and so on), and the closing **Overall Summary** covers the whole Roadmap.
+
 <video src="https://docs-media.lodestone.pm/roadmaps/roadmaps-13-v1.mp4" poster="https://docs-media.lodestone.pm/roadmaps/roadmaps-13-poster-v1.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Slides from an exported full presentation: the sunburst builds up ring by ring, then the deck steps into the Field Capture goal, its Receipts theme and the Receipt OCR auto-fill feature."></video>
 
 ### Google Slides
@@ -136,6 +151,8 @@ The same full presentation as **PPT**, opened in Google Slides instead of downlo
 A text file of the full Roadmap hierarchy, with each level as a heading and each item's description beneath it. Useful for pasting into Notion, Confluence, GitHub, or any other tool that accepts Markdown. The export reflects the current hierarchy exactly as structured in Lodestone.
 
 ### Export as HTML (shareable link)
+This is the way to share a Roadmap by link. Roadmaps no longer have a **Make Shareable** button, and the live share links it created no longer work.
+
 Generates a responsive, server-rendered HTML snapshot of your Roadmap and returns a shareable link. Unlike the other export formats, this does not download a file — it produces a `/share/...` URL you can copy and send to anyone. The recipient can view the Roadmap in a browser without logging in to Lodestone.
 
 To generate an HTML export, open the **Export** menu and click **Export as HTML**. Once the link is ready, click **Copy last link** to copy it. **Export as HTML** stays available, so you can generate a new snapshot at any time — each generation produces a new URL, and **Copy last link** always copies the most recent one for this Roadmap. Previous links remain valid.
@@ -146,13 +163,34 @@ To generate an HTML export, open the **Export** menu and click **Export as HTML*
 
 When you export as **PPT** or **Google Slides**, you can optionally enable AI-generated content:
 
-- **Text box descriptions** — a short description generated per slide, explaining what is shown
-- **Speaker notes** — optional notes tuned for your chosen audience:
-  - Internal general staff
-  - Internal executive
-  - External
+- **Text Descriptions** — a short text box per slide that states the slide's main point
+- **Speaker Notes** — words to say aloud, which hand off from one slide to the next
 
-To enable these, select the relevant options in the **Export Presentation Settings** dialog before exporting. All AI-generated content is clearly marked and fully editable in PowerPoint or Google Slides after export.
+With either one turned on, the deck tells a story: where things stand, what's in the way, what changes, and where it lands. The text uses only your Roadmap's names, descriptions, opportunities and hierarchy. It doesn't invent figures or add placeholder notes such as "[Missing …]"; when an item has no description, it says less about it.
+
+To export with AI content:
+
+1. Open the **Export** menu and choose **PPT** or **Google Slides**.
+2. In the **Export Presentation Settings** dialog, choose an **Audience**. Each one changes the framing:
+   - **Leadership (internal)** — outcomes and the choices the plan makes
+   - **Whole team (internal)** — how the pieces fit together
+   - **Customers and partners (external)** — what changes for them, with no internal language
+3. Optionally, fill in **What do you want this audience to believe or do?** (up to 200 characters), for example "Approve two more engineers for self-serve in Q2." The deck builds toward it and ends on it. Leave it empty and the deck ends on what the plan delivers. The field appears only when Text Descriptions or Speaker Notes is on, and Lodestone remembers what you typed for this Roadmap in this browser.
+4. Tick **Text Descriptions**, **Speaker Notes** and, if you want them, **Dark Slides**.
+5. Click **Export**. A large Roadmap can take a minute or two. You can switch to another window while it works; the dialog stays open.
+
+All AI-generated content is fully editable in PowerPoint or Google Slides after export.
+
+If the text descriptions and speaker notes can't be written, the export stops and the dialog says so, rather than downloading a deck without them. Click **Export** to try again, or turn off **Text Descriptions** and **Speaker Notes** to export without them.
+
+### After the download: the story your deck tells
+
+When the export includes AI content, the dialog stays open after the download and shows **Your deck is ready**:
+
+- **The story your deck tells** — the deck's storyline in one sentence, with where things stand, what's in the way, what changes and what you're asking.
+- **Make it stronger** — up to five suggestions on what your Roadmap is missing for this story, such as a believe-or-do statement or descriptions for items that have none. Suggestions that name items include links that open those items in the backlog in a new tab.
+
+Click **Edit and export again** to go back to the settings, or **Close** to finish. After you close it (or straight after the download, when the export has no AI content), Lodestone offers **Run an ARC Simulation?** so you can see how your personas would react before you present. Choose **Run Simulation** or **Maybe later**.
 
 <img src="https://docs-media.lodestone.pm/roadmaps/roadmaps-16-v1.png" alt="The Export Presentation Settings dialog, with an Audience menu, Text Descriptions and Speaker Notes ticked, Dark Slides unticked, and Cancel and Export buttons." width="540" height="360">
 

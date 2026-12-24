@@ -37,15 +37,15 @@ Lodestone has two roles: **Admin** and **Builder**. Admins can do everything in 
 | Update organization name, description, and logo | ✓ | ✗ |
 | Assign or change member roles | ✓ | ✗ |
 | Connect, configure, or disconnect integrations | ✓ | ✗ |
-| Create, rename, or delete object types (Taxonomy) | ✓ | ✗ |
-| Configure status stages, evaluation criteria, strategy defaults | ✓ | ✗ |
+| Create, rename, or delete object types, and choose which types are sent to JIRA (Taxonomy) | ✓ | ✗ |
+| Configure status stages, evaluation criteria, strategy defaults, financial forecast defaults | ✓ | ✗ |
 | Assign types to Backlog items | ✓ | ✓ |
 | View connected integrations and their status | ✓ | ✓ |
 | Invite and remove team members | ✓ | ✗ |
 
-Keep at least one Admin in every workspace. Lodestone doesn't stop the last Admin from being removed or demoted, and without an Admin nobody can change roles or Settings.
+Every workspace keeps at least one Admin. Lodestone doesn't let the only Admin be changed to Builder or removed, including by themselves: make another member an Admin first.
 
-In Settings, Builder restrictions are visually enforced: unavailable fields and sections appear greyed out and non-interactive, with an Admin-required notice displayed. The Features sub-tab under Settings > Modules is hidden entirely for Builders.
+In Settings, Builder restrictions are visually enforced: unavailable fields and sections appear greyed out and non-interactive, with the notice "Only Admin users may change these settings". The Features sub-tab under Settings > Modules is hidden entirely for Builders. Builders can open the Financial Forecast sub-tab and the Integrations tab, but only to view them.
 
 ---
 

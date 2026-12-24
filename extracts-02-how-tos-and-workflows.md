@@ -10,15 +10,21 @@ The simplest way to get a transcript into Lodestone is to upload it directly.
 1. Select **Discovery** in the left-hand navigation. The **Extracts** room opens.
 2. Select the **All Extracts** tab.
 3. Select the **Upload Transcript(s)** box and choose one or more transcript files, or drag them onto the box.
-4. Analysis starts straight away. Lodestone's AI analyzes the transcript and generates Extracts.
+4. Analysis starts straight away. A message such as **Analysis started** confirms it, and the transcript appears in the **Recent analyses** list on the **All Extracts** tab.
 
 ![The Upload Transcript(s) box: drag and drop files here, or click to browse. Supported formats: .txt, .json, .pdf, .csv, .docx.](https://docs-media.lodestone.pm/extracts/extracts-15-v1.png)
 
-Very long transcripts are shortened before analysis, so only their first part is analyzed. Split very long transcripts into smaller files.
+Files you upload together are combined and analyzed as one transcript.
 
-A processing indicator shows while analysis runs, and a message such as **Analysis complete!** appears when it finishes. Processing time varies depending on the length of the transcript. Keep this browser tab open until then: the analysis runs from the open page.
+Analysis runs in the background. Once it has started you can leave the page, close the tab or lose your connection, and the analysis carries on. Its Extracts appear on the **All Extracts** tab when it finishes. Processing time varies depending on the length of the transcript.
 
-> **Tip:** Long transcripts can take a few minutes. Keep the tab open while they're analyzed.
+Lodestone only needs the page open while it reads your files and starts the analysis, which takes a moment. If you try to leave during that step, it asks first (**Analysis still running**): select **Stay on this page** to wait, or **Leave anyway** to leave, in which case the transcript isn't analyzed.
+
+### Long transcripts
+
+One analysis covers up to 500,000 characters (about 80,000 words). If a file, a set of files uploaded together, or an imported call is longer, only the first part is analyzed. Lodestone tells you when this happens: a message and an amber notice on the **All Extracts** tab give the length, the limit and the share that was analyzed. The notice stays until you select **Dismiss**. To cover the rest, split the transcript and upload the remaining part separately.
+
+> **Tip:** Long transcripts can take a few minutes. You don't need to wait on the page: follow their progress in **Recent analyses**.
 
 ---
 
@@ -44,7 +50,29 @@ If your team uses Fireflies or Gong, you can import transcripts directly into th
 
 > **Tip:** The import list shows all calls. To limit what Gong imports automatically, select **Configure** on the Gong card in Settings > Integrations and choose your highest-signal **Team Members** (e.g. AEs running discovery calls).
 
+Each imported meeting or call is analyzed separately and gets its own entry in **Recent analyses**. As with uploads, you can leave the page once the analyses have started.
+
 See the Integrations module guide for full setup instructions for both integrations.
+
+---
+
+## Following Analyses in Recent Analyses
+
+The **Recent analyses** list on the **All Extracts** tab shows the transcripts analyzed in your workspace in the last 3 days (up to the 10 most recent), whoever started them. Each entry shows the file or meeting name, its source, when it was started and by whom, and a status:
+
+| Status | What it shows |
+|---|---|
+| **Waiting to start** | The analysis is queued and starts shortly. |
+| **Analyzing** | Progress through the transcript, for example "Section 3 of 8". Long transcripts are analyzed in sections. |
+| **Done** | How many Extracts were found, or "No extracts found in this transcript." |
+| **Partly done** | How many Extracts were found, how many sections couldn't be analyzed, and why. The Extracts from the other sections are saved. |
+| **Failed** | Why the transcript couldn't be analyzed. |
+
+The list updates by itself while an analysis is running, and new Extracts appear without a reload. If only part of a transcript was analyzed because it was too long, its entry says so.
+
+When an analysis has found Extracts, select **Review N extracts** to show only those Extracts in the list. Select **Show all extracts** to see the full list again.
+
+See Troubleshooting & FAQs for what to do when an analysis is partly done or fails.
 
 ---
 
@@ -91,7 +119,7 @@ Search matches Feature names, descriptions, quote text, and speaker names as you
 Trends group related Extracts into themes so you can see which problems come up across many conversations.
 
 1. Open **Discovery > Extracts**. The **Trends** tab opens.
-2. Select **Generate Trends**. You need at least three Extracts that are not yet in a trend. If you have fewer, the tab shows **Not enough data yet** with a link to **All Extracts**.
+2. Select **Generate Trends**. You need at least three Extracts that are not yet in a trend. If you have fewer, the tab shows **Not enough data yet**, says how many you have, and links to **All Extracts**.
 3. Expand a trend to see its Extracts and their quotes.
 4. Select **+ Backlog** on any Extract inside a trend to add it to the Backlog. The trend name is added to the new Feature as a tag.
 
@@ -117,23 +145,25 @@ The summary bar shows how many goals are linked to your trends.
 
 Once a transcript has been analyzed, the generated Extracts appear in your review queue. Each Extract shows a suggested Feature Name, Description, and any associated quotes pulled from the conversation. A **source badge** indicates where the Extract came from (for example Gong, Fireflies, Manual, or Intel Report).
 
-Each quote shows the name of the person who said it. To remove a quote from an Extract, select the **Remove quote** (trash) icon beside it. Removal is immediate and permanent.
+Each quote shows the name of the person who said it, followed by their words (for example `Priya: "We reconcile cards by hand every month."`). To remove a quote from an Extract, select the **Remove quote** (trash) icon beside it, then **Remove quote** to confirm. Removal is permanent.
 
 For each Extract, you have two options:
 
 ### Add to Backlog
 Promotes the Extract to a Backlog object. Clicking this option opens a confirmation dialog where you review each Extract before it is added.
 
-**AI type suggestion:** If your organization has configured object types in Settings > Taxonomy, Lodestone's AI automatically suggests which type each Extract should become (e.g. Feature, Bug, Epic). The suggestion appears as "✦ AI suggests: [type name]" next to each Extract in the dialog. The suggested type is pre-selected in the type dropdown — you can accept it or choose a different type before confirming.
+**Type:** If your organization has configured object types in Settings > Taxonomy, each Extract in the dialog has a **Type** selector. When the AI judges that an Extract is big enough to be a top-level item, it shows "✦ AI suggests: [type name]" with its confidence, and the Extract is created as that type.
 
-**AI goal match:** If the Extract's content semantically matches an existing Goal in your Goals & Objectives list, the dialog shows "✦ AI matched parent goal: [Goal name]" and pre-populates the goal selector. You can accept the match, choose a different goal, or leave it blank.
+**Parent goal:** Each Extract also has a **Parent goal (optional)** selector, whether or not the AI found a match, so you can always place it under a goal from your Goals & Objectives list. If the Extract's content matches an existing goal, the dialog shows "✦ AI matched parent goal: [Goal name]" and pre-selects it. You can accept the match, choose a different goal, or select **None**. The selector isn't shown for Extracts the AI will create as a top-level type, because those can't have a parent goal. If the goal search itself fails, the dialog says "Couldn't search for a matching goal" so you can pick one yourself.
 
-Both suggestions are optional and fully overridable. If no object types are configured, the type selection step does not appear.
+The suggestions are optional and your own choices always win. If AI suggestions can't be loaded, the dialog says "AI suggestions aren't available right now" with the reason; you can still choose a type and parent goal for each item yourself and add them. If no object types are configured, the type selection step does not appear.
 
 The Extract is removed from the queue once added. The new Backlog object carries the Extract's name and description.
 
 ### Delete
-Permanently deletes the Extract. There is no confirmation and no undo — once deleted, the Extract cannot be recovered. If an idea turns out to be important later, you'll need to create it manually as a Backlog item.
+Permanently deletes the Extract. Lodestone asks first (**Delete this extract?**); select **Delete extract** to confirm. There is no undo — once deleted, the Extract cannot be recovered. If an idea turns out to be important later, you'll need to create it manually as a Backlog item.
+
+Extracts and quotes can only be deleted in the Lodestone app, not from an AI client connected to Lodestone through MCP.
 
 > **Tip:** It's fine to work through Extracts in batches rather than reviewing them immediately after each upload. Strong PMs often look for patterns across a set of Extracts from multiple sessions before deciding what to act on.
 
@@ -141,7 +171,7 @@ Permanently deletes the Extract. There is no confirmation and no undo — once d
 
 ## Merging Duplicates
 
-The Extracts module automatically detects when two or more Extracts have similar names. When it finds some, a yellow banner above the list on the **All Extracts** tab says how many groups it found.
+The Extracts module automatically detects when two or more Extracts look like the same idea. It compares descriptions as well as names, so Extracts worded differently (for example "Automatic Card-Receipt Matching" and "Corporate card transaction matching") can still be flagged, while ones that only share generic words (such as "Export to Excel" and "Export to PDF") are not. When it finds some, a yellow banner above the list on the **All Extracts** tab says how many groups it found.
 
 To resolve duplicates:
 
@@ -158,7 +188,7 @@ Merging is irreversible — the other Extracts in the group are removed after me
 
 Sometimes an Extract describes a Feature that's already in your backlog. Instead of creating a duplicate, you can merge the Extract into that Feature.
 
-When an Extract's name is similar to an existing backlog Feature's, a purple banner appears above the list on the **All Extracts** tab, for example "1 extracted feature matches existing backlog features."
+When an Extract looks like an existing backlog Feature (comparing names and descriptions, as for duplicates), a purple banner appears above the list on the **All Extracts** tab, for example "1 extracted feature matches existing backlog features."
 
 1. Select **Review & Merge into Backlog** on the banner.
 2. Compare the Extract with the matching backlog Feature.
@@ -181,7 +211,7 @@ Extracts are not editable before promotion. The Feature Name and Description are
 
 ## Reviewing Extracts in Bulk
 
-Bulk actions are available when reviewing Extracts. On the **All Extracts** tab, tick several Extracts (or use **Select All**), then select **Add Selected to Backlog** or **Delete Selected**. This is useful when reviewing a large batch of Extracts from a long transcript and want to quickly clear obvious noise or promote a cluster of related ideas.
+Bulk actions are available when reviewing Extracts. On the **All Extracts** tab, tick several Extracts (or use **Select All**), then select **Add Selected to Backlog** or **Delete Selected**. **Delete Selected** deletes the selected Extracts straight away, without a confirmation. This is useful when reviewing a large batch of Extracts from a long transcript and want to quickly clear obvious noise or promote a cluster of related ideas.
 
 ---
 

@@ -26,10 +26,10 @@ For the PM, the auction produces a qualitative dataset: a clear picture of what 
 ## Key Concepts
 
 ### The Auctioneer
-The Lodestone member who creates and manages the auction. Any workspace member can be an auctioneer. The auctioneer sets up the auction, invites buyers, monitors participation, and interprets results.
+The Lodestone member who creates and manages the auction. Any workspace member, Admin or Builder, can be an auctioneer. The auctioneer sets up the auction, invites buyers, monitors participation, and interprets results. The person who creates an auction is its auctioneer: they're shown as **Created by** in the auction list and receive the results email when the auction ends.
 
 ### Buyers
-The stakeholders invited to participate. Buyers don't need Lodestone accounts — they receive an email invitation with a link to a dedicated auction page. Buyers can be internal (sales, marketing, CS, leadership, executives) or external (customers, partners).
+The stakeholders invited to participate. Buyers don't need Lodestone accounts — they receive one email invitation, when the auction starts, with a link to a dedicated auction page. Buyers can be internal (sales, marketing, CS, leadership, executives) or external (customers, partners).
 
 ### Wallet
 Each buyer is assigned a fixed amount of fictitious currency by the auctioneer. Buyers can be given different wallet amounts — this can be used to weight certain stakeholders' input more heavily, or to reflect different levels of seniority or customer ARR.

@@ -12,9 +12,13 @@ The credential is authenticated but lacks the operation's scope. Check the live 
 
 A `403` can also come from the key's creator: a key never has more access than its creator's current role. Revoking a key also returns `403` unless you created it or are an Admin of the organization.
 
+### "Only Admins can create API keys"
+
+Creating a key through `POST /api/v1/auth/api-keys` returns `403` with this message for Builders. Only Admins can create API keys, in the app or through the API. Ask an Admin to create the key. Builders can still connect an MCP client, which signs in as them.
+
 ### My API key lost access or scopes after a role change
 
-Lodestone checks each key against its creator's current role on every request. If the creator was changed from Admin to Builder, the key loses scopes Builders cannot hold (such as `settings:write`). If the creator was removed from the organization, the key stops working. Revoke the old key, then generate a replacement from an account with the access the integration needs, and update the integration.
+Lodestone checks each key against its creator's current role on every request. If the creator was changed from Admin to Builder, the key loses scopes Builders cannot hold (such as `settings:write`). If the creator was removed from the organization, the key stops working. Have an Admin with the access the integration needs generate a replacement, update the integration, then revoke the old key.
 
 ### MCP cannot access the intended organization
 
@@ -45,6 +49,14 @@ The production API base is `https://app.lodestone.pm/api/v1/`. The OpenAPI contr
 ### Can I delete an object through the API?
 
 The legacy `DELETE /api/v1/objects/{objectId}` operation remains available during a compatibility period, but is deprecated. Prefer `POST /api/v1/objects/{objectId}/archive`; archive is reversible and `POST .../restore` returns the object to its prior status. No delete removal date has been announced.
+
+### Can I delete an Extract or Quote from an MCP client?
+
+No. MCP can't permanently delete Extracts or Quotes; delete them in the Lodestone app. To set aside an Extract suggestion from an MCP client, use `dilute_extract`, which removes the suggestion and keeps its Quotes. With an API key, `DELETE /api/v1/extracts/{extractId}` and `DELETE /api/v1/quotes/{quoteId}` work as before.
+
+### My AI client says to use the Lodestone app for a PowerPoint export
+
+PowerPoint exports of roadmaps and strategies aren't available to external AI clients. Export from the roadmap or strategy in the Lodestone app.
 
 ### Why are my API and MCP capabilities different?
 

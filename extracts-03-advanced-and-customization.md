@@ -17,6 +17,9 @@ When importing from Fireflies, any meeting in your connected Fireflies instance 
 ### Gong access scope
 After connecting Gong, you can open **Configure Gong Sync** on the Gong card and choose which **Team Members**' calls to import automatically — for example AEs, CSMs or SDRs — rather than every call across the organization. The import list on the Extracts page still shows all calls.
 
+### Syncing Fireflies, Fathom, Granola and tl;dv from Settings
+*Admin only.* Besides importing meetings one by one from the Extracts room, you can pull in new meetings from the integration card. In Settings > Integrations, select **Sync** on the Fireflies, Fathom, Granola or tl;dv card. Lodestone imports the new meetings and creates Extracts from them straight away, even when **Auto Sync** is off, and reports the result, for example "Imported 2 meetings and created 5 extracts." Meetings that have already been imported aren't imported again, by **Sync** or by Auto Sync. Using **Sync** doesn't turn on or schedule Auto Sync.
+
 See the Integrations module guide for full setup instructions for both integrations.
 
 ---

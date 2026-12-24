@@ -45,18 +45,25 @@ Calibration uses a real meeting transcript to tune personas toward how the actua
 3. **Step 2 of 5 — Paste your transcript** (or **Upload your transcript file**). Paste or upload it, then click **Continue**. Each speaker turn should start with the speaker's name followed by a colon, for example `Dana Lee: I'm not convinced the numbers hold up.`
 4. **Step 3 of 5 — Review and tag source.** Check the preview and pick the **Source system**: Manual / Paste, Zoom, Microsoft Teams, Fireflies, Otter.ai, or Other. Click **Detect Speakers**.
 5. **Step 4 of 5 — Map speakers to personas.** For each detected speaker, choose the persona they represent, or **— skip this speaker —**.
-6. **Step 5 of 5 — Confirm and calibrate.** Review the personas that will be calibrated and click **Run Calibration**. Lodestone keeps a copy of the transcript from this point; it can't be removed.
+6. **Step 5 of 5 — Confirm and calibrate.** Review the personas that will be calibrated and click **Run Calibration**. Running calibration doesn't store the transcript; Lodestone keeps a copy only if you save the results (see below).
 
-Calibration takes a moment per persona. When it finishes, ARC opens the **Attributes** tab, and each calibrated persona shows a **Review** badge in the Personas list.
+Calibration takes a moment per persona. When it finishes, ARC opens the **Attributes** tab, and each calibrated persona shows a **Review** badge in the Personas list. If the transcript couldn't be analysed for some personas, ARC names them ("Some personas couldn't be calibrated"); if it failed for all of them, it says **Calibration failed**. Try again, or skip those speakers.
 
 ### Reviewing calibration proposals
 
 1. On the **Attributes** tab, select a persona with pending calibration. The persona's name is shown with **Calibration review** beneath it.
 2. For each attribute ARC proposes changing, the slider is preset to the proposed score, with a marker at the current score and a short justification drawn from the transcript beneath it.
 3. Keep the proposed score, move the slider back toward the current score, or set any value in between.
-4. Click **Save Calibration** to apply the scores.
+4. Click **Save Calibration** to apply the scores. Saving also stores the transcript with this persona.
+5. Or click **Discard** to drop this persona's proposals. Nothing is changed and nothing is kept.
 
-Calibration results are held only on the page until you save. If you leave ARC before clicking **Save Calibration**, the results are lost and you'll need to run calibration again. The transcript itself was already stored when you clicked **Run Calibration**.
+Calibration results are held only on the page until you save. If you leave ARC before clicking **Save Calibration**, the results are lost and you'll need to run calibration again; the transcript isn't kept. If the transcript can't be stored when you save, nothing is saved and ARC asks you to try again.
+
+### Stored transcripts
+
+Each persona's saved transcripts are listed under **Stored transcripts** on the **Attributes** tab, with the date and source of each. To remove one, click **Delete** and confirm. The stored copy is removed for good; the persona's attributes don't change.
+
+If you copied a persona to another workspace, the copy there has its own transcripts. Deleting a transcript here doesn't affect the other workspace.
 
 ### Getting good calibration results
 

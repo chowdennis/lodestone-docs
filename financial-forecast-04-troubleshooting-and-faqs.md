@@ -7,7 +7,9 @@
 
 ### Who can create and edit financial models?
 
-Any workspace member can create and edit financial models. There are no admin-only restrictions.
+Admins and Builders can create, edit, rename and delete financial models, and change a model's status and discount rate in its **Settings**.
+
+*Admin only:* the organization-wide defaults in Settings > Modules > Financial Forecast. Builders see them read-only, with a banner saying only Admins can change them.
 
 ### Can a Feature have more than one financial model?
 
@@ -15,7 +17,7 @@ Yes. A Feature can have multiple models — useful for comparing a conservative 
 
 ### Can I rename a model?
 
-No. Models are named `[Feature Name] Financial Forecast`, and the name can't be changed.
+Yes. Open the model dropdown at the top of the tab, click the pencil icon next to the model, type the new name (up to 120 characters) and press Enter.
 
 ### Can I delete a model?
 
@@ -33,11 +35,19 @@ If you're unsure, check with your finance team. Using a consistent rate across a
 
 ### Does changing the org-level default discount rate update existing models?
 
-No. Changes to org-level defaults apply only to new models created after the change. Existing models keep the rate they were created with.
+No. The default discount rate applies only to new models created after the change. To change an existing model's rate, click **Settings** on the model; every assumption's impact updates straight away.
+
+### Can I start a model without the Forecast Guide?
+
+Yes. Click **Blank model** on the Financial Forecast tab, or in the model dropdown, to create an empty model and add assumptions yourself.
 
 ### Can I link quotes from other Features to my model?
 
-Linking quotes to assumptions isn't available yet, from this Feature or any other.
+No. The **Evidence** tab offers only the customer quotes on the same Feature. To use a quote, add it to this Feature first.
+
+### Which scenario does an export show?
+
+The PDF and JSON exports use the scenario selected in **Scenario Comparison** (Bull, Base or Bear) and say which one. Select the scenario card before exporting.
 
 ### Does the Compare view show how complete a model is?
 
@@ -59,7 +69,7 @@ No. Financial Forecast is a separate module and its calculated metrics (NPV, ROI
 
 Check the following:
 
-- Make sure the assumption's **Base** value isn't 0, and that **Baseline** is above 0 when the change is a percentage
+- Make sure the assumption's **Base** value isn't 0, and that **Baseline** is a dollar amount above 0 when the change is a percentage (the row says "needs a dollar baseline" otherwise)
 - Verify the **Category** is set correctly (Rev up, Rev down, Cost up, Cost down)
 - Confirm the **Start Month** is set to 1 or later (not 0)
 
@@ -74,13 +84,33 @@ A negative NPV can occur when:
 
 Review the assumption breakdown to identify which assumptions are contributing most to costs. If NPV is negative only in the base case but positive in the Bull case, that's a legitimate range to document and present.
 
+### A cell says "Not saved"
+
+The value you entered wasn't saved, and the cell kept its previous value. The message says why. Name, Baseline, Base and Start can't be empty, number cells need a number, and Start must be a whole number from 1 to 36. Bull, Bear and notes can be left empty.
+
+### An assumption says "Possible double-count"
+
+Another assumption, named in the warning, changes the same dollar baseline in the same category over overlapping months. If both describe the same money, delete one or change its baseline. If they are genuinely separate, you can leave both.
+
+### Guided Intake is missing
+
+It is now called the **Forecast Guide**. Click **New Financial Model** to open it.
+
 ### Bull/Bear metrics are the same as Base
 
 The Bull and Bear cards always appear, but they match Base until an assumption has both a Bull and a Bear value. Check that you've filled in both (not just one) for your key assumptions.
 
-### The Compare view shows dashes for my Feature
+### My Feature isn't on Compare Forecasts
 
-The Compare view lists every Feature. A Feature shows dashes until it has a model: open it from the backlog and create one on the Financial Forecast tab.
+Compare Forecasts lists only items that have a forecast. Open the Feature from the backlog and create a model on the Financial Forecast tab.
+
+### I can't find Compare Forecasts in the menu
+
+It isn't in the left navigation. Select two or more items with a forecast in the Backlog and click **Compare forecasts**, or click **Compare** on any model.
+
+### I can't change the Financial Forecast defaults
+
+*Admin only.* Only Admins can change the defaults in Settings > Modules > Financial Forecast; Builders see them read-only. A Builder can still change a single model's discount rate in its **Settings**.
 
 ### The Export button isn't downloading anything
 
